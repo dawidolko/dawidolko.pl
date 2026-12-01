@@ -15,6 +15,13 @@
 
 ## Projects
 
+- [Fleetscope](https://dawidolko.pl/projects/fleetscope/): Bilingual vehicle registration statistics, Nov 2026 – present. What the roads really drive: official registration data from Poland's CEPiK register and Eurostat.
+- [Revline](https://dawidolko.pl/projects/revline/): Bilingual motoring news and recalls feed, Nov 2026 – present. Motoring news and safety recalls for the cars you care about.
+- [Voltfare](https://dawidolko.pl/projects/voltfare/): Bilingual EV charging cost calculator, Nov 2026 – present. What charging an electric car really costs.
+- [RigReady](https://dawidolko.pl/projects/rigready/): Bilingual game deals and requirements checker, Nov 2026 – present. Game deals that your PC can actually run.
+- [Ratepulse](https://dawidolko.pl/projects/ratepulse/): Bilingual exchange rate and gold tracker, Nov 2026 – present. Currencies and gold, with the story behind the numbers.
+- [Airwise](https://dawidolko.pl/projects/airwise/): Bilingual air quality forecast, Nov 2026 – present. When is the air good enough to open the window.
+- [Citymatch](https://dawidolko.pl/projects/citymatch/): Bilingual city ranking tool, Nov 2026 – present. Find the city that fits your life.
 - [Rollcall](https://dawidolko.pl/projects/rollcall/): Bilingual parliamentary voting record, Nov 2026 – present. Official voting records of the Polish Sejm and Polish MEPs.
 - [Verifirm](https://dawidolko.pl/projects/verifirm/): Bilingual company verification tool, Nov 2026 – present. Check a company before you pay it: KRS, VAT white list, VIES and GLEIF.
 - [Skyboard](https://dawidolko.pl/projects/skyboard/): Bilingual airport departures and weather board, Nov 2026 – present. Split-flap departures board, live airport METAR weather and runways.

@@ -1,4 +1,123 @@
 {
+  "fleetscope": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/fleetscope/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "revline": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/revline/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "voltfare": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/voltfare/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "rigready": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/rigready/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "ratepulse": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/ratepulse/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "airwise": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/airwise/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "citymatch": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/citymatch/desktop-1.webp",
+    "videoPoster": ""
+  },
   "rollcall": {
     "gallery": [
       {

@@ -1,5 +1,204 @@
 [
   {
+    "repo": "Fleetscope-Platform-SvelteKit",
+    "slug": "fleetscope",
+    "title": "Fleetscope",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Bilingual vehicle registration statistics",
+    "tagline": "What the roads really drive: official registration data from Poland's CEPiK register and Eurostat",
+    "summary": "Fleetscope turns official vehicle registration statistics into answers people actually ask: how many cars Poland registers every month and where, how fast cars that plug in are growing and how the Polish fleet compares with the rest of Europe. It reads CEPiK statistics from dane.gov.pl, the CEPiK API and Eurostat, shows them as a speedometer dial, an odometer, a voivodeship map and charts with table equivalents, and is published in Polish and English with no backend and no tracking: scheduled jobs commit JSON snapshots and every page is prerendered from them.",
+    "metaDescription": "Fleetscope: monthly car registrations in Poland by voivodeship and vehicle type, the electric curve and Europe compared, from CEPiK and Eurostat.",
+    "shows": [
+      "Registrations since 2014 for 17 vehicle types and 16 voivodeships",
+      "Speedometer dial for the share of plug-in cars",
+      "Voivodeship map and Europe by NUTS 2 region",
+      "Shareable filters kept in the address",
+      "Monthly automated data refresh"
+    ],
+    "stack": [
+      "SvelteKit",
+      "Svelte",
+      "TypeScript",
+      "Apache ECharts",
+      "MapLibre GL"
+    ],
+    "live": "https://fleetscope.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "repo": "Revline-Platform-Nuxt",
+    "slug": "revline",
+    "title": "Revline",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Bilingual motoring news and recalls feed",
+    "tagline": "Motoring news and safety recalls for the cars you care about",
+    "summary": "Revline gathers motoring headlines from many Polish and international publishers into one feed that can be filtered by make, topic and language, and shows official safety recalls from the EU Safety Gate and NHTSA next to it. A browser-only garage matches recalls to saved cars without an account, a launch calendar lists premieres found in the feeds, and every screen names its sources and update time. It shows the headline, a short lead and the link, and is published in Polish and English with no tracking.",
+    "metaDescription": "Revline: motoring headlines from many publishers in one feed, with EU Safety Gate and NHTSA recalls matched to the cars in your browser-only garage.",
+    "shows": [
+      "Motoring news from many publishers in one feed",
+      "EU Safety Gate and NHTSA recalls",
+      "Browser-only garage with service reminders",
+      "Launch calendar and a page per make",
+      "Hourly feeds, recalls twice a day"
+    ],
+    "stack": [
+      "Nuxt",
+      "Vue",
+      "TypeScript",
+      "Nuxt i18n"
+    ],
+    "live": "https://revline.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "repo": "Voltfare-Platform-Astro",
+    "slug": "voltfare",
+    "title": "Voltfare",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Bilingual EV charging cost calculator",
+    "tagline": "What charging an electric car really costs",
+    "summary": "Voltfare answers one question: how much does 100 km cost on electricity and how much on petrol? It puts the fuel prices of the EU Weekly Oil Bulletin next to the household electricity price from Eurostat, with a calculator for home charging, public AC and DC charging and petrol using your own consumption, a trip cost split into charging stops and price history. The charger finder and city pages are built and fill in once the Polish EIPA and Open Charge Map registers are connected. It is published in Polish and English with no tracking.",
+    "metaDescription": "Voltfare: how much 100 km costs on electricity and on petrol, from the EU Weekly Oil Bulletin and Eurostat household electricity prices.",
+    "shows": [
+      "Electric or petrol cost per 100 km",
+      "Trip cost split into charging stops",
+      "Fuel prices for every EU country",
+      "Electricity price history from Eurostat",
+      "Charger finder waiting for EIPA and Open Charge Map"
+    ],
+    "stack": [
+      "Astro",
+      "Svelte",
+      "TypeScript",
+      "MapLibre GL"
+    ],
+    "live": "",
+    "video": "",
+    "private": false
+  },
+  {
+    "repo": "RigReady-Platform-NextJS",
+    "slug": "rigready",
+    "title": "RigReady",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Bilingual game deals and requirements checker",
+    "tagline": "Game deals that your PC can actually run",
+    "summary": "RigReady joins two questions every PC player asks before buying a game: is this a good price and will it run on my computer. It reads current deals and all-time lows from CheapShark and each game's minimum and recommended requirements from Steam, compares them with a saved build part by part and names the cheapest single upgrade from the ZbudujKompa catalogue when a game will not run well. Wishlist alerts and the build stay in the browser; it is a static Next.js export in Polish and English with no backend, no tracking and no affiliate links.",
+    "metaDescription": "RigReady: game deals from CheapShark checked against your own PC with Steam requirements, plus the cheapest upgrade that fixes a verdict.",
+    "shows": [
+      "Verdict per deal for your build",
+      "All-time lows with a buy now or wait hint",
+      "Part-by-part requirement check from Steam",
+      "Cheapest upgrade from the ZbudujKompa catalogue",
+      "Steam prices in PLN, EUR, GBP and USD"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS"
+    ],
+    "live": "https://rigready.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "repo": "Ratepulse-Platform-Solid",
+    "slug": "ratepulse",
+    "title": "Ratepulse",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Bilingual exchange rate and gold tracker",
+    "tagline": "Currencies and gold, with the story behind the numbers",
+    "summary": "Ratepulse shows exchange rates and the price of gold the way people use them: how far a currency has moved, where today sits in its recent range and what a holiday budget buys now compared with a year ago. Złoty rates come from the National Bank of Poland (NBP) tables A, B and C, rates for other base currencies from the European Central Bank euro reference rates, with history from 2002 and 1999 respectively and gold in PLN and EUR since 2013. Rate watch levels stay in the browser; the site is fully static in Polish and English with no accounts and no tracking.",
+    "metaDescription": "Ratepulse: NBP and ECB exchange rates, currency history since 2002, gold prices and a trip calculator in Polish and English.",
+    "shows": [
+      "NBP tables A, B and C and ECB cross rates",
+      "History from 2002 with shareable charts",
+      "Gold per gram and per troy ounce",
+      "Trip calculator against past rates",
+      "Rate watch kept in the browser"
+    ],
+    "stack": [
+      "SolidJS",
+      "TypeScript",
+      "Apache ECharts",
+      "Vite"
+    ],
+    "live": "https://ratepulse.dawidolko.pl/en/",
+    "video": "",
+    "private": false
+  },
+  {
+    "repo": "Airwise-Platform-Vue",
+    "slug": "airwise",
+    "title": "Airwise",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Bilingual air quality forecast",
+    "tagline": "When is the air good enough to open the window",
+    "summary": "Airwise turns air quality measurements and forecasts into decisions instead of numbers: when to air the flat, when to go for a run, when to keep a child indoors. In Poland it reads the stations of the Chief Inspectorate of Environmental Protection (GIOŚ) and compares PM2.5, PM10, NO2 and O3 with WHO guidelines; the hourly forecast for any point on the map comes from Open-Meteo, and OpenAQ adds worldwide readings once its key is connected. It has a station map with a table beside it, browser alerts and a light and dark theme in Polish and English, and is the ground half of a pair with Skyboard.",
+    "metaDescription": "Airwise: air quality at your station from GIOŚ with an hourly Open-Meteo forecast and plain answers on when to air the room or go for a run.",
+    "shows": [
+      "Plain answers from the hourly forecast",
+      "Nearest GIOŚ station against WHO guidelines",
+      "Map of every station with a table alternative",
+      "Browser alerts at a level you choose",
+      "Forecast for any point from Open-Meteo"
+    ],
+    "stack": [
+      "Vue",
+      "TypeScript",
+      "Pinia",
+      "Apache ECharts",
+      "MapLibre GL"
+    ],
+    "live": "https://airwise.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "repo": "Citymatch-Platform-React",
+    "slug": "citymatch",
+    "title": "Citymatch",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Bilingual city ranking tool",
+    "tagline": "Find the city that fits your life",
+    "summary": "Citymatch helps with a big decision: where to live. You set weights for pay, housing, air, age, climate, size, jobs and commute and it ranks cities by how well they fit, with the ranking computed in the browser. Polish cities come from Statistics Poland (GUS BDL), the National Bank of Poland and the GIOŚ air monitoring service, and about 885 European cities from Eurostat's Urban Audit, so Wrocław can be compared with Leipzig or Porto on one scale. A monthly workflow refreshes the data; the site is prerendered in Polish and English with no backend and no tracking.",
+    "metaDescription": "Citymatch: rank Polish and European cities on pay, flat prices, air, climate and jobs with your own weights, from GUS, NBP, GIOŚ and Eurostat.",
+    "shows": [
+      "Sliders for eight weights with a live ranking",
+      "About 885 European cities from the Urban Audit",
+      "Head to head for two or three cities",
+      "Salary to square metres calculator",
+      "Shareable result in the address"
+    ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "React Router",
+      "Tailwind CSS",
+      "Apache ECharts"
+    ],
+    "live": "https://citymatch.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
     "repo": "Rollcall-Platform-Astro",
     "slug": "rollcall",
     "title": "Rollcall",
