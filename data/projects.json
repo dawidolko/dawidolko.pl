@@ -1,5 +1,91 @@
 [
   {
+    "repo": "Rollcall-Platform-Astro",
+    "slug": "rollcall",
+    "title": "Rollcall",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Bilingual parliamentary voting record",
+    "tagline": "Official voting records of the Polish Sejm and Polish MEPs",
+    "summary": "Rollcall is a bilingual (Polish and English) static reference site publishing official roll-call voting records of all 499 Sejm MPs and 53 Polish Members of the European Parliament straight from the Sejm API and the European Parliament Open Data API. It shows attendance, votes against one's own parliamentary club and every roll-call vote explained without political scores or rankings, with Pagefind full-text search across nearly two thousand generated pages, light and dark archival paper themes and WCAG 2.2 AA accessibility.",
+    "metaDescription": "Rollcall: official voting records of the Polish Sejm and Polish MEPs from the Sejm API and European Parliament Open Data, in Polish and English.",
+    "shows": [
+      "499 Sejm MPs and 53 Polish MEPs",
+      "Attendance and party-line dissent",
+      "Neutral SVG hemicycle with table fallback",
+      "Pagefind instant search",
+      "Daily automated data refresh"
+    ],
+    "stack": [
+      "Astro",
+      "Vue",
+      "TypeScript",
+      "Pagefind"
+    ],
+    "live": "https://rollcall.dawidolko.pl/pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "repo": "Verifirm-Platform-Preact",
+    "slug": "verifirm",
+    "title": "Verifirm",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Bilingual company verification tool",
+    "tagline": "Check a company before you pay it: KRS, VAT white list, VIES and GLEIF",
+    "summary": "Verifirm is a lightweight Preact and Vanilla Extract web application paired with a zero-logging Hono Cloudflare Worker that verifies Polish and European companies before a transfer or contract. It validates NIP, KRS, REGON, EU VAT, ISO 17442 LEI and Polish NRB/IBAN checksums directly in the browser, queries official registers (KRS, Ministry of Finance VAT white list, EU VIES, GLEIF and optional CEIDG) through the Worker and presents a clear verdict linking straight to every primary source.",
+    "metaDescription": "Verifirm: verify a Polish or EU company by NIP, KRS, REGON, VAT or LEI against KRS, MF VAT white list, VIES and GLEIF before paying.",
+    "shows": [
+      "Strict NIP, KRS, REGON, VAT, LEI and IBAN checksums",
+      "KRS, MF VAT white list, VIES and GLEIF registers",
+      "Zero-logging Hono Cloudflare Worker",
+      "Clear verdict with primary source links",
+      "Bilingual PL/EN and WCAG 2.2 AA"
+    ],
+    "stack": [
+      "Preact",
+      "TypeScript",
+      "Vanilla Extract",
+      "Hono",
+      "Cloudflare Workers"
+    ],
+    "live": "https://verifirm.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "repo": "Skyboard-Platform-React",
+    "slug": "skyboard",
+    "title": "Skyboard",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Bilingual airport departures and weather board",
+    "tagline": "Split-flap departures board, live airport METAR weather and runways",
+    "summary": "Skyboard is a bilingual React 19 and TanStack Query web application built around a split-flap departures board aesthetic, paired with a Hono Cloudflare Worker for AeroDataBox schedules and OpenSky aircraft positions. It ships with a live snapshot of 360 European and Polish airports (including all 15 scheduled Polish airports with active runways from OurAirports) and 359 live METAR weather observations from aviationweather.gov, a keyboard-accessible airport map and table, flight callsign pinning and an Airwise air-quality link.",
+    "metaDescription": "Skyboard: split-flap airport departures board with live METAR weather, active runways and AeroDataBox/OpenSky integration in Polish and English.",
+    "shows": [
+      "360 European airports and 15 Polish airports",
+      "Live METAR weather and VFR/MVFR/IFR badges",
+      "Split-flap dark board and blueprint light theme",
+      "Airport map with keyboard table alternative",
+      "Hono Cloudflare Worker for schedules and ADS-B"
+    ],
+    "stack": [
+      "React",
+      "TypeScript",
+      "TanStack Query",
+      "Hono",
+      "Cloudflare Workers"
+    ],
+    "live": "https://skyboard.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
     "repo": "frontend-skills",
     "slug": "frontend-skills",
     "title": "Frontend Skills",

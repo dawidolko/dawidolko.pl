@@ -1,4 +1,55 @@
 {
+  "rollcall": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/rollcall/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "verifirm": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/verifirm/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "skyboard": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/skyboard/desktop-1.webp",
+    "videoPoster": ""
+  },
   "frontend-skills": {
     "gallery": [
       {

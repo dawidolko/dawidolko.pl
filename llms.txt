@@ -15,6 +15,9 @@
 
 ## Projects
 
+- [Rollcall](https://dawidolko.pl/projects/rollcall/): Bilingual parliamentary voting record, Nov 2026 – present. Official voting records of the Polish Sejm and Polish MEPs.
+- [Verifirm](https://dawidolko.pl/projects/verifirm/): Bilingual company verification tool, Nov 2026 – present. Check a company before you pay it: KRS, VAT white list, VIES and GLEIF.
+- [Skyboard](https://dawidolko.pl/projects/skyboard/): Bilingual airport departures and weather board, Nov 2026 – present. Split-flap departures board, live airport METAR weather and runways.
 - [Frontend Skills](https://dawidolko.pl/projects/frontend-skills/): Open-source skills for AI coding agents, Nov 2026 – present. Front-end skills for every AI coding agent.
 - [Comment Moderator LLM](https://dawidolko.pl/projects/comment-moderator-llm/): LLM application, Nov 2026. Forum comment moderation with a local LLM and RAG over the forum rules.
 - [Student Assistant LLM](https://dawidolko.pl/projects/student-assistant-llm/): LLM application, Nov 2026. Polish student assistant on Bielik with RAG over university documents.
