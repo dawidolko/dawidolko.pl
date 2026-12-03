@@ -65,14 +65,14 @@
     "dateSource": "github",
     "kind": "Bilingual EV charging cost calculator",
     "tagline": "What charging an electric car really costs",
-    "summary": "Voltfare answers one question: how much does 100 km cost on electricity and how much on petrol? It puts the fuel prices of the EU Weekly Oil Bulletin next to the household electricity price from Eurostat, with a calculator for home charging, public AC and DC charging and petrol using your own consumption, a trip cost split into charging stops and price history. The charger finder and city pages are built and fill in once the Polish EIPA and Open Charge Map registers are connected. It is published in Polish and English with no tracking.",
-    "metaDescription": "Voltfare: how much 100 km costs on electricity and on petrol, from the EU Weekly Oil Bulletin and Eurostat household electricity prices.",
+    "summary": "Voltfare answers one question: how much does 100 km cost on electricity and how much on petrol? It reads the public charging prices of the Polish EIPA register, Open Charge Map, the EU Weekly Oil Bulletin and Eurostat household electricity prices, and shows the median DC and AC price per kWh, a charger finder on a map with every plug named, city pages, a calculator for home charging, public charging and petrol using your own consumption, a trip cost split into charging stops and price history. It is published in Polish and English with no tracking.",
+    "metaDescription": "Voltfare: public charging prices per kWh from the EIPA register, a charger finder and the cost of 100 km on electricity and on petrol.",
     "shows": [
+      "Median DC and AC charging price per kWh from EIPA",
+      "Charger finder on a map with plug types and power",
       "Electric or petrol cost per 100 km",
       "Trip cost split into charging stops",
-      "Fuel prices for every EU country",
-      "Electricity price history from Eurostat",
-      "Charger finder waiting for EIPA and Open Charge Map"
+      "Fuel and electricity prices for every EU country"
     ],
     "stack": [
       "Astro",
