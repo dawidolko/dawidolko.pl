@@ -35,7 +35,7 @@ const STATIC_PAGES = [
   ["/hobbies", "monthly", "0.7", "Hobbies", "Gaming setups, hardware builds and interests outside work."],
   ["/gallery", "monthly", "0.7", "Gallery", "Personal photographs."],
   ["/contact", "monthly", "0.8", "Contact", "Email and social profiles."],
-  ["/faq", "monthly", "0.6", "FAQ", "Questions about technologies, working style and interests."],
+  ["/faq", "monthly", "0.6", "FAQ", "Questions about his projects, stack, studies and how to contact him."],
 ];
 
 const file = (rel) => path.join(ROOT, rel);
