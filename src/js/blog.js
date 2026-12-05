@@ -168,7 +168,10 @@ const showImg = () => {
 		`;
   });
 };
-showImg();
+/* blog.html ships with the posts already rendered by scripts/prerender-blog.js,
+   so crawlers and readers without JavaScript get the text. Render here only
+   when that step has not run. */
+if (!blogAbout.querySelector(".about__wrapper2")) showImg();
 
 const smallImg = document.querySelectorAll(".about__img");
 

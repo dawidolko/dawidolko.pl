@@ -344,7 +344,8 @@
     ],
     "live": "",
     "video": "",
-    "private": false
+    "private": false,
+    "metaDescription": "A Python app that moderates forum comments with a local LLM on Ollama: categories, severity, a decision and a reason, with RAG over the rules."
   },
   {
     "repo": "StudentAssistant-LLM-Python",
@@ -579,7 +580,8 @@
     ],
     "live": "https://cvforge.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "metaDescription": "CVForge turns a form into a finished CV: six templates, an A4 print that matches the preview and a check like an applicant tracking system."
   },
   {
     "repo": "ReelCut-Platform",
@@ -912,7 +914,8 @@
     ],
     "live": "",
     "video": "https://youtu.be/ooIoa_PGRzk",
-    "private": false
+    "private": false,
+    "metaDescription": "MovieVault is a full-stack movie review platform inspired by IMDb and Filmweb: ratings, watchlists, statistics and weighted critic reviews."
   },
   {
     "repo": "SmartRecommender-Project-Django-React",
@@ -940,7 +943,8 @@
     ],
     "live": "https://project.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "metaTitle": "SmartRecommender: product recommendations | Dawid Olko"
   },
   {
     "repo": "",
@@ -996,7 +1000,8 @@
     ],
     "live": "https://workstation.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "metaTitle": "WorkStation: interactive hardware setup tour | Dawid Olko"
   },
   {
     "repo": "Comparison-ANFIS-Classical-Machine-Learning-Models-Python",
@@ -1216,7 +1221,8 @@
     ],
     "live": "",
     "video": "https://www.youtube.com/watch?v=WTi2i2wHPt0",
-    "private": false
+    "private": false,
+    "metaDescription": "Shop on Vue and Firestore is the serverless twin of a Laravel storefront: catalogue, baskets and checkout in Firestore, guarded by Firebase Auth."
   },
   {
     "repo": "Employees-List-Project-Laravel",
@@ -1299,7 +1305,8 @@
     ],
     "live": "",
     "video": "",
-    "private": false
+    "private": false,
+    "metaDescription": "Shop App is a full-stack shop: a Vue 3 storefront over a Laravel 11 API secured with Sanctum, with a basket kept per user in the database."
   },
   {
     "repo": "Weather-App-Laravel-React",
@@ -1355,7 +1362,8 @@
     ],
     "live": "",
     "video": "https://www.youtube.com/shorts/CwdRK33g_8U",
-    "private": false
+    "private": false,
+    "metaDescription": "WiFiDirect File Transfer moves files between two Android phones over Wi-Fi Direct, with no server, no upload and no shared network."
   },
   {
     "repo": "dawidolko.pl",
@@ -1410,7 +1418,8 @@
     ],
     "live": "",
     "video": "https://youtu.be/Rjnw00AN1Xw",
-    "private": false
+    "private": false,
+    "metaDescription": "Language Courses is a Laravel enrolment platform: browse courses, see lessons and teachers, pick a date and check out into real enrolments."
   },
   {
     "repo": "TechByte-Project-Laravel",
@@ -1466,7 +1475,8 @@
     ],
     "live": "",
     "video": "https://www.youtube.com/watch?v=uPIp8MLDDec",
-    "private": false
+    "private": false,
+    "metaDescription": "RentalVOD rents films: browse the catalogue, fill a basket and get a loan with a return date, plus premium titles, loyalty points and referrals."
   },
   {
     "repo": "WidgetMart-Project-HTML-CSS-JS",
@@ -1632,7 +1642,8 @@
     "video": "",
     "private": false,
     "credit": "Based on Portfolio_OS_Theme by Srinibas Biswal",
-    "creditUrl": "https://github.com/srinibasbiswal/Portfolio_OS_Theme"
+    "creditUrl": "https://github.com/srinibasbiswal/Portfolio_OS_Theme",
+    "metaTitle": "Windows Desktop Portfolio: a CV that boots | Dawid Olko"
   },
   {
     "repo": "Ubuntu-Simulaing-System-GUI",
@@ -1661,7 +1672,8 @@
     "video": "",
     "private": false,
     "credit": "Based on vivek9patel.github.io by Vivek Patel",
-    "creditUrl": "https://github.com/vivek9patel/vivek9patel.github.io"
+    "creditUrl": "https://github.com/vivek9patel/vivek9patel.github.io",
+    "metaTitle": "Ubuntu Desktop Portfolio: GNOME as a website | Dawid Olko"
   },
   {
     "repo": "Linux-Simulaing-System-GUI",
@@ -1690,7 +1702,8 @@
     "video": "",
     "private": false,
     "credit": "Based on GoodManWEN.github.io by GoodManWEN",
-    "creditUrl": "https://github.com/GoodManWEN/GoodManWEN.github.io"
+    "creditUrl": "https://github.com/GoodManWEN/GoodManWEN.github.io",
+    "metaTitle": "Deepin Desktop Portfolio: a blog in a desktop | Dawid Olko"
   },
   {
     "repo": "Macos-Simulaing-System-GUI",
@@ -1720,7 +1733,8 @@
     "video": "",
     "private": false,
     "credit": "Based on playground-macos by Xiaohan Zou",
-    "creditUrl": "https://github.com/Renovamen/playground-macos"
+    "creditUrl": "https://github.com/Renovamen/playground-macos",
+    "metaTitle": "macOS Desktop Portfolio: dock and launchpad | Dawid Olko"
   },
   {
     "repo": "Website-Templates",
@@ -1798,7 +1812,8 @@
     ],
     "live": "https://olkodawid.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "metaDescription": "A personal website built as a single-page React app: dark theme, project cards, a photo blog with a lightbox, a PDF résumé viewer and a GitHub calendar."
   },
   {
     "repo": "Wordpress-Cinema-Docker",
