@@ -11,7 +11,7 @@
 - [Hobbies](https://dawidolko.pl/hobbies): Gaming setups, hardware builds and interests outside work.
 - [Gallery](https://dawidolko.pl/gallery): Personal photographs.
 - [Contact](https://dawidolko.pl/contact): Email and social profiles.
-- [FAQ](https://dawidolko.pl/faq): Questions about technologies, working style and interests.
+- [FAQ](https://dawidolko.pl/faq): Questions about his projects, stack, studies and how to contact him.
 
 ## Projects
 
