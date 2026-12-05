@@ -7,10 +7,11 @@
     "build:css": "sass src/styles/main.scss:docs/assets/css/main.css --style compressed",
     "watch:css": "sass --watch src/styles/main.scss:docs/assets/css/main.css",
     "build:js": "webpack --mode production",
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --test tests/seo.test.js",
     "build": "webpack --mode production",
     "start": "webpack serve --open --mode development",
-    "generate:projects": "node scripts/generate-projects.js"
+    "generate:projects": "node scripts/generate-projects.js",
+    "prerender:blog": "node scripts/prerender-blog.js"
   },
   "repository": {
     "type": "git",

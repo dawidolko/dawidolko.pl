@@ -122,25 +122,64 @@ const describeShot = (name) => {
   return `screenshot ${name.replace(/\D/g, "")}`;
 };
 
+/*
+ * Search results show about 50-60 characters of a title. The project name and
+ * kind come first and the name last; longer variants are tried until one lands
+ * in that range, and the old 30-60 window is the fallback for long names.
+ */
 function pageTitle(p) {
-  const options = [`${p.title}: ${p.kind} | Dawid Olko`, `${p.title} - ${p.kind}`, `${p.title} project | Dawid Olko`, `${p.title} by Dawid Olko`];
-  return options.find((t) => t.length >= 30 && t.length <= 60);
+  if (p.metaTitle) return p.metaTitle;
+  const options = [
+    `${p.title}: ${p.kind} | Dawid Olko`,
+    `${p.title}: ${p.kind} | Dawid Olko portfolio`,
+    `${p.title} project: ${p.kind} | Dawid Olko`,
+    `${p.title} project: ${p.kind} | Dawid Olko portfolio`,
+    `${p.title} - ${p.kind}`,
+    `${p.title} project | Dawid Olko`,
+    `${p.title} by Dawid Olko`,
+  ];
+  return options.find((t) => t.length >= 50 && t.length <= 60) || options.find((t) => t.length >= 30 && t.length <= 60);
 }
 
+/*
+ * Closing calls to action, short to long. Every project page lists its stack and
+ * how it was built, so each of these promises something the page has.
+ */
+const CALLS_TO_ACTION = ["See it.", "See the project.", "See how it was built.", "See the stack and how it was built.", "Read what it does and how it was built."];
+
+/*
+ * A description of 140-160 characters that ends with a call to action: the
+ * written metaDescription or the summary, cut at a sentence end, plus the call
+ * to action that makes it fit. When nothing lands in range, the longest text
+ * under 160 characters wins, so a short summary is never padded with filler.
+ */
 function pageDescription(p) {
-  if (p.metaDescription) return p.metaDescription;
-  const sentences = p.summary.split(/(?<=[.!?])\s+(?=[A-Z0-9"])/);
-  let text = sentences[0];
-  for (const next of sentences.slice(1)) {
-    if (text.length >= 70) break;
-    text += ` ${next}`;
-  }
-  if (text.length < 70) text = `${p.tagline}. ${text}`;
-  if (text.length > 160) {
-    const cut = text.slice(0, 157);
-    text = `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:—–-]+$/, "").trim()}...`;
-  }
-  return text;
+  const source = p.metaDescription || `${p.summary}`;
+  const sentences = source.split(/(?<=[.!?])\s+(?=[A-Z0-9"])/);
+  if (!p.metaDescription && sentences[0].length < 70) sentences.unshift(`${p.tagline}.`);
+  const bases = sentences.map((_, i) => sentences.slice(0, sentences.length - i).join(" "));
+  const candidates = [...bases.flatMap((base) => CALLS_TO_ACTION.map((cta) => `${base} ${cta}`)), ...bases];
+  const inRange = candidates.find((c) => c.length >= 140 && c.length <= 160);
+  if (inRange) return inRange;
+  const fitting = candidates.filter((c) => c.length >= 70 && c.length <= 160).sort((a, b) => b.length - a.length)[0];
+  if (fitting) return fitting;
+  const cut = bases[bases.length - 1].slice(0, 157);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:—–-]+$/, "").trim()}...`;
+}
+
+/*
+ * JSON for an inline <script type="application/ld+json">. Project data is
+ * authored here, but a "</script>" inside any value would still end the tag
+ * early, so < > & and the two Unicode line separators are escaped; JSON parsers
+ * read the escapes back as the same characters.
+ */
+function jsonLd(data, space) {
+  return JSON.stringify(data, null, space)
+    .replace(/</g, "\\u003c")
+    .replace(/>/g, "\\u003e")
+    .replace(/&/g, "\\u0026")
+    .replace(/\u2028/g, "\\u2028")
+    .replace(/\u2029/g, "\\u2029");
 }
 
 const sectionBetween = (html, open, close) => html.slice(html.indexOf(open), html.indexOf(close) + close.length);
@@ -277,8 +316,8 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=8" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
-    <script type="application/ld+json">${JSON.stringify(work)}</script>
-    <script type="application/ld+json">${JSON.stringify(breadcrumbs)}</script>
+    <script type="application/ld+json">${jsonLd(work)}</script>
+    <script type="application/ld+json">${jsonLd(breadcrumbs)}</script>
     <script src="/a11y/a11y-panel.js" data-accent="#9b00c2" defer></script>
   </head>
   <body class="project-page">
@@ -410,7 +449,7 @@ ${cards}
 }
 
 function collectionJsonLd() {
-  return JSON.stringify(
+  return jsonLd(
     {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
@@ -514,6 +553,7 @@ async function videoPosters(sharp) {
 
 function audit(rows) {
   const problems = [];
+  const notes = [];
   const banned = /\bCMS\b/;
   const seen = new Set();
   for (const p of projects) {
@@ -523,11 +563,15 @@ function audit(rows) {
   for (const { slug, title, description } of rows) {
     if (!title || title.length < 30 || title.length > 60) problems.push(`${slug}: title "${title}"`);
     if (description.length < 70 || description.length > 160) problems.push(`${slug}: description ${description.length}`);
+    /* The SEO targets are 50-60 and 140-160; short of them is reported, not fatal. */
+    if (title && title.length < 50) notes.push(`${slug}: title ${title.length} characters`);
+    if (description.length < 140) notes.push(`${slug}: description ${description.length} characters`);
     for (const value of [title, description]) {
       if (seen.has(value)) problems.push(`${slug}: duplicate "${value}"`);
       seen.add(value);
     }
   }
+  if (notes.length) console.warn(`Below the SEO target length:\n${notes.join("\n")}`);
   if (problems.length) {
     console.error(problems.join("\n"));
     process.exit(1);
@@ -584,4 +628,7 @@ async function main() {
   console.log(`${projects.length} project pages, ${changed.size} changed, ${withMedia} with screenshots.`);
 }
 
-main();
+/* Run as a script it builds the site; required by a test it only exposes helpers. */
+if (require.main === module) main();
+
+module.exports = { jsonLd, pageDescription, pageTitle };
