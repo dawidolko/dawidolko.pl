@@ -409,10 +409,11 @@ html[data-pwa='ios'] .sk-support .sk-install {
 }
 
 /*
- * On phones the page end clears the two floating buttons (support and
- * accessibility) in the bottom-left corner, so no footer link sits under them.
+ * Until the footer content leaves a wide enough margin (1300px), the page end
+ * clears the two floating buttons (support and accessibility) in the
+ * bottom-left corner, so no footer text sits under them.
  */
-@media (max-width: 809px) {
+@media (max-width: 1299px) {
   .footer {
     padding-bottom: 136px;
   }
