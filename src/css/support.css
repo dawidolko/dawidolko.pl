@@ -51,7 +51,7 @@
   font-family: inherit;
 }
 
-.sk-support__lead {
+.sk-support .sk-support__lead {
   margin: 0;
   font-size: 15px;
   font-weight: 600;
@@ -59,18 +59,21 @@
   color: var(--sk-fg);
 }
 
-.sk-support__actions {
+.sk-support .sk-support__actions {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
   gap: 8px;
+  margin: 0;
+  padding: 0;
 }
 
-.sk-btn {
+.sk-support .sk-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
   min-height: 44px;
+  margin: 0;
   padding: 8px 16px;
   border: 1px solid var(--sk-border);
   border-radius: var(--sk-radius);
@@ -80,55 +83,62 @@
   font-size: 14px;
   font-weight: 600;
   line-height: 1.2;
+  letter-spacing: normal;
   text-align: center;
   text-decoration: none;
+  text-transform: none;
   white-space: nowrap;
+  box-shadow: none;
   cursor: pointer;
   transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
 }
 
-.sk-btn:hover {
+.sk-support .sk-btn:hover {
   border-color: var(--sk-accent);
   background: var(--sk-bg-hover, var(--sk-bg));
   color: var(--sk-fg);
   text-decoration: none;
 }
 
-.sk-btn:focus-visible {
+.sk-support .sk-btn:focus-visible {
   outline: 2px solid var(--sk-focus, var(--sk-accent));
   outline-offset: 2px;
 }
 
-.sk-btn svg {
+.sk-support .sk-btn svg {
   flex: none;
   width: 18px;
   height: 18px;
 }
 
-.sk-btn .sk-heart {
+.sk-support .sk-btn .sk-heart {
   width: 14px;
   height: 14px;
   color: #db61a2;
 }
 
 .sk-install {
-  display: none;
   justify-self: start;
 }
 
-html[data-pwa='prompt'] .sk-install,
-html[data-pwa='ios'] .sk-install {
+.sk-support .sk-install {
+  display: none;
+  grid-column: 1 / -1;
+}
+
+html[data-pwa='prompt'] .sk-support .sk-install,
+html[data-pwa='ios'] .sk-support .sk-install {
   display: inline-flex;
 }
 
-.sk-hint {
+.sk-support .sk-hint {
   margin: 0;
   font-size: 13px;
   line-height: 1.45;
   color: var(--sk-muted, var(--sk-fg));
 }
 
-.sk-sr {
+.sk-support .sk-sr {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -141,27 +151,269 @@ html[data-pwa='ios'] .sk-install {
 }
 
 @media (max-width: 400px) {
-  .sk-support__actions {
-    grid-template-columns: 1fr;
-  }
-
   .sk-install {
     justify-self: stretch;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .sk-btn {
+  .sk-support .sk-btn {
     transition: none;
   }
-}
-
-.sk-support__actions .sk-install {
-  grid-column: 1 / -1;
 }
 
 @media (max-width: 400px) {
   .footer__support .sk-install {
     justify-self: stretch;
+  }
+}
+
+/* Navbar support entry (see src/js/navSupport.js). */
+.nsup {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+}
+
+.nsup .nsup__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  min-width: 40px;
+  margin: 0;
+  padding: 6px 12px;
+  border: 1px solid var(--nsup-border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--nsup-fg);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.nsup .nsup__btn:hover,
+.nsup .nsup__btn[aria-expanded='true'] {
+  border-color: var(--nsup-accent);
+  background: var(--nsup-hover);
+}
+
+.nsup .nsup__btn:focus-visible {
+  outline: 2px solid var(--nsup-focus, var(--nsup-accent));
+  outline-offset: 2px;
+}
+
+.nsup .nsup__btn svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  color: #db61a2;
+}
+
+.nsup .nsup__panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 1000;
+  width: 272px;
+  max-width: calc(100vw - 24px);
+  padding: 12px;
+  border: 1px solid var(--nsup-border);
+  border-radius: var(--nsup-radius, 12px);
+  background: var(--nsup-bg);
+  color: var(--nsup-fg);
+  box-shadow: 0 12px 32px rgb(0 0 0 / 22%);
+  text-align: left;
+}
+
+.nsup .nsup__panel[hidden] {
+  display: none;
+}
+
+.nsup .nsup__lead,
+.nsup-menu .nsup__lead {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--nsup-fg);
+}
+
+.nsup .nsup__opt,
+.nsup-menu .nsup__opt {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  border-radius: calc(var(--nsup-radius, 12px) - 4px);
+  color: var(--nsup-fg);
+  text-decoration: none;
+  text-align: left;
+}
+
+.nsup .nsup__opt + .nsup__opt {
+  margin-top: 4px;
+}
+
+.nsup .nsup__opt:hover,
+.nsup-menu .nsup__opt:hover {
+  border-color: var(--nsup-border);
+  background: var(--nsup-hover);
+  color: var(--nsup-fg);
+  text-decoration: none;
+}
+
+.nsup .nsup__opt:focus-visible,
+.nsup-menu .nsup__opt:focus-visible {
+  outline: 2px solid var(--nsup-focus, var(--nsup-accent));
+  outline-offset: 1px;
+}
+
+.nsup .nsup__opt svg,
+.nsup-menu .nsup__opt svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
+.nsup .nsup__opt span,
+.nsup-menu .nsup__opt span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.nsup .nsup__opt strong,
+.nsup-menu .nsup__opt strong {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.nsup .nsup__opt small,
+.nsup-menu .nsup__opt small {
+  font-size: 12px;
+  line-height: 1.3;
+  color: var(--nsup-muted, var(--nsup-fg));
+}
+
+.nsup-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--nsup-border);
+}
+
+.nsup-menu .nsup__opt {
+  justify-content: flex-start;
+  width: 100%;
+  border-color: var(--nsup-border);
+  background: var(--nsup-bg);
+}
+
+.nsup .nsup__sr,
+.nsup-menu .nsup__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (min-width: 768px) and (max-width: 1100px) {
+  .nsup .nsup__btn {
+    padding: 6px;
+    justify-content: center;
+  }
+
+  .nsup .nsup__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nsup .nsup__btn {
+    transition: none;
+  }
+}
+
+.nav__support {
+  --nsup-fg: #f0f0f0;
+  --nsup-muted: #b5b5b5;
+  --nsup-bg: #161917;
+  --nsup-hover: #222622;
+  --nsup-border: #3b403c;
+  --nsup-accent: #d264f5;
+  --nsup-focus: #f0f0f0;
+  --nsup-radius: 8px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  max-width: 280px;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.nav__support .nsup {
+  display: none;
+}
+
+/*
+ * The open phone menu scrolls, and its end clears the floating support and
+ * accessibility buttons in the bottom corner.
+ */
+@media (max-width: 809px) {
+  .nav__links {
+    justify-content: safe center;
+    overflow-y: auto;
+    padding-bottom: 136px;
+  }
+}
+
+@media (min-width: 810px) {
+  .nav__support {
+    width: auto;
+    max-width: none;
+    margin-left: 0.5em;
+  }
+
+  .nav__support .nsup {
+    display: inline-flex;
+  }
+
+  .nav__support .nsup-menu {
+    display: none;
+  }
+}
+
+/*
+ * On phones the page end clears the two floating buttons (support and
+ * accessibility) in the bottom-left corner, so no footer link sits under them.
+ */
+@media (max-width: 809px) {
+  .footer {
+    padding-bottom: 136px;
   }
 }

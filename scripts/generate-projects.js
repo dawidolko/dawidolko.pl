@@ -324,6 +324,8 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="stylesheet" href="/src/css/support.css?v=1" />
     <script src="/pwa.js" defer></script>
+    <script src="/src/js/navSupport.js" defer></script>
+    <script src="/support/support-button.js" defer></script>
   </head>
   <body class="project-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
