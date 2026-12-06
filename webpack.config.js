@@ -1,4 +1,17 @@
+const fs = require('fs');
 const path = require('path');
+
+/*
+ * Pages load their scripts straight from src/js and the site root, so this
+ * build is a check, not a bundle the site ships: every page script and the
+ * PWA files must parse and bundle cleanly. The output in dist/ is ignored.
+ */
+const pageScripts = Object.fromEntries(
+  fs
+    .readdirSync(path.resolve(__dirname, 'src/js'))
+    .filter((file) => file.endsWith('.js'))
+    .map((file) => [path.basename(file, '.js'), `./src/js/${file}`]),
+);
 
 module.exports = {
   /*
@@ -6,11 +19,11 @@ module.exports = {
    */
   mode: 'development',
 
-  entry: './src/index.js',
+  entry: { ...pageScripts, pwa: './pwa.js', sw: './sw.js' },
 
   output: {
     path: path.resolve(__dirname, 'dist'),
-    filename: 'bundle.js',
+    filename: '[name].js',
   },
 
   devServer: {

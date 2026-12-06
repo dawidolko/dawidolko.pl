@@ -1,0 +1,167 @@
+/*
+ * Support block (GitHub Sponsors, Buy Coffee) and the "Install app" button.
+ * It sits above the footer row on every page and once more on the contact
+ * page, in the site's dark palette with the purple accent.
+ */
+.sk-support {
+  --sk-fg: #f0f0f0;
+  --sk-muted: #b5b5b5;
+  --sk-bg: #1a1d1b;
+  --sk-bg-hover: #222622;
+  --sk-border: #3b403c;
+  --sk-accent: #d264f5;
+  --sk-focus: #f0f0f0;
+  --sk-radius: 5px;
+}
+
+.footer__support {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5em;
+  padding-bottom: 1.5em;
+  border-bottom: 1px solid #262a27;
+}
+
+.footer__support .sk-support,
+.info .sk-support {
+  align-items: center;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer__support .sk-support__actions,
+.info .sk-support__actions {
+  width: 100%;
+}
+
+.footer__support .sk-install {
+  justify-self: center;
+}
+
+.info .sk-support {
+  margin-top: 2.4em;
+}
+
+.sk-support {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 448px;
+  font-family: inherit;
+}
+
+.sk-support__lead {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--sk-fg);
+}
+
+.sk-support__actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 8px;
+}
+
+.sk-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--sk-border);
+  border-radius: var(--sk-radius);
+  background: var(--sk-bg);
+  color: var(--sk-fg);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.sk-btn:hover {
+  border-color: var(--sk-accent);
+  background: var(--sk-bg-hover, var(--sk-bg));
+  color: var(--sk-fg);
+  text-decoration: none;
+}
+
+.sk-btn:focus-visible {
+  outline: 2px solid var(--sk-focus, var(--sk-accent));
+  outline-offset: 2px;
+}
+
+.sk-btn svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+}
+
+.sk-btn .sk-heart {
+  width: 14px;
+  height: 14px;
+  color: #db61a2;
+}
+
+.sk-install {
+  display: none;
+  justify-self: start;
+}
+
+html[data-pwa='prompt'] .sk-install,
+html[data-pwa='ios'] .sk-install {
+  display: inline-flex;
+}
+
+.sk-hint {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--sk-muted, var(--sk-fg));
+}
+
+.sk-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 400px) {
+  .sk-support__actions {
+    grid-template-columns: 1fr;
+  }
+
+  .sk-install {
+    justify-self: stretch;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sk-btn {
+    transition: none;
+  }
+}
+
+.sk-support__actions .sk-install {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 400px) {
+  .footer__support .sk-install {
+    justify-self: stretch;
+  }
+}

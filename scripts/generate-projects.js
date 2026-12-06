@@ -319,6 +319,11 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <script type="application/ld+json">${jsonLd(work)}</script>
     <script type="application/ld+json">${jsonLd(breadcrumbs)}</script>
     <script src="/a11y/a11y-panel.js" data-accent="#9b00c2" defer></script>
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#101311" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/src/css/support.css?v=1" />
+    <script src="/pwa.js" defer></script>
   </head>
   <body class="project-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
