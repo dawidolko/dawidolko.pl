@@ -51,6 +51,16 @@ SASS partials live in `src/sass/` and compile to `src/css/main.css`.
 file — including the accessibility block. Reconcile the two before recompiling;
 do not run the build blind.
 
+## Project dates
+
+`data/projects.json` is the source for this site, the GitHub profile README and the portfolio. A project's
+`end` is `present` only while it is really worked on as a living thing (Skribly, this site, the portfolio,
+the CV, MP Industries). Every other project ends in the month of its last feature commit: commits that only
+touch the README, badges, licences, SEO, accessibility, the footer, support links, PWA files, shared syncs or
+data snapshots do not count. Such dates carry `dateSource: "git"`. After a change run
+`npm run generate:projects`, then `npm run projects:sync` in the portfolio and
+`node scripts/build-readme.mjs` in the profile repository.
+
 ## Before finishing
 
 - [ ] `npm run build` succeeds.

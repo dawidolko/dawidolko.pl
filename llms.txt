@@ -15,23 +15,23 @@
 
 ## Projects
 
-- [Fleetscope](https://dawidolko.pl/projects/fleetscope/): Bilingual vehicle registration statistics, Nov 2026 – present. What the roads really drive: official registration data from Poland's CEPiK register and Eurostat.
-- [Revline](https://dawidolko.pl/projects/revline/): Bilingual motoring news and recalls feed, Nov 2026 – present. Motoring news and safety recalls for the cars you care about.
-- [Voltfare](https://dawidolko.pl/projects/voltfare/): Bilingual EV charging cost calculator, Nov 2026 – present. What charging an electric car really costs.
-- [RigReady](https://dawidolko.pl/projects/rigready/): Bilingual game deals and requirements checker, Nov 2026 – present. Game deals that your PC can actually run.
-- [Ratepulse](https://dawidolko.pl/projects/ratepulse/): Bilingual exchange rate and gold tracker, Nov 2026 – present. Currencies and gold, with the story behind the numbers.
-- [Airwise](https://dawidolko.pl/projects/airwise/): Bilingual air quality forecast, Nov 2026 – present. When is the air good enough to open the window.
-- [Citymatch](https://dawidolko.pl/projects/citymatch/): Bilingual city ranking tool, Nov 2026 – present. Find the city that fits your life.
-- [Rollcall](https://dawidolko.pl/projects/rollcall/): Bilingual parliamentary voting record, Nov 2026 – present. Official voting records of the Polish Sejm and Polish MEPs.
-- [Verifirm](https://dawidolko.pl/projects/verifirm/): Bilingual company verification tool, Nov 2026 – present. Check a company before you pay it: KRS, VAT white list, VIES and GLEIF.
-- [Skyboard](https://dawidolko.pl/projects/skyboard/): Bilingual airport departures and weather board, Nov 2026 – present. Split-flap departures board, live airport METAR weather and runways.
-- [Frontend Skills](https://dawidolko.pl/projects/frontend-skills/): Open-source skills for AI coding agents, Nov 2026 – present. Front-end skills for every AI coding agent.
+- [Fleetscope](https://dawidolko.pl/projects/fleetscope/): Bilingual vehicle registration statistics, Nov 2026 – Dec 2026. What the roads really drive: official registration data from Poland's CEPiK register and Eurostat.
+- [Revline](https://dawidolko.pl/projects/revline/): Bilingual motoring news and recalls feed, Nov 2026 – Dec 2026. Motoring news and safety recalls for the cars you care about.
+- [Voltfare](https://dawidolko.pl/projects/voltfare/): Bilingual EV charging cost calculator, Nov 2026 – Dec 2026. What charging an electric car really costs.
+- [RigReady](https://dawidolko.pl/projects/rigready/): Bilingual game deals and requirements checker, Nov 2026 – Dec 2026. Game deals that your PC can actually run.
+- [Ratepulse](https://dawidolko.pl/projects/ratepulse/): Bilingual exchange rate and gold tracker, Nov 2026 – Dec 2026. Currencies and gold, with the story behind the numbers.
+- [Airwise](https://dawidolko.pl/projects/airwise/): Bilingual air quality forecast, Nov 2026 – Dec 2026. When is the air good enough to open the window.
+- [Citymatch](https://dawidolko.pl/projects/citymatch/): Bilingual city ranking tool, Nov 2026 – Dec 2026. Find the city that fits your life.
+- [Rollcall](https://dawidolko.pl/projects/rollcall/): Bilingual parliamentary voting record, Nov 2026 – Dec 2026. Official voting records of the Polish Sejm and Polish MEPs.
+- [Verifirm](https://dawidolko.pl/projects/verifirm/): Bilingual company verification tool, Nov 2026 – Dec 2026. Check a company before you pay it: KRS, VAT white list, VIES and GLEIF.
+- [Skyboard](https://dawidolko.pl/projects/skyboard/): Bilingual airport departures and weather board, Nov 2026 – Dec 2026. Split-flap departures board, live airport METAR weather and runways.
+- [Frontend Skills](https://dawidolko.pl/projects/frontend-skills/): Open-source skills for AI coding agents, Nov 2026. Front-end skills for every AI coding agent.
 - [Comment Moderator LLM](https://dawidolko.pl/projects/comment-moderator-llm/): LLM application, Nov 2026. Forum comment moderation with a local LLM and RAG over the forum rules.
 - [Student Assistant LLM](https://dawidolko.pl/projects/student-assistant-llm/): LLM application, Nov 2026. Polish student assistant on Bielik with RAG over university documents.
 - [Marketing Creator LLM](https://dawidolko.pl/projects/marketing-creator-llm/): LLM application, Nov 2026. Marketing copy from a local LLM, from typed facts or a product photo.
 - [Skribly](https://dawidolko.pl/projects/skribly/): Developer tools for AI coding agents, Oct 2026 – present. From a task to an approved commit.
 - [CV](https://dawidolko.pl/projects/cv/): Static résumé website, Sep 2026 – present. The page is the source, the PDF is the export.
-- [ZbudujKompa](https://dawidolko.pl/projects/zbudujkompa/): Bilingual reference website for PC builders, Jul 2026 – present. Build your PC without guessing.
+- [ZbudujKompa](https://dawidolko.pl/projects/zbudujkompa/): Bilingual reference website for PC builders, Jul 2026 – Dec 2026. Build your PC without guessing.
 - [MP Industries](https://dawidolko.pl/projects/mp-industries/): Laravel company website, Jun 2025 – present. Four businesses, one website.
 - [CVForge](https://dawidolko.pl/projects/cvforge/): CV builder that runs in the browser, Aug 2026 – Sep 2026. The preview is the print.
 - [ReelCut](https://dawidolko.pl/projects/reelcut/): Video editor that runs in the browser, Aug 2026 – Sep 2026. The footage never leaves the tab.
@@ -62,7 +62,7 @@
 - [Shop App](https://dawidolko.pl/projects/shop-app/): Full-stack Laravel and Vue shop, Feb 2025. A basket that survives the browser.
 - [Weather App](https://dawidolko.pl/projects/weather-app/): Full-stack Laravel and React weather app, Jan 2025. Weather that remembers.
 - [WiFiDirect File Transfer](https://dawidolko.pl/projects/wifidirect-file-transfer/): Android application, Nov 2024 – Jan 2025. Two phones, no network.
-- [dawidolko.pl](https://dawidolko.pl/projects/dawidolko-pl/): Personal website without a framework, Jan 2023 – Dec 2024. Multi-page personal website built from scratch.
+- [dawidolko.pl](https://dawidolko.pl/projects/dawidolko-pl/): Personal website without a framework, Jan 2023 – present. Multi-page personal website built from scratch.
 - [Language Courses](https://dawidolko.pl/projects/language-courses/): Laravel course enrolment platform, May 2024 – Jun 2024. Enrolment, not just a catalogue.
 - [TechByte](https://dawidolko.pl/projects/techbyte/): Laravel computer store on Oracle, Mar 2024 – May 2024. A shop that runs on Oracle.
 - [RentalVOD](https://dawidolko.pl/projects/rentalvod/): Laravel film rental platform, Apr 2024 – May 2024. Rules the admin can rewrite.
@@ -72,10 +72,10 @@
 - [FitnessGym](https://dawidolko.pl/projects/fitnessgym/): React marketing site with a shop, Mar 2023 – Apr 2023. A gym site with a shop attached.
 - [F1 Zone](https://dawidolko.pl/projects/f1-zone/): Poster shop in plain JavaScript, Feb 2023 – Mar 2023. A poster shop without a framework.
 - [Windows Desktop Portfolio](https://dawidolko.pl/projects/windows-desktop-portfolio/): Portfolio shaped like a Windows desktop, Apr 2024. A portfolio that boots.
-- [Ubuntu Desktop Portfolio](https://dawidolko.pl/projects/ubuntu-desktop-portfolio/): Portfolio shaped like an Ubuntu desktop, Jul 2023. GNOME, rebuilt as a static site.
-- [Deepin Desktop Portfolio](https://dawidolko.pl/projects/deepin-desktop-portfolio/): Portfolio shaped like a Deepin desktop, Jun 2023. A desktop with a blog inside it.
-- [macOS Desktop Portfolio](https://dawidolko.pl/projects/macos-desktop-portfolio/): Portfolio shaped like a macOS desktop, Jun 2023. The dock, the launchpad and the animations.
-- [Website Templates](https://dawidolko.pl/projects/website-templates/): Collection of HTML templates, Jul 2023. 170 templates, all of them openable.
-- [GitHub Achievements](https://dawidolko.pl/projects/github-achievements/): Reference site for GitHub badges, Jul 2023. Every badge, with the numbers behind it.
-- [Portfolio](https://dawidolko.pl/projects/portfolio/): React personal portfolio, Feb 2026. Personal portfolio website of Dawid Olko.
+- [Ubuntu Desktop Portfolio](https://dawidolko.pl/projects/ubuntu-desktop-portfolio/): Portfolio shaped like an Ubuntu desktop, Jul 2023 – Apr 2024. GNOME, rebuilt as a static site.
+- [Deepin Desktop Portfolio](https://dawidolko.pl/projects/deepin-desktop-portfolio/): Portfolio shaped like a Deepin desktop, Jun 2023 – Apr 2024. A desktop with a blog inside it.
+- [macOS Desktop Portfolio](https://dawidolko.pl/projects/macos-desktop-portfolio/): Portfolio shaped like a macOS desktop, Jun 2023 – Apr 2024. The dock, the launchpad and the animations.
+- [Website Templates](https://dawidolko.pl/projects/website-templates/): Collection of HTML templates, Jul 2023 – Apr 2024. 170 templates, all of them openable.
+- [GitHub Achievements](https://dawidolko.pl/projects/github-achievements/): Reference site for GitHub badges, Jul 2023 – Apr 2024. Every badge, with the numbers behind it.
+- [Portfolio](https://dawidolko.pl/projects/portfolio/): React personal portfolio, Feb 2026 – present. Personal portfolio website of Dawid Olko.
 - [WordPress Cinema](https://dawidolko.pl/projects/wordpress-cinema/): WordPress site run in Docker, Feb 2025. A cinema in two containers.

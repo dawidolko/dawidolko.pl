@@ -259,6 +259,7 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     image: ogImage,
     author: person,
     dateCreated: isoMonth(p.start),
+    ...(MONTHS.includes(String(p.end).split(" ")[0]) ? { dateModified: isoMonth(p.end) } : {}),
     keywords: p.stack.join(", "),
     inLanguage: "en",
   };
