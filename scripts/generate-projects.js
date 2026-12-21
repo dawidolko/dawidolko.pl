@@ -325,6 +325,9 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="stylesheet" href="/src/css/support.css?v=1" />
     <script src="/pwa.js" defer></script>
+    <link rel="stylesheet" href="/skribly/skribly-gate.css?v=1" />
+    <link rel="stylesheet" href="/src/css/phone.css?v=1" />
+    <script src="/skribly/skribly-gate.js?v=1" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
   </head>

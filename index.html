@@ -126,6 +126,9 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="stylesheet" href="/src/css/support.css?v=1" />
     <script src="/pwa.js" defer></script>
+    <link rel="stylesheet" href="/skribly/skribly-gate.css?v=1" />
+    <link rel="stylesheet" href="/src/css/phone.css?v=1" />
+    <script src="/skribly/skribly-gate.js?v=1" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
   </head>
@@ -147,6 +150,7 @@
           <li><a class="nav__link" href="/" aria-current="page">home</a></li>
           <li><a class="nav__link" href="/studies">studies</a></li>
           <li><a class="nav__link" href="/projects">projects</a></li>
+          <li><a class="nav__link skg-link" href="https://skribly.pl/" data-skribly-gate><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>skribly</a></li>
           <li><a class="nav__link" href="/contact">contact</a></li>
           <li><a class="nav__link" href="/gallery">gallery</a></li>
           <li><a class="nav__link" href="/faq">faq</a></li>
@@ -205,6 +209,40 @@
     </header>
 
     <main id="main-content" tabindex="-1">
+      <section class="skg-band" aria-labelledby="skribly-title">
+        <div class="skg-band__in">
+          <div>
+            <p class="skg-band__lead">My largest project</p>
+            <h2 class="skg-band__title" id="skribly-title"><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>Skribly</h2>
+            <p class="skg-band__text">
+              Tools for people who work with AI coding agents, from a task to an
+              approved commit. I build it with four friends: a desktop app, a set of
+              skills, an issue tracker and the design system under all of them.
+            </p>
+            <dl class="skg-band__facts">
+              <div><dt>skills for<br />coding agents</dt><dd>58</dd></div>
+              <div><dt>accessible React<br />components</dt><dd>275</dd></div>
+              <div><dt>people<br />building it</dt><dd>5</dd></div>
+            </dl>
+            <div class="skg-band__go">
+              <a class="skg-enter" href="https://skribly.pl/" data-skribly-gate>Enter Skribly <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 10h13M11 4.5 16.5 10 11 15.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="skg-more" href="/projects/skribly/">See how it is built</a>
+            </div>
+          </div>
+          <nav class="skg-map" aria-label="Live parts of Skribly">
+            <svg class="skg-map__threads" viewBox="0 0 100 86" aria-hidden="true" focusable="false"><path d="M50 43Q28.5 33.5 21 11.2" vector-effect="non-scaling-stroke"/><path class="run" pathLength="100" style="--skg-run:#ffa559;animation-delay:-0.0s" d="M50 43Q28.5 33.5 21 11.2" vector-effect="non-scaling-stroke"/><path d="M50 43Q58.4 21.4 80 12.9" vector-effect="non-scaling-stroke"/><path class="run" pathLength="100" style="--skg-run:#b79bff;animation-delay:-0.9s" d="M50 43Q58.4 21.4 80 12.9" vector-effect="non-scaling-stroke"/><path d="M50 43Q69.4 37.0 87 47.3" vector-effect="non-scaling-stroke"/><path class="run" pathLength="100" style="--skg-run:#7db7ff;animation-delay:-1.8s" d="M50 43Q69.4 37.0 87 47.3" vector-effect="non-scaling-stroke"/><path d="M50 43Q67.4 55.4 70 76.5" vector-effect="non-scaling-stroke"/><path class="run" pathLength="100" style="--skg-run:#ff9df5;animation-delay:-2.7s" d="M50 43Q67.4 55.4 70 76.5" vector-effect="non-scaling-stroke"/><path d="M50 43Q40.6 63.6 19 70.5" vector-effect="non-scaling-stroke"/><path class="run" pathLength="100" style="--skg-run:#7fd8e8;animation-delay:-3.6s" d="M50 43Q40.6 63.6 19 70.5" vector-effect="non-scaling-stroke"/></svg>
+            <div class="skg-map__core"><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg></div>
+            <ul>
+              <li style="--x:21%;--y:13%"><a class="skg-node" style="--skg-dot:#ffa559" href="https://agent.skribly.pl/">Skribly Agent</a></li>
+              <li style="--x:80%;--y:15%"><a class="skg-node" style="--skg-dot:#b79bff" href="https://skills.skribly.pl/">agent-skills</a></li>
+              <li style="--x:87%;--y:55%"><a class="skg-node" style="--skg-dot:#7db7ff" href="https://tracker.skribly.pl/">Tracker</a></li>
+              <li style="--x:70%;--y:89%"><a class="skg-node" style="--skg-dot:#ff9df5" href="https://ui.skribly.pl/">Skribly UI</a></li>
+              <li style="--x:19%;--y:82%"><a class="skg-node" style="--skg-dot:#7fd8e8" href="https://docs.skribly.pl/">Docs</a></li>
+            </ul>
+          </nav>
+        </div>
+      </section>
+
       <section class="about" id="about">
         <h2 class="about__heading moves">About Me</h2>
         <div class="line move">
