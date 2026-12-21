@@ -77,5 +77,5 @@
 - [macOS Desktop Portfolio](https://dawidolko.pl/projects/macos-desktop-portfolio/): Portfolio shaped like a macOS desktop, Jun 2023 – Apr 2024. The dock, the launchpad and the animations.
 - [Website Templates](https://dawidolko.pl/projects/website-templates/): Collection of HTML templates, Jul 2023 – Apr 2024. 170 templates, all of them openable.
 - [GitHub Achievements](https://dawidolko.pl/projects/github-achievements/): Reference site for GitHub badges, Jul 2023 – Apr 2024. Every badge, with the numbers behind it.
-- [Portfolio](https://dawidolko.pl/projects/portfolio/): React personal portfolio, Feb 2026 – present. Personal portfolio website of Dawid Olko.
+- [Portfolio](https://dawidolko.pl/projects/portfolio/): Personal site in the style of Polish trail signs, Feb 2026 – present. 64 projects behind a mountain signpost.
 - [WordPress Cinema](https://dawidolko.pl/projects/wordpress-cinema/): WordPress site run in Docker, Feb 2025. A cinema in two containers.

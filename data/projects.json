@@ -516,7 +516,7 @@
     "dateSource": "git",
     "kind": "Bilingual reference website for PC builders",
     "tagline": "Build your PC without guessing",
-    "summary": "ZbudujKompa is a reference site for anyone assembling a computer, published in Polish and English. It covers CPU platforms and sockets, cooling classes, a catalogue of real components, complete reference builds and step-by-step assembly guides — including installing Windows and Linux, which most build guides skip entirely. Each recommendation ships with the reasoning behind it rather than just the verdict.",
+    "summary": "ZbudujKompa is a reference site for anyone assembling a computer, published in Polish and English. It covers CPU platforms and sockets, cooling classes, a catalogue of real components, complete reference builds and step-by-step assembly guides, including installing Windows and Linux, which most build guides skip entirely. Each recommendation ships with the reasoning behind it rather than just the verdict.",
     "shows": [
       "Configurator",
       "Components",
@@ -543,7 +543,7 @@
     "dateSource": "linkedin",
     "kind": "Laravel company website",
     "tagline": "Four businesses, one website",
-    "summary": "MP Industries is a company website for a business that runs in four directions at once: CNC machinery, LPG installations, dog breeding and natural honey. Rather than flattening those into one generic page, each branch gets the model it actually needs — machines have categories and specifications, dogs have breeds and litters with breeding documents, honey has products and categories.",
+    "summary": "MP Industries is a company website for a business that runs in four directions at once: CNC machinery, LPG installations, dog breeding and natural honey. Rather than flattening those into one generic page, each branch gets the model it actually needs. Machines have categories and specifications, dogs have breeds and litters with breeding documents, honey has products and categories.",
     "shows": [
       "A real model per branch",
       "Everything editable in Filament",
@@ -627,7 +627,7 @@
     "dateSource": "linkedin",
     "kind": "Full-stack retail banking system",
     "tagline": "Fullstack Retail Banking Platform",
-    "summary": "NeoBank is a working retail banking system built from scratch with Nuxt 4, TypeScript, Prisma and PostgreSQL — not a UI mock-up. Balances are derived from an immutable double-entry ledger, and money can only move through transactions that are guaranteed to balance. Customers hold multi-currency accounts with checksum-correct IBANs, send internal and external transfers, schedule standing orders and export statements; administrators manage users and review an append-only audit trail.",
+    "summary": "NeoBank is a working retail banking system built from scratch with Nuxt 4, TypeScript, Prisma and PostgreSQL, not a UI mock-up. Balances are derived from an immutable double-entry ledger, and money can only move through transactions that are guaranteed to balance. Customers hold multi-currency accounts with checksum-correct IBANs, send internal and external transfers, schedule standing orders and export statements; administrators manage users and review an append-only audit trail.",
     "shows": [
       "Multi-Currency Accounts",
       "Double-Entry Ledger",
@@ -655,7 +655,7 @@
     "dateSource": "linkedin",
     "kind": "Front-end web shop with static export",
     "tagline": "A front-end shop for car body kits and styling parts",
-    "summary": "BodyKit Shop is a complete front-end store selling body modification parts: front splitters, spoilers, diffusers, wheels and carbon fibre components. There is no backend — the whole thing compiles to static HTML that can be hosted on GitHub Pages, any CDN, or behind nginx in a container.",
+    "summary": "BodyKit Shop is a complete front-end store selling body modification parts: front splitters, spoilers, diffusers, wheels and carbon fibre components. There is no backend: the whole thing compiles to static HTML that can be hosted on GitHub Pages, any CDN, or behind nginx in a container.",
     "shows": [
       "Bilingual",
       "Full catalog",
@@ -709,7 +709,7 @@
     "dateSource": "linkedin",
     "kind": "Football scouting product site",
     "tagline": "A report that says whether he is worth buying",
-    "summary": "EzScout is a product site for a football scouting service: packages, process, results and an enquiry form. The premise is deliberately narrow — data collected by hand, minute by minute, and conclusions written by the person who did the watching. Every section on the page exists to support that one claim.",
+    "summary": "EzScout is a product site for a football scouting service: packages, process, results and an enquiry form. The premise is deliberately narrow: data collected by hand, minute by minute, and conclusions written by the person who did the watching. Every section on the page exists to support that one claim.",
     "shows": [
       "Four packages",
       "A sample report card in the hero",
@@ -764,7 +764,7 @@
     "dateSource": "linkedin",
     "kind": "Machine learning classifier",
     "tagline": "End-to-end multiclass classification of network attacks",
-    "summary": "A machine learning project that classifies network security events into three attack types — DDoS, Malware and Intrusion — using the Cyber Security Attacks dataset from Kaggle. The primary model is a Random Forest; Gradient Boosting and k-NN are trained alongside it for comparison. A Streamlit dashboard walks through exploratory analysis, preprocessing, model design, comparison and evaluation.",
+    "summary": "A machine learning project that classifies network security events into three attack types (DDoS, Malware and Intrusion) using the Cyber Security Attacks dataset from Kaggle. The primary model is a Random Forest; Gradient Boosting and k-NN are trained alongside it for comparison. A Streamlit dashboard walks through exploratory analysis, preprocessing, model design, comparison and evaluation.",
     "shows": [
       "Balanced three-class target",
       "Automatic data acquisition",
@@ -792,7 +792,7 @@
     "dateSource": "linkedin",
     "kind": "Machine learning study",
     "tagline": "Multiclass wine quality classification with leakage-free scikit-learn pipelines",
-    "summary": "An end-to-end machine learning study on the Wine Quality dataset. Nine classifier variants — Decision Tree, k-NN and Random Forest, three hyperparameter settings each — are evaluated with stratified 5-fold cross-validation, alongside a VotingClassifier ensemble that aggregates all nine by majority vote.",
+    "summary": "An end-to-end machine learning study on the Wine Quality dataset. Nine classifier variants (Decision Tree, k-NN and Random Forest, three hyperparameter settings each) are evaluated with stratified 5-fold cross-validation, alongside a VotingClassifier ensemble that aggregates all nine by majority vote.",
     "shows": [
       "Multiclass target",
       "Nine classifier variants",
@@ -820,7 +820,7 @@
     "dateSource": "linkedin",
     "kind": "IT job board front end",
     "tagline": "IT Career Platform",
-    "summary": "BitRecruit is a modern IT job board platform built with Next.js 13, React 18, Mantine UI and Tailwind CSS. It ships with built-in mock data — 48 realistic job offers generated at build time — so the whole application runs client-side with no server required.",
+    "summary": "BitRecruit is a modern IT job board platform built with Next.js 13, React 18, Mantine UI and Tailwind CSS. It ships with built-in mock data (48 realistic job offers generated at build time), so the whole application runs client-side with no server required.",
     "shows": [
       "Filter offers",
       "Pagination",
@@ -963,7 +963,7 @@
     "dateSource": "linkedin",
     "kind": "Clinic information website",
     "tagline": "A clinic site that answers before it sells",
-    "summary": "HirudoZdrowie is the website of a Polish hirudotherapy clinic — treatment with medicinal leeches. Most of it is explanation rather than promotion: what the therapy is, what it is indicated for, what it is contraindicated for, how to prepare, and what the results look like. The contact page and the FAQ are there for the questions the pages do not already answer.",
+    "summary": "HirudoZdrowie is the website of a Polish hirudotherapy clinic, which treats people with medicinal leeches. Most of it is explanation rather than promotion: what the therapy is, what it is indicated for, what it is contraindicated for, how to prepare, and what the results look like. The contact page and the FAQ are there for the questions the pages do not already answer.",
     "shows": [
       "Every route prerendered",
       "Type-checked before it ships",
@@ -991,7 +991,7 @@
     "dateSource": "linkedin",
     "kind": "Interactive hardware setup showcase",
     "tagline": "Interactive Gaming & Work Setup Showcase with Vue 3 + TypeScript",
-    "summary": "WorkStation is an interactive portfolio for visualizing a complete gaming and productivity workspace. Built with Vue 3, TypeScript and Vite, it breaks a real setup down into six hardware categories — PC, laptop, monitors, peripherals, audio and workspace — each with its own category page, per-component detail page, photo gallery and full technical specifications.",
+    "summary": "WorkStation is an interactive portfolio for visualizing a complete gaming and productivity workspace. Built with Vue 3, TypeScript and Vite, it breaks a real setup down into six hardware categories (PC, laptop, monitors, peripherals, audio and workspace), each with its own category page, per-component detail page, photo gallery and full technical specifications.",
     "shows": [
       "Full Setup Showcase",
       "Six Hardware Categories",
@@ -1020,7 +1020,7 @@
     "dateSource": "linkedin",
     "kind": "Machine learning comparison study",
     "tagline": "A model that can be read out loud",
-    "summary": "ANFIS vs Classical ML puts an Adaptive Neuro-Fuzzy Inference System next to SVM and Random Forest on two real datasets — wine quality (classification) and concrete compressive strength (regression) — and measures them on identical splits with a single seed.",
+    "summary": "ANFIS vs Classical ML puts an Adaptive Neuro-Fuzzy Inference System next to SVM and Random Forest on two real datasets, wine quality (classification) and concrete compressive strength (regression), and measures them on identical splits with a single seed.",
     "shows": [
       "ANFIS implemented, not imported",
       "Rules exported as JSON",
@@ -1076,7 +1076,7 @@
     "dateSource": "linkedin",
     "kind": "JavaFX desktop application",
     "tagline": "Four roles, four applications",
-    "summary": "TaskApp manages projects, teams and tasks for an IT company. An administrator, a manager, a team leader and an employee each sign into the same application and get a different interface: separate FXML trees, separate controllers, separate dashboards. A role does not simply hide buttons — it loads a different view.",
+    "summary": "TaskApp manages projects, teams and tasks for an IT company. An administrator, a manager, a team leader and an employee each sign into the same application and get a different interface: separate FXML trees, separate controllers, separate dashboards. A role does not simply hide buttons: it loads a different view.",
     "shows": [
       "A separate interface per role",
       "Tasks with a history",
@@ -1186,7 +1186,7 @@
     "dateSource": "linkedin",
     "kind": "React restaurant ordering page",
     "tagline": "The cart is in one place",
-    "summary": "Kebab is an ordering page for a kebab restaurant: the menu, a sidebar cart and a checkout preview. The cart lives in a React context with a reducer, because three separate parts of the tree need it at once — the add buttons on each product, the counter in the navbar and the panel that lists what you picked. Passing it down as props would have meant threading state through every layer between them.",
+    "summary": "Kebab is an ordering page for a kebab restaurant: the menu, a sidebar cart and a checkout preview. The cart lives in a React context with a reducer, because three separate parts of the tree need it at once: the add buttons on each product, the counter in the navbar and the panel that lists what you picked. Passing it down as props would have meant threading state through every layer between them.",
     "shows": [
       "One cart, three consumers",
       "Quantities keyed by product name",
@@ -1212,7 +1212,7 @@
     "dateSource": "linkedin",
     "kind": "Serverless Vue and Firestore shop",
     "tagline": "The same shop, without a backend",
-    "summary": "Shop — Vue + Firestore is the serverless twin of a classic Laravel storefront. The catalogue, baskets, purchases and checkout details live in Firestore collections; the Vue 3 app reads and writes them directly, and Firebase Authentication decides who may write what. There is no API layer in between, because the security rules are the API layer.",
+    "summary": "Shop with Vue + Firestore is the serverless twin of a classic Laravel storefront. The catalogue, baskets, purchases and checkout details live in Firestore collections; the Vue 3 app reads and writes them directly, and Firebase Authentication decides who may write what. There is no API layer in between, because the security rules are the API layer.",
     "shows": [
       "No backend to run",
       "The dataset ships with the code",
@@ -1241,7 +1241,7 @@
     "dateSource": "linkedin",
     "kind": "Laravel data browser",
     "tagline": "300 000 employees, one query at a time",
-    "summary": "Employee Directory puts a readable interface on the MySQL Employees sample database — the one with six tables, three hundred thousand people and forty years of salary history. It lists them with pagination, narrows the list by department, gender, salary range and employment status, and opens a single person's record with their titles, departments and pay over time.",
+    "summary": "Employee Directory puts a readable interface on the MySQL Employees sample database, the one with six tables, three hundred thousand people and forty years of salary history. It lists them with pagination, narrows the list by department, gender, salary range and employment status, and opens a single person's record with their titles, departments and pay over time.",
     "shows": [
       "Filters that compose",
       "Exports match the screen",
@@ -1269,7 +1269,7 @@
     "dateSource": "linkedin",
     "kind": "Vue landing page built from components",
     "tagline": "Content lives in files, not in templates",
-    "summary": "Layout Simple is a corporate landing page rebuilt out of nine independent sections: navbar, slider, services, industries, products, news, partner logos, sidebar and footer. Each one is a component with two companions — a data module under src/data and a stylesheet under src/styles — so changing the wording or the figures never means opening a template.",
+    "summary": "Layout Simple is a corporate landing page rebuilt out of nine independent sections: navbar, slider, services, industries, products, news, partner logos, sidebar and footer. Each one is a component with two companions (a data module under src/data and a stylesheet under src/styles), so changing the wording or the figures never means opening a template.",
     "shows": [
       "Content as data modules",
       "One stylesheet per section",
@@ -1295,7 +1295,7 @@
     "dateSource": "linkedin",
     "kind": "Full-stack Laravel and Vue shop",
     "tagline": "A basket that survives the browser",
-    "summary": "Shop App is a full-stack shop. Vue 3 renders the storefront — catalogue, categories, brands, product pages, basket and checkout — and Laravel 11 serves it over a JSON API secured with Sanctum. The basket is a table in the database, tied to the signed-in user, so it is still there on the next device and the next day.",
+    "summary": "Shop App is a full-stack shop. Vue 3 renders the storefront (catalogue, categories, brands, product pages, basket and checkout) and Laravel 11 serves it over a JSON API secured with Sanctum. The basket is a table in the database, tied to the signed-in user, so it is still there on the next device and the next day.",
     "shows": [
       "The basket is a table, not browser state",
       "Checkout writes the paperwork",
@@ -1325,7 +1325,7 @@
     "dateSource": "linkedin",
     "kind": "Full-stack Laravel and React weather app",
     "tagline": "Weather that remembers",
-    "summary": "Weather App shows the current weather for Polish cities and keeps every reading it fetches. A logged-in user builds their own list of cities; the backend asks OpenWeatherMap for the conditions, writes the answer into the database and serves the history back, so each city has a chart of where the temperature has actually been — not just where it is right now.",
+    "summary": "Weather App shows the current weather for Polish cities and keeps every reading it fetches. A logged-in user builds their own list of cities; the backend asks OpenWeatherMap for the conditions, writes the answer into the database and serves the history back, so each city has a chart of where the temperature has actually been, not just where it is right now.",
     "shows": [
       "Readings are kept, not discarded",
       "Your own list of cities",
@@ -1354,7 +1354,7 @@
     "dateSource": "linkedin",
     "kind": "Android application",
     "tagline": "Two phones, no network",
-    "summary": "WiFiDirect File Transfer moves files straight between two Android devices. Wi-Fi Direct negotiates the link, one device becomes the sender and the other the receiver, and the bytes go over a socket between them. Nothing is uploaded, nothing passes through a server, and the two phones do not need to be on the same network — or on any network at all.",
+    "summary": "WiFiDirect File Transfer moves files straight between two Android devices. Wi-Fi Direct negotiates the link, one device becomes the sender and the other the receiver, and the bytes go over a socket between them. Nothing is uploaded, nothing passes through a server, and the two phones do not need to be on the same network, or on any network at all.",
     "shows": [
       "Peer-to-peer, not cloud",
       "Sender and receiver are separate screens",
@@ -1409,7 +1409,7 @@
     "dateSource": "linkedin",
     "kind": "Laravel course enrolment platform",
     "tagline": "Enrolment, not just a catalogue",
-    "summary": "Language Courses is a course enrolment platform. Visitors browse the catalogue, open a course to see its lessons and teacher, and add it to a basket with the date they want. Checking out turns the basket into enrolments — real rows against the user, each with a lesson date and a status — rather than an order that somebody has to type into a system afterwards.",
+    "summary": "Language Courses is a course enrolment platform. Visitors browse the catalogue, open a course to see its lessons and teacher, and add it to a basket with the date they want. Checking out turns the basket into enrolments (real rows against the user, each with a lesson date and a status) rather than an order that somebody has to type into a system afterwards.",
     "shows": [
       "A basket that produces enrolments",
       "A date chosen at the point of buying",
@@ -1438,7 +1438,7 @@
     "dateSource": "linkedin",
     "kind": "Laravel computer store on Oracle",
     "tagline": "A shop that runs on Oracle",
-    "summary": "TechByte is a computer store: laptops, desktops, components and accessories, with a basket, favourites, opinions, complaints and a newsletter. What makes it different from a standard Laravel shop is the database — it runs against Oracle 19c through yajra/laravel-oci8, and a good part of the logic sits in PL/SQL procedures and functions rather than in controllers.",
+    "summary": "TechByte is a computer store: laptops, desktops, components and accessories, with a basket, favourites, opinions, complaints and a newsletter. What makes it different from a standard Laravel shop is the database: it runs against Oracle 19c through yajra/laravel-oci8, and a good part of the logic sits in PL/SQL procedures and functions rather than in controllers.",
     "shows": [
       "Oracle as the primary database",
       "Logic in PL/SQL where it belongs",
@@ -1523,7 +1523,7 @@
     "dateSource": "linkedin",
     "kind": "Java desktop simulator",
     "tagline": "A cash machine with a real ledger",
-    "summary": "ATM Simulator reproduces the flow of a cash machine: insert a card, enter a PIN, check the balance, withdraw, deposit, pay a bill, review the transaction history. The state lives in MySQL — cards, balances and history are three tables — so closing the application and reopening it finds the account exactly where it was left.",
+    "summary": "ATM Simulator reproduces the flow of a cash machine: insert a card, enter a PIN, check the balance, withdraw, deposit, pay a bill, review the transaction history. The state lives in MySQL (cards, balances and history are three tables), so closing the application and reopening it finds the account exactly where it was left.",
     "shows": [
       "State in the database, not in the process",
       "A PIN gate with card selection",
@@ -1550,7 +1550,7 @@
     "dateSource": "linkedin",
     "kind": "Website template without JavaScript",
     "tagline": "Sixteen pages, no JavaScript",
-    "summary": "Curiosities Magazine is a website template for a magazine that also sells: home, articles, three product pages with their own checkout screens, gallery, services, about, FAQ, contact and privacy — sixteen pages in all. Every layout, every hover state and every breakpoint is CSS — no scripted behaviour anywhere, which was the constraint it was built under.",
+    "summary": "Curiosities Magazine is a website template for a magazine that also sells: home, articles, three product pages with their own checkout screens, gallery, services, about, FAQ, contact and privacy, sixteen pages in all. Every layout, every hover state and every breakpoint is CSS: no scripted behaviour anywhere, which was the constraint it was built under.",
     "shows": [
       "No behavioural JavaScript",
       "Sixteen pages, one visual language",
@@ -1578,7 +1578,7 @@
     "dateSource": "linkedin",
     "kind": "React marketing site with a shop",
     "tagline": "A gym site with a shop attached",
-    "summary": "FitnessGym is a marketing site for a gym that happens to sell things. Seven pages — home, about, shop, cart, blog, FAQ and contact — with scroll-triggered sections, an animated counter, a testimonial slider and a map. The shop keeps its cart in localStorage, so closing the tab does not empty it.",
+    "summary": "FitnessGym is a marketing site for a gym that happens to sell things. Seven pages (home, about, shop, cart, blog, FAQ and contact) with scroll-triggered sections, an animated counter, a testimonial slider and a map. The shop keeps its cart in localStorage, so closing the tab does not empty it.",
     "shows": [
       "A cart that survives a refresh",
       "Scroll as a narrative device",
@@ -1632,7 +1632,7 @@
     "dateSource": "git",
     "kind": "Portfolio shaped like a Windows desktop",
     "tagline": "A portfolio that boots",
-    "summary": "Instead of a page with sections, this portfolio opens as a desktop. Windows drag, resize and stack, the start menu works, the wallpaper changes, and each \"application\" is a part of the CV — projects, contact, notes.",
+    "summary": "Instead of a page with sections, this portfolio opens as a desktop. Windows drag, resize and stack, the start menu works, the wallpaper changes, and each \"application\" is a part of the CV: projects, contact, notes.",
     "shows": [
       "Windows that behave like windows",
       "A working start menu",
@@ -1753,7 +1753,7 @@
     "dateSource": "git",
     "kind": "Collection of HTML templates",
     "tagline": "170 templates, all of them openable",
-    "summary": "Website Templates is a collection of 170 free, editable HTML templates — portfolios, business sites, blogs, shops, agencies, restaurants, photography and more. Every one of them is checked in whole, and every one has a working preview: the whole repository is published through GitHub Pages, so a template can be opened and judged before it is downloaded.",
+    "summary": "Website Templates is a collection of 170 free, editable HTML templates: portfolios, business sites, blogs, shops, agencies, restaurants, photography and more. Every one of them is checked in whole, and every one has a working preview: the whole repository is published through GitHub Pages, so a template can be opened and judged before it is downloaded.",
     "shows": [
       "Every template previewable",
       "Complete sites, not fragments",
@@ -1803,25 +1803,26 @@
     "start": "Feb 2026",
     "end": "present",
     "dateSource": "user",
-    "kind": "React personal portfolio",
-    "tagline": "Personal portfolio website of Dawid Olko",
-    "summary": "Portfolio is a personal website built as a single-page React application. It has a dark theme, a card grid of projects, a photo blog with a lightbox viewer, a built-in PDF viewer for the resume and an about page with a GitHub activity calendar.",
+    "kind": "Personal site in the style of Polish trail signs",
+    "tagline": "64 projects behind a mountain signpost",
+    "summary": "Portfolio is my personal site, drawn like the signs on Polish mountain trails. Painted stripes mark where you are, signpost boards show where to go, and the night theme walks the yellow trail instead of the red one. It lists 64 projects with their screenshots and a filter by technology, a photo journal, the current CV and the way to Skribly. Every address is prerendered HTML that React then hydrates, and the site installs as a PWA that opens offline.",
     "shows": [
-      "Modern UI",
-      "Responsive Design",
-      "Project Showcase",
-      "Personal Blog",
-      "Resume/CV"
+      "Prerendered React, hydrated in the browser",
+      "Two designed themes, day and night",
+      "Project filter by technology",
+      "PWA that opens offline",
+      "Checked with axe against WCAG 2.2 AA"
     ],
     "stack": [
       "React",
       "React Router",
-      "Bootstrap"
+      "CSS",
+      "PWA"
     ],
     "live": "https://olkodawid.dawidolko.pl",
     "video": "",
     "private": false,
-    "metaDescription": "A personal website built as a single-page React app: dark theme, project cards, a photo blog with a lightbox, a PDF résumé viewer and a GitHub calendar."
+    "metaDescription": "Personal site of Dawid Olko in the style of Polish trail signs: 64 projects, a filter by technology, a photo journal, day and night themes and a PWA."
   },
   {
     "repo": "Wordpress-Cinema-Docker",
@@ -1832,7 +1833,7 @@
     "dateSource": "git",
     "kind": "WordPress site run in Docker",
     "tagline": "A cinema in two containers",
-    "summary": "WordPress Cinema is a cinema website built on WordPress and run in Docker. docker compose up starts WordPress on port 8080 and MySQL 8 beside it; wp-content is mounted from the repository, so the custom theme, the plugins and the uploads are version-controlled while the WordPress core stays where it belongs — inside the image.",
+    "summary": "WordPress Cinema is a cinema website built on WordPress and run in Docker. docker compose up starts WordPress on port 8080 and MySQL 8 beside it; wp-content is mounted from the repository, so the custom theme, the plugins and the uploads are version-controlled while the WordPress core stays where it belongs, inside the image.",
     "shows": [
       "One command from nothing to a running site",
       "wp-content in git, core in the image",
