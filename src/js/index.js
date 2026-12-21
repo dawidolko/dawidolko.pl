@@ -39,34 +39,26 @@ window.addEventListener("scroll", () => {
   } else {
     nav.classList.remove("nav__bgc");
   }
-});
+}, { passive: true });
 
 //**********REVEAL**********
-const reveal = () => {
-  const elements = document.querySelectorAll(".move, .moves");
-  const windowHeight = window.innerHeight;
-  const revealPoint = 50;
-  const revealPointSmall = 20;
-
-  elements.forEach((element) => {
-    const revealTop = element.getBoundingClientRect().top;
-
-    if (revealTop < windowHeight - revealPoint) {
-      element.classList.add("active");
-    }
-
-    if (
-      (element.classList.contains("move") &&
-        revealTop < windowHeight - revealPointSmall) ||
-      (element.classList.contains("moves") &&
-        revealTop < windowHeight - revealPoint)
-    ) {
-      element.style.opacity = "1";
-      element.style.transform = "translateY(0)";
-    }
-  });
+// An observer instead of a scroll handler: nothing on the page is measured while it scrolls.
+const showElement = (element) => {
+  element.classList.add("active");
+  element.style.opacity = "1";
+  element.style.transform = "translateY(0)";
 };
-window.addEventListener("scroll", reveal);
+const revealObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting && entry.boundingClientRect.top > 0) return;
+      showElement(entry.target);
+      revealObserver.unobserve(entry.target);
+    });
+  },
+  { rootMargin: "0px 0px -50px 0px" }
+);
+document.querySelectorAll(".move, .moves").forEach((element) => revealObserver.observe(element));
 
 //**********COPY EMAIL**********
 const emailLinks = document.querySelectorAll('a[href^="mailto:"]');

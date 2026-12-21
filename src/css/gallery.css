@@ -242,10 +242,7 @@ li {
 }
 .gallery-container .image-box img {
   filter: grayscale(0.8) brightness(0.9);
-  transition:
-    transform 0.4s ease,
-    filter 0.4s ease;
-  will-change: transform, filter;
+  transition: transform 0.4s ease;
   height: 100% !important;
   width: 100% !important;
   min-height: 300px !important;

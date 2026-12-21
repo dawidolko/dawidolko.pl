@@ -286,7 +286,26 @@ p { text-wrap: pretty; }
 .gallery-container .image-box, .gallery-container .image-box:hover { border-radius: var(--r-card); box-shadow: none; transform: none; }
 .gallery-container .image-box img { filter: grayscale(1); }
 .gallery-container .image-box:hover img, .gallery-container .image-box:focus-within img { filter: none; transform: scale(1.03); }
+.gallery-page .photos > .item { height: 30rem; content-visibility: auto; contain-intrinsic-size: auto 30rem; }
 .gallery-page figcaption, .gallery-page figure:hover figcaption { padding: 4rem 1.6rem 1.2rem; background: linear-gradient(to top, rgb(14 13 16 / 82%), rgb(14 13 16 / 0%)); font-size: var(--t-small); text-align: left; }
+
+.viewer { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0; background: rgb(8 7 10 / 96%); color: var(--d-text); overscroll-behavior: contain; }
+.viewer[open] { animation: viewer-in 0.22s ease-out; }
+.viewer::backdrop { background: rgb(8 7 10 / 80%); }
+.viewer__figure { display: grid; grid-template-rows: minmax(0, 1fr) auto; place-items: center; height: 100%; margin: 0; padding: 7.2rem 1.6rem 1.6rem; touch-action: pan-y; }
+.viewer__img { width: min(100%, calc((100dvh - 15rem) * var(--ratio, 1.5))); height: auto; max-height: calc(100dvh - 15rem); border-radius: var(--r-control); object-fit: contain; }
+.viewer .viewer__caption, .viewer figure:hover .viewer__caption { position: static; width: auto; padding: 1.6rem 0 0; background: none; color: var(--d-soft); font-size: 1.5rem; text-align: center; }
+.viewer__date { margin-right: 1.2rem; color: var(--d-text); }
+.viewer__btn { position: absolute; display: grid; place-items: center; width: 4.8rem; height: 4.8rem; padding: 0; border: 1px solid var(--d-line); border-radius: var(--r-control); background: var(--d-raised); color: var(--d-text); cursor: pointer; }
+.viewer__btn:hover { border-color: var(--d-accent); }
+.viewer__btn:focus-visible { outline: 3px solid var(--d-accent); outline-offset: 3px; }
+.viewer__btn svg { width: 2.4rem; height: 2.4rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.viewer__btn--close { top: 1.6rem; right: 1.6rem; }
+.viewer__btn--prev { top: calc(50% - 2.4rem); left: 1.6rem; }
+.viewer__btn--next { top: calc(50% - 2.4rem); right: 1.6rem; }
+@media (min-width: 810px) { .viewer__figure { padding-inline: 9.6rem; } }
+@keyframes viewer-in { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .viewer[open] { animation: none; } }
 
 /* ---------- project pages ---------- */
 .project-page { background: var(--d-ground); color: var(--d-text); }

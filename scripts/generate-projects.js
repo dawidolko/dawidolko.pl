@@ -328,7 +328,7 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <meta name="twitter:image" content="${ogImage}" />
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
-    <link rel="preload" as="style" href="/src/css/system.css?v=1" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=2" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
@@ -341,7 +341,7 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=4" />
-    <link rel="stylesheet" href="/src/css/system.css?v=1" />
+    <link rel="stylesheet" href="/src/css/system.css?v=2" />
     <script src="/skribly/skribly-gate.js?v=2" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -391,7 +391,7 @@ ${renderMedia(p, media, posters)}
     </main>
 
     ${shell.footer}
-    <script src="/src/js/index.js" defer></script>
+    <script src="/src/js/index.js?v=2" defer></script>
     ${scripts}
   </body>
 </html>
