@@ -49,9 +49,10 @@
     <link rel="preload" as="image" imagesrcset="src/assets/img/hero/studies-0831-640.webp 640w, src/assets/img/hero/studies-0831-960.webp 960w, src/assets/img/hero/studies-0831-1600.webp 1600w, src/assets/img/hero/studies-0831-2400.webp 2400w, src/assets/img/hero/studies-0831-3200.webp 3200w"
       imagesizes="(max-width: 809px) 120vw, max(100vw, 152vh)" fetchpriority="high" />
     <link rel="preload" as="font" type="font/woff2" href="src/assets/fonts/web/opensans-latin.woff2" crossorigin />
+    <link rel="preload" as="style" href="/src/css/system.css?v=1" />
     <link rel="stylesheet" href="src/css/fonts.css?v=8" />
-    <link rel="preload" href="src/css/studies.css?v=8" as="style" />
-    <link rel="stylesheet" href="src/css/studies.css?v=8" />
+    <link rel="preload" href="src/css/studies.css?v=9" as="style" />
+    <link rel="stylesheet" href="src/css/studies.css?v=9" />
     
     <!-- Scripts -->
     <title>Studies - Dawid Olko: computer science degree in Rzeszów</title>
@@ -78,11 +79,11 @@
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#101311" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="stylesheet" href="/src/css/support.css?v=1" />
+    <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
-    <link rel="stylesheet" href="/skribly/skribly-gate.css?v=1" />
-    <link rel="stylesheet" href="/src/css/phone.css?v=1" />
-    <script src="/skribly/skribly-gate.js?v=1" defer></script>
+    <link rel="stylesheet" href="/skribly/skribly-gate.css?v=4" />
+    <link rel="stylesheet" href="/src/css/system.css?v=1" />
+    <script src="/skribly/skribly-gate.js?v=2" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
   </head>
@@ -91,7 +92,7 @@
       background-color: #161616
     }
   </style>
-  <body>
+  <body class="studies">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <nav class="nav">
       <div class="nav__body container">
@@ -106,24 +107,23 @@
           <img src="src/assets/img/icon_hamburger.webp" alt="" width="25" height="25" loading="lazy" decoding="async" />
         </button>
         <ul class="nav__links" id="nav-links">
-          <li><a class="nav__link" href="/">home</a></li>
-          <li><a class="nav__link" href="/studies" aria-current="page">studies</a></li>
-          <li><a class="nav__link" href="/projects">projects</a></li>
-          <li><a class="nav__link skg-link" href="https://skribly.pl/" data-skribly-gate><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>skribly</a></li>
-          <li><a class="nav__link" href="/contact">contact</a></li>
-          <li><a class="nav__link" href="/gallery">gallery</a></li>
-          <li><a class="nav__link" href="/faq">faq</a></li>
-          <li><a class="nav__link" href="https://workstation.dawidolko.pl" target="_blank" rel="noopener noreferrer">my station</a></li>
+          <li><a class="nav__link" href="/">Home</a></li>
+          <li><a class="nav__link" href="/studies" aria-current="page">Studies</a></li>
+          <li><a class="nav__link" href="/projects">Projects</a></li>
+          <li><a class="nav__link" href="/contact">Contact</a></li>
+          <li><a class="nav__link" href="/gallery">Gallery</a></li>
+          <li><a class="nav__link" href="/faq">FAQ</a></li>
+          <li><a class="nav__link" href="https://workstation.dawidolko.pl" target="_blank" rel="noopener noreferrer">My station</a></li>
             <li>
               <a
                 class="nav__link"
                 href="https://cv.dawidolko.pl"
                 target="_blank" rel="noopener noreferrer"
-                >cv</a
+                >CV</a
               >
             </li>
           <li>
-            <a class="nav__link nav__link-blog" href="/blog">blog</a>
+            <a class="nav__link nav__link-blog" href="/blog">Blog</a>
           </li>
           <li class="nav__support">
             <div class="nsup" data-nsup>
@@ -140,6 +140,7 @@
               <a class="nsup__opt" href="https://buycoffee.to/dawidolko" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2M14 2v2M6 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></svg><span><strong>Buy Coffee</strong><small>one-time tip in PLN</small></span><span class="nsup__sr">(opens in a new tab)</span></a>
             </div>
           </li>
+          <li><a class="nav__link skg-link" href="https://skribly.pl/" data-skribly-gate><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>Skribly</a></li>
         </ul>
       </div>
     </nav>
@@ -150,8 +151,7 @@
         sizes="(max-width: 809px) 120vw, max(100vw, 152vh)"
         alt="" width="1600" height="1051" fetchpriority="high" decoding="async" />
       <div class="header__body container">
-        <p class="header__text">Welcome!</p>
-        <h1 class="header__heading">STUDIES</h1>
+        <h1 class="header__heading">Studies</h1>
         <div>
           <p class="header__content">
             University <span class="header__write"></span>
@@ -163,9 +163,6 @@
     <main id="main-content" tabindex="-1">
       <div class="container1">
         <h2 class="studies__heading moves">University of Rzeszów</h2>
-        <div class="line move">
-          <div class="line__green"><span class="line__black"></span></div>
-        </div>
         <iframe
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2563.0161625816445!2d22.01373856057434!3d50.02979296836118!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473cfaf86e40d0ad%3A0x5c6b30a5e96d2ba9!2sKolegium%20Nauk%20Przyrodniczych%20UR!5e0!3m2!1spl!2spl!4v1706475064172!5m2!1spl!2spl"
           allowfullscreen=""
@@ -214,9 +211,6 @@
             >
           </div>
         </div>
-      </div>
-
-      <div class="container1 second">
         <div class="item move">
           <div class="img img-first"></div>
           <div class="card">
@@ -249,31 +243,29 @@
             >
           </div>
         </div>
-      </div>
-      <div class="blank">
         <div class="item move">
           <div class="img img-seventh"></div>
           <div class="card">
-            <h3>PYTHON</h3>
+            <h3>Python</h3>
             <p>
               Laboratories within the scripting language subject.
             </p>
             <a
               href="https://py.dawidolko.pl/"
-              >Learn more<span class="visually-hidden"> about PYTHON</span></a
+              >Learn more<span class="visually-hidden"> about Python</span></a
             >
           </div>
         </div>
         <div class="item move">
           <div class="img img-eighth"></div>
-          <div class="card move">
-            <h3>JAVA</h3>
+          <div class="card">
+            <h3>Java</h3>
             <p>
               Laboratories within the subject of object-oriented programming, part 2.
             </p>
             <a
               href="https://java.dawidolko.pl/"
-              >Learn more<span class="visually-hidden"> about JAVA</span></a
+              >Learn more<span class="visually-hidden"> about Java</span></a
             >
           </div>
         </div>

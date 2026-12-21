@@ -47,10 +47,11 @@
       imagesizes="(max-width: 809px) 120vw, max(100vw, 152vh)" fetchpriority="high" />
     <!-- Preload Critical CSS -->
     <link rel="preload" as="font" type="font/woff2" href="src/assets/fonts/web/opensans-latin.woff2" crossorigin />
+    <link rel="preload" as="style" href="/src/css/system.css?v=1" />
     <link rel="stylesheet" href="src/css/fonts.css?v=8" />
-    <link rel="preload" href="src/css/projects.css?v=8" as="style" />
-    <link rel="stylesheet" href="src/css/projects.css?v=8" />
-    <link rel="stylesheet" href="src/css/tip.css?v=3" />
+    <link rel="preload" href="src/css/projects.css?v=9" as="style" />
+    <link rel="stylesheet" href="src/css/projects.css?v=9" />
+    <link rel="stylesheet" href="src/css/tip.css?v=4" />
     
     <title>Projects by Dawid Olko - web apps, AI and data tools</title>
     <script type="application/ld+json">
@@ -61,11 +62,11 @@
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#101311" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="stylesheet" href="/src/css/support.css?v=1" />
+    <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
-    <link rel="stylesheet" href="/skribly/skribly-gate.css?v=1" />
-    <link rel="stylesheet" href="/src/css/phone.css?v=1" />
-    <script src="/skribly/skribly-gate.js?v=1" defer></script>
+    <link rel="stylesheet" href="/skribly/skribly-gate.css?v=4" />
+    <link rel="stylesheet" href="/src/css/system.css?v=1" />
+    <script src="/skribly/skribly-gate.js?v=2" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
   </head>
@@ -84,24 +85,23 @@
           <img src="src/assets/img/icon_hamburger.webp" alt="" width="25" height="25" loading="lazy" decoding="async" />
         </button>
         <ul class="nav__links" id="nav-links">
-          <li><a class="nav__link" href="/">home</a></li>
-          <li><a class="nav__link" href="/studies">studies</a></li>
-          <li><a class="nav__link" href="/projects" aria-current="page">projects</a></li>
-          <li><a class="nav__link skg-link" href="https://skribly.pl/" data-skribly-gate><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>skribly</a></li>
-          <li><a class="nav__link" href="/contact">contact</a></li>
-          <li><a class="nav__link" href="/gallery">gallery</a></li>
-          <li><a class="nav__link" href="/faq">faq</a></li>
-          <li><a class="nav__link" href="https://workstation.dawidolko.pl" target="_blank" rel="noopener noreferrer">my station</a></li>
+          <li><a class="nav__link" href="/">Home</a></li>
+          <li><a class="nav__link" href="/studies">Studies</a></li>
+          <li><a class="nav__link" href="/projects" aria-current="page">Projects</a></li>
+          <li><a class="nav__link" href="/contact">Contact</a></li>
+          <li><a class="nav__link" href="/gallery">Gallery</a></li>
+          <li><a class="nav__link" href="/faq">FAQ</a></li>
+          <li><a class="nav__link" href="https://workstation.dawidolko.pl" target="_blank" rel="noopener noreferrer">My station</a></li>
             <li>
               <a
                 class="nav__link"
                 href="https://cv.dawidolko.pl"
                 target="_blank" rel="noopener noreferrer"
-                >cv</a
+                >CV</a
               >
             </li>
           <li>
-            <a class="nav__link nav__link-blog" href="/blog">blog</a>
+            <a class="nav__link nav__link-blog" href="/blog">Blog</a>
           </li>
           <li class="nav__support">
             <div class="nsup" data-nsup>
@@ -118,6 +118,7 @@
               <a class="nsup__opt" href="https://buycoffee.to/dawidolko" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2M14 2v2M6 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></svg><span><strong>Buy Coffee</strong><small>one-time tip in PLN</small></span><span class="nsup__sr">(opens in a new tab)</span></a>
             </div>
           </li>
+          <li><a class="nav__link skg-link" href="https://skribly.pl/" data-skribly-gate><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>Skribly</a></li>
         </ul>
       </div>
     </nav>
@@ -128,8 +129,7 @@
         sizes="(max-width: 809px) 120vw, max(100vw, 152vh)"
         alt="" width="1600" height="1051" fetchpriority="high" decoding="async" />
       <div class="header__body container">
-        <p class="header__text">Welcome!</p>
-        <h1 class="header__heading">PROJECTS</h1>
+        <h1 class="header__heading">Projects</h1>
         <div>
           <p class="header__content">
             See with <span class="header__write"></span>
@@ -140,21 +140,18 @@
 
     <main id="main-content" tabindex="-1">
       <section class="portfolio" id="portfolio">
-        <h2 class="portfolio__heading moves">Portfolio</h2>
-        <div class="line moves">
-          <div class="line__green"><span class="line__black"></span></div>
-        </div>
+        <div class="container"><h2 class="portfolio__heading">Main projects</h2></div>
 
         <div class="portfolio__body container">
           <div class="portfolio__box move" data-project="frontend-skills">
             <button class="tip-btn" type="button" aria-label="About Frontend Skills" aria-describedby="tip-frontend-skills"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-frontend-skills" role="tooltip" hidden><p class="tip__title">Frontend Skills</p><p class="tip__date">Nov 2026</p><p class="tip__kind">Open-source skills for AI coding agents</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>One command for every agent</li><li>275 sourced rules with fixes</li><li>Learns your project's conventions</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">Frontend Skills</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/frontend-skills/">Frontend Skills</a></h3>
+              <p class="portfolio__kind">Open-source skills for AI coding agents</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/frontend-skills" target="_blank" rel="noopener noreferrer" aria-label="Frontend Skills source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://skills.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="Frontend Skills live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/frontend-skills/">Show<span class="visually-hidden"> Frontend Skills</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/frontend-skills" target="_blank" rel="noopener noreferrer" aria-label="Frontend Skills source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://skills.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="Frontend Skills live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/frontend-skills.svg" alt="Frontend Skills logo" width="64" height="64" loading="lazy" decoding="async" />
@@ -168,10 +165,10 @@
             <button class="tip-btn" type="button" aria-label="About Skribly" aria-describedby="tip-skribly"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-skribly" role="tooltip" hidden><p class="tip__title">Skribly</p><p class="tip__date">Oct 2026 – present</p><p class="tip__kind">Developer tools for AI coding agents</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Coding agents side by side in one desktop app</li><li>58 skills for 15 coding agents</li><li>Open source under the MIT licence</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">Skribly</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/skribly/">Skribly</a></h3>
+              <p class="portfolio__kind">Developer tools for AI coding agents</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://skribly.pl" target="_blank" rel="noopener noreferrer" aria-label="Skribly live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/skribly/">Show<span class="visually-hidden"> Skribly</span></a>
+                <a class="portfolio__link" href="https://skribly.pl" target="_blank" rel="noopener noreferrer" aria-label="Skribly live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/skribly.svg" alt="Skribly logo" width="64" height="64" loading="lazy" decoding="async" />
@@ -185,11 +182,11 @@
             <button class="tip-btn" type="button" aria-label="About SmartRecommender" aria-describedby="tip-smartrecommender"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-smartrecommender" role="tooltip" hidden><p class="tip__title">SmartRecommender</p><p class="tip__date">Dec 2024 – Feb 2026</p><p class="tip__kind">Full-stack e-commerce recommendation platform</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Collaborative Filtering</li><li>Content-Based Filtering</li><li>Association Rules</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">SmartRecommender</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/smartrecommender/">SmartRecommender</a></h3>
+              <p class="portfolio__kind">Full-stack e-commerce recommendation platform</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/SmartRecommender-Project-Django-React" target="_blank" rel="noopener noreferrer" aria-label="SmartRecommender source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://project.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="SmartRecommender live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/smartrecommender/">Show<span class="visually-hidden"> SmartRecommender</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/SmartRecommender-Project-Django-React" target="_blank" rel="noopener noreferrer" aria-label="SmartRecommender source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://project.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="SmartRecommender live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo3.svg" alt="SmartRecommender logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -204,10 +201,10 @@
             <button class="tip-btn" type="button" aria-label="About MP Industries" aria-describedby="tip-mp-industries"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-mp-industries" role="tooltip" hidden><p class="tip__title">MP Industries</p><p class="tip__date">Jun 2025 – present</p><p class="tip__kind">Laravel company website</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>A real model per branch</li><li>Everything editable in Filament</li><li>Page content is data</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">MP Industries</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/mp-industries/">MP Industries</a></h3>
+              <p class="portfolio__kind">Laravel company website</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://mp-industries.pl" target="_blank" rel="noopener noreferrer" aria-label="MP Industries live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/mp-industries/">Show<span class="visually-hidden"> MP Industries</span></a>
+                <a class="portfolio__link" href="https://mp-industries.pl" target="_blank" rel="noopener noreferrer" aria-label="MP Industries live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo30.svg" alt="MP Industries logo" width="120" height="120" loading="lazy" decoding="async" />
@@ -221,11 +218,11 @@
             <button class="tip-btn" type="button" aria-label="About NeoBank" aria-describedby="tip-neobank"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-neobank" role="tooltip" hidden><p class="tip__title">NeoBank</p><p class="tip__date">Jul 2026 – Aug 2026</p><p class="tip__kind">Full-stack retail banking system</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Multi-Currency Accounts</li><li>Double-Entry Ledger</li><li>Instant Internal Transfers</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">NeoBank</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/neobank/">NeoBank</a></h3>
+              <p class="portfolio__kind">Full-stack retail banking system</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/NeoBank-Platform-Nuxt" target="_blank" rel="noopener noreferrer" aria-label="NeoBank source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://neobank.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="NeoBank live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/neobank/">Show<span class="visually-hidden"> NeoBank</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/NeoBank-Platform-Nuxt" target="_blank" rel="noopener noreferrer" aria-label="NeoBank source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://neobank.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="NeoBank live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo36.svg" alt="NeoBank logo" width="120" height="140" loading="lazy" decoding="async" />
@@ -239,11 +236,11 @@
             <button class="tip-btn" type="button" aria-label="About TechByte" aria-describedby="tip-techbyte"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-techbyte" role="tooltip" hidden><p class="tip__title">TechByte</p><p class="tip__date">Mar 2024 – May 2024</p><p class="tip__kind">Laravel computer store on Oracle</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Oracle as the primary database</li><li>Logic in PL/SQL where it belongs</li><li>Two guards, two areas</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">TechByte</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/techbyte/">TechByte</a></h3>
+              <p class="portfolio__kind">Laravel computer store on Oracle</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/TechByte-Project-Laravel" target="_blank" rel="noopener noreferrer" aria-label="TechByte source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://techbyte.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="TechByte live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/techbyte/">Show<span class="visually-hidden"> TechByte</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/TechByte-Project-Laravel" target="_blank" rel="noopener noreferrer" aria-label="TechByte source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://techbyte.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="TechByte live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo10.svg" alt="TechByte logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -258,11 +255,11 @@
               <button class="tip-btn" type="button" aria-label="About MovieVault" aria-describedby="tip-movievault"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-movievault" role="tooltip" hidden><p class="tip__title">MovieVault</p><p class="tip__date">Jan 2026 – Feb 2026</p><p class="tip__kind">Full-stack movie review platform</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Movie Catalogue</li><li>Filtering &amp; Sorting</li><li>JWT Authentication</li></ul></div>
               <div class="portfolio__shadow">
-                <p class="portfolio__shadow-title">MovieVault</p>
+                <h3 class="portfolio__shadow-title"><a href="/projects/movievault/">MovieVault</a></h3>
+                <p class="portfolio__kind">Full-stack movie review platform</p>
                 <div class="portfolio__icons">
-                  <a class="portfolio__link" href="https://github.com/dawidolko/MovieVault-Project-SpringBoot-React" target="_blank" rel="noopener noreferrer" aria-label="MovieVault source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                  <a class="portfolio__link" href="https://youtu.be/ooIoa_PGRzk" target="_blank" rel="noopener noreferrer" aria-label="MovieVault video on YouTube (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-youtube"></i></a>
-                  <a class="project-show" href="/projects/movievault/">Show<span class="visually-hidden"> MovieVault</span></a>
+                  <a class="portfolio__link" href="https://github.com/dawidolko/MovieVault-Project-SpringBoot-React" target="_blank" rel="noopener noreferrer" aria-label="MovieVault source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                  <a class="portfolio__link" href="https://youtu.be/ooIoa_PGRzk" target="_blank" rel="noopener noreferrer" aria-label="MovieVault video on YouTube (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-youtube"></i>Video</a>
                 </div>
               </div>
               <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo28.svg" alt="MovieVault logo" width="64" height="64" loading="lazy" decoding="async" />
@@ -276,11 +273,11 @@
             <button class="tip-btn" type="button" aria-label="About CinemaReserve" aria-describedby="tip-cinemareserve"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-cinemareserve" role="tooltip" hidden><p class="tip__title">CinemaReserve</p><p class="tip__date">Jan 2026 – Feb 2026</p><p class="tip__kind">Full-stack cinema booking application</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Home</li><li>Movie Detail</li><li>Seat Selection</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">CinemaReserve</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/cinemareserve/">CinemaReserve</a></h3>
+              <p class="portfolio__kind">Full-stack cinema booking application</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/CinemaReserve-Project-Node-Angular" target="_blank" rel="noopener noreferrer" aria-label="CinemaReserve source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://youtu.be/7ygXIAm0sFc" target="_blank" rel="noopener noreferrer" aria-label="CinemaReserve video on YouTube (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-youtube"></i></a>
-                <a class="project-show" href="/projects/cinemareserve/">Show<span class="visually-hidden"> CinemaReserve</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/CinemaReserve-Project-Node-Angular" target="_blank" rel="noopener noreferrer" aria-label="CinemaReserve source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://youtu.be/7ygXIAm0sFc" target="_blank" rel="noopener noreferrer" aria-label="CinemaReserve video on YouTube (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-youtube"></i>Video</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo11.svg" alt="CinemaReserve logo" width="40" height="40" loading="lazy" decoding="async" />
@@ -294,11 +291,11 @@
             <button class="tip-btn" type="button" aria-label="About ZbudujKompa" aria-describedby="tip-zbudujkompa"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-zbudujkompa" role="tooltip" hidden><p class="tip__title">ZbudujKompa</p><p class="tip__date">Jul 2026 – Dec 2026</p><p class="tip__kind">Bilingual reference website for PC builders</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Configurator</li><li>Components</li><li>Platforms</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">ZbudujKompa</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/zbudujkompa/">ZbudujKompa</a></h3>
+              <p class="portfolio__kind">Bilingual reference website for PC builders</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/ZbudujKompa" target="_blank" rel="noopener noreferrer" aria-label="ZbudujKompa source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://zbudujkompa.dawidolko.pl/pl" target="_blank" rel="noopener noreferrer" aria-label="ZbudujKompa live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/zbudujkompa/">Show<span class="visually-hidden"> ZbudujKompa</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/ZbudujKompa" target="_blank" rel="noopener noreferrer" aria-label="ZbudujKompa source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://zbudujkompa.dawidolko.pl/pl" target="_blank" rel="noopener noreferrer" aria-label="ZbudujKompa live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo37.svg" alt="ZbudujKompa logo" width="120" height="140" loading="lazy" decoding="async" />
@@ -312,11 +309,11 @@
             <button class="tip-btn" type="button" aria-label="About EzScout" aria-describedby="tip-ezscout"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-ezscout" role="tooltip" hidden><p class="tip__title">EzScout</p><p class="tip__date">Jun 2026 – Jul 2026</p><p class="tip__kind">Football scouting product site</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Four packages</li><li>A sample report card in the hero</li><li>Honest results section</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">EzScout</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/ezscout/">EzScout</a></h3>
+              <p class="portfolio__kind">Football scouting product site</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/EzScout-Platform-NextJS" target="_blank" rel="noopener noreferrer" aria-label="EzScout source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://ezscout.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="EzScout live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/ezscout/">Show<span class="visually-hidden"> EzScout</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/EzScout-Platform-NextJS" target="_blank" rel="noopener noreferrer" aria-label="EzScout source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://ezscout.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="EzScout live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/ezscout.svg" alt="EzScout logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -330,11 +327,11 @@
             <button class="tip-btn" type="button" aria-label="About CVForge" aria-describedby="tip-cvforge"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-cvforge" role="tooltip" hidden><p class="tip__title">CVForge</p><p class="tip__date">Aug 2026 – Sep 2026</p><p class="tip__kind">CV builder that runs in the browser</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>The preview is the printed sheet</li><li>Open the finished CV in its own tab</li><li>Import an existing CV from a PDF</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">CVForge</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/cvforge/">CVForge</a></h3>
+              <p class="portfolio__kind">CV builder that runs in the browser</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/CVForge-Platform" target="_blank" rel="noopener noreferrer" aria-label="CVForge source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://cvforge.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="CVForge live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/cvforge/">Show<span class="visually-hidden"> CVForge</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/CVForge-Platform" target="_blank" rel="noopener noreferrer" aria-label="CVForge source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://cvforge.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="CVForge live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/cvforge.svg" alt="CVForge logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -348,11 +345,11 @@
             <button class="tip-btn" type="button" aria-label="About ReelCut" aria-describedby="tip-reelcut"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-reelcut" role="tooltip" hidden><p class="tip__title">ReelCut</p><p class="tip__date">Aug 2026 – Sep 2026</p><p class="tip__kind">Video editor that runs in the browser</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Several clips on one timeline</li><li>Delete, not just disable</li><li>Nothing is uploaded</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">ReelCut</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/reelcut/">ReelCut</a></h3>
+              <p class="portfolio__kind">Video editor that runs in the browser</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/ReelCut-Platform" target="_blank" rel="noopener noreferrer" aria-label="ReelCut source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://reelcut.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="ReelCut live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/reelcut/">Show<span class="visually-hidden"> ReelCut</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/ReelCut-Platform" target="_blank" rel="noopener noreferrer" aria-label="ReelCut source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://reelcut.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="ReelCut live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/reelcut.svg" alt="ReelCut logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -366,11 +363,11 @@
             <button class="tip-btn" type="button" aria-label="About EzPace" aria-describedby="tip-ezpace"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-ezpace" role="tooltip" hidden><p class="tip__title">EzPace</p><p class="tip__date">Jun 2026 – Jul 2026</p><p class="tip__kind">Running coach product site</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>A pace calculator that is not a mock-up</li><li>Splits that include the leftover distance</li><li>Three plans, one price each</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">EzPace</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/ezpace/">EzPace</a></h3>
+              <p class="portfolio__kind">Running coach product site</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/EzPace-Platform-NextJS" target="_blank" rel="noopener noreferrer" aria-label="EzPace source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://ezpace.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="EzPace live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/ezpace/">Show<span class="visually-hidden"> EzPace</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/EzPace-Platform-NextJS" target="_blank" rel="noopener noreferrer" aria-label="EzPace source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://ezpace.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="EzPace live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/ezpace.svg" alt="EzPace logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -384,10 +381,10 @@
             <button class="tip-btn" type="button" aria-label="About Weather App" aria-describedby="tip-weather-app"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-weather-app" role="tooltip" hidden><p class="tip__title">Weather App</p><p class="tip__date">Jan 2025</p><p class="tip__kind">Full-stack Laravel and React weather app</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Readings are kept, not discarded</li><li>Your own list of cities</li><li>Search any city in the world</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">Weather App</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/weather-app/">Weather App</a></h3>
+              <p class="portfolio__kind">Full-stack Laravel and React weather app</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/Weather-App-Laravel-React" target="_blank" rel="noopener noreferrer" aria-label="Weather App source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="project-show" href="/projects/weather-app/">Show<span class="visually-hidden"> Weather App</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/Weather-App-Laravel-React" target="_blank" rel="noopener noreferrer" aria-label="Weather App source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo8.svg" alt="Weather App logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -401,11 +398,11 @@
             <button class="tip-btn" type="button" aria-label="About BodyKit" aria-describedby="tip-bodykit"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-bodykit" role="tooltip" hidden><p class="tip__title">BodyKit</p><p class="tip__date">Jun 2026 – Jul 2026</p><p class="tip__kind">Front-end web shop with static export</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Bilingual</li><li>Full catalog</li><li>Cart &amp; checkout</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">BodyKit</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/bodykit/">BodyKit</a></h3>
+              <p class="portfolio__kind">Front-end web shop with static export</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/BodyKit-Shop-Frontend-NextJS" target="_blank" rel="noopener noreferrer" aria-label="BodyKit source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://bodykit.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="BodyKit live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/bodykit/">Show<span class="visually-hidden"> BodyKit</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/BodyKit-Shop-Frontend-NextJS" target="_blank" rel="noopener noreferrer" aria-label="BodyKit source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://bodykit.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="BodyKit live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo35.svg" alt="BodyKit logo" width="120" height="140" loading="lazy" decoding="async" />
@@ -419,11 +416,11 @@
             <button class="tip-btn" type="button" aria-label="About BitRecruit" aria-describedby="tip-bitrecruit"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-bitrecruit" role="tooltip" hidden><p class="tip__title">BitRecruit</p><p class="tip__date">Feb 2026 – Mar 2026</p><p class="tip__kind">IT job board front end</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Filter offers</li><li>Pagination</li><li>Sorting</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">BitRecruit</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/bitrecruit/">BitRecruit</a></h3>
+              <p class="portfolio__kind">IT job board front end</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/BitRecruit-Platform-NextJS" target="_blank" rel="noopener noreferrer" aria-label="BitRecruit source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://bitrecruit.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="BitRecruit live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/bitrecruit/">Show<span class="visually-hidden"> BitRecruit</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/BitRecruit-Platform-NextJS" target="_blank" rel="noopener noreferrer" aria-label="BitRecruit source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://bitrecruit.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="BitRecruit live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo29.svg" alt="BitRecruit logo" width="120" height="120" loading="lazy" decoding="async" />
@@ -437,10 +434,10 @@
             <button class="tip-btn" type="button" aria-label="About HirudoZdrowie" aria-describedby="tip-hirudozdrowie"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-hirudozdrowie" role="tooltip" hidden><p class="tip__title">HirudoZdrowie</p><p class="tip__date">Jan 2026 – Feb 2026</p><p class="tip__kind">Clinic information website</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Every route prerendered</li><li>Type-checked before it ships</li><li>Content as typed data</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">HirudoZdrowie</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/hirudozdrowie/">HirudoZdrowie</a></h3>
+              <p class="portfolio__kind">Clinic information website</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://hirudozdrowie.com" target="_blank" rel="noopener noreferrer" aria-label="HirudoZdrowie live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/hirudozdrowie/">Show<span class="visually-hidden"> HirudoZdrowie</span></a>
+                <a class="portfolio__link" href="https://hirudozdrowie.com" target="_blank" rel="noopener noreferrer" aria-label="HirudoZdrowie live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/hirudozdrowie.webp" alt="HirudoZdrowie logo" width="360" height="360" loading="lazy" decoding="async" />
@@ -454,11 +451,11 @@
             <button class="tip-btn" type="button" aria-label="About WorkStation" aria-describedby="tip-workstation"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-workstation" role="tooltip" hidden><p class="tip__title">WorkStation</p><p class="tip__date">Apr 2025 – Jan 2026</p><p class="tip__kind">Interactive hardware setup showcase</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Full Setup Showcase</li><li>Six Hardware Categories</li><li>Detailed Specifications</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">WorkStation</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/workstation/">WorkStation</a></h3>
+              <p class="portfolio__kind">Interactive hardware setup showcase</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/WorkStation-Vue-TypeScript" target="_blank" rel="noopener noreferrer" aria-label="WorkStation source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://workstation.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="WorkStation live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/workstation/">Show<span class="visually-hidden"> WorkStation</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/WorkStation-Vue-TypeScript" target="_blank" rel="noopener noreferrer" aria-label="WorkStation source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://workstation.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="WorkStation live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo13.svg" alt="WorkStation logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -471,11 +468,11 @@
             <button class="tip-btn" type="button" aria-label="About DevPulse" aria-describedby="tip-devpulse"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-devpulse" role="tooltip" hidden><p class="tip__title">DevPulse</p><p class="tip__date">Jan 2026 – Feb 2026</p><p class="tip__kind">Developer blog as a React single-page app</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Blog Post Cards</li><li>Post Detail Pages</li><li>Category System</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">DevPulse</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/devpulse/">DevPulse</a></h3>
+              <p class="portfolio__kind">Developer blog as a React single-page app</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/DevTechBlog-Platform-React" target="_blank" rel="noopener noreferrer" aria-label="DevPulse source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://devtechblog.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="DevPulse live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/devpulse/">Show<span class="visually-hidden"> DevPulse</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/DevTechBlog-Platform-React" target="_blank" rel="noopener noreferrer" aria-label="DevPulse source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://devtechblog.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="DevPulse live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo12.svg" alt="DevTechBlog logo" width="64" height="64" loading="lazy" decoding="async" />
@@ -490,11 +487,11 @@
             <button class="tip-btn" type="button" aria-label="About Rent App" aria-describedby="tip-rent-app"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-rent-app" role="tooltip" hidden><p class="tip__title">Rent App</p><p class="tip__date">Apr 2025</p><p class="tip__kind">Vue property search page</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Active filters are visible and individually clearable</li><li>Three range sliders, not six number fields</li><li>A panel that expands</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">Rent App</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/rent-app/">Rent App</a></h3>
+              <p class="portfolio__kind">Vue property search page</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/Rent-App-Vue" target="_blank" rel="noopener noreferrer" aria-label="Rent App source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://rent.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="Rent App live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/rent-app/">Show<span class="visually-hidden"> Rent App</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/Rent-App-Vue" target="_blank" rel="noopener noreferrer" aria-label="Rent App source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://rent.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="Rent App live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo39.svg" alt="Rent App logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -508,11 +505,11 @@
             <button class="tip-btn" type="button" aria-label="About FitnessGym" aria-describedby="tip-fitnessgym"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-fitnessgym" role="tooltip" hidden><p class="tip__title">FitnessGym</p><p class="tip__date">Mar 2023 – Apr 2023</p><p class="tip__kind">React marketing site with a shop</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>A cart that survives a refresh</li><li>Scroll as a narrative device</li><li>Page transitions, not page jumps</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">FitnessGym</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/fitnessgym/">FitnessGym</a></h3>
+              <p class="portfolio__kind">React marketing site with a shop</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/FitnessGym-Project-React" target="_blank" rel="noopener noreferrer" aria-label="FitnessGym source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://fitnessgym.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="FitnessGym live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/fitnessgym/">Show<span class="visually-hidden"> FitnessGym</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/FitnessGym-Project-React" target="_blank" rel="noopener noreferrer" aria-label="FitnessGym source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://fitnessgym.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="FitnessGym live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo20.svg" alt="FitnessGym logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -527,11 +524,11 @@
             <button class="tip-btn" type="button" aria-label="About Kebab" aria-describedby="tip-kebab"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-kebab" role="tooltip" hidden><p class="tip__title">Kebab</p><p class="tip__date">Mar 2025</p><p class="tip__kind">React restaurant ordering page</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>One cart, three consumers</li><li>Quantities keyed by product name</li><li>A sidebar, not a separate page</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">Kebab</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/kebab/">Kebab</a></h3>
+              <p class="portfolio__kind">React restaurant ordering page</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/Kebab-Project-React" target="_blank" rel="noopener noreferrer" aria-label="Kebab source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://kebab.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="Kebab live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/kebab/">Show<span class="visually-hidden"> Kebab</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/Kebab-Project-React" target="_blank" rel="noopener noreferrer" aria-label="Kebab source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://kebab.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="Kebab live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo17.svg" alt="Kebab Project logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -545,11 +542,11 @@
             <button class="tip-btn" type="button" aria-label="About F1 Zone" aria-describedby="tip-f1-zone"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-f1-zone" role="tooltip" hidden><p class="tip__title">F1 Zone</p><p class="tip__date">Feb 2023 – Mar 2023</p><p class="tip__kind">Poster shop in plain JavaScript</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>A cart that survives the tab</li><li>Duplicate protection with feedback</li><li>The catalogue is data</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">F1 Zone</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/f1-zone/">F1 Zone</a></h3>
+              <p class="portfolio__kind">Poster shop in plain JavaScript</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS" target="_blank" rel="noopener noreferrer" aria-label="F1 Zone source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://f1.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="F1 Zone live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/f1-zone/">Show<span class="visually-hidden"> F1 Zone</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/F1Zone-Project-HTML-CSS-JS-SASS" target="_blank" rel="noopener noreferrer" aria-label="F1 Zone source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://f1.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="F1 Zone live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo21.svg" alt="F1Zone logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -563,11 +560,11 @@
             <button class="tip-btn" type="button" aria-label="About Curiosities Magazine" aria-describedby="tip-curiosities-magazine"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-curiosities-magazine" role="tooltip" hidden><p class="tip__title">Curiosities Magazine</p><p class="tip__date">Nov 2023 – Dec 2023</p><p class="tip__kind">Website template without JavaScript</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>No behavioural JavaScript</li><li>Sixteen pages, one visual language</li><li>A full purchase path</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">Curiosities Magazine</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/curiosities-magazine/">Curiosities Magazine</a></h3>
+              <p class="portfolio__kind">Website template without JavaScript</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS" target="_blank" rel="noopener noreferrer" aria-label="Curiosities Magazine source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://projekt1.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="Curiosities Magazine live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/curiosities-magazine/">Show<span class="visually-hidden"> Curiosities Magazine</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/CuriositiesMagazine-Project-HTML-CSS" target="_blank" rel="noopener noreferrer" aria-label="Curiosities Magazine source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://projekt1.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="Curiosities Magazine live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo19.svg" alt="CuriositiesMagazine logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -581,11 +578,11 @@
           <button class="tip-btn" type="button" aria-label="About WidgetMart" aria-describedby="tip-widgetmart"><span aria-hidden="true">i</span></button>
           <div class="tip" id="tip-widgetmart" role="tooltip" hidden><p class="tip__title">WidgetMart</p><p class="tip__date">Jan 2024 – Feb 2024</p><p class="tip__kind">Shop front without a framework</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>A cart in localStorage</li><li>Live weather with a search history</li><li>A note manager as a real class</li></ul></div>
           <div class="portfolio__shadow">
-            <p class="portfolio__shadow-title">WidgetMart</p>
+            <h3 class="portfolio__shadow-title"><a href="/projects/widgetmart/">WidgetMart</a></h3>
+            <p class="portfolio__kind">Shop front without a framework</p>
             <div class="portfolio__icons">
-              <a class="portfolio__link" href="https://github.com/dawidolko/WidgetMart-Project-HTML-CSS-JS" target="_blank" rel="noopener noreferrer" aria-label="WidgetMart source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-              <a class="portfolio__link" href="https://projekt2.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="WidgetMart live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-              <a class="project-show" href="/projects/widgetmart/">Show<span class="visually-hidden"> WidgetMart</span></a>
+              <a class="portfolio__link" href="https://github.com/dawidolko/WidgetMart-Project-HTML-CSS-JS" target="_blank" rel="noopener noreferrer" aria-label="WidgetMart source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+              <a class="portfolio__link" href="https://projekt2.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="WidgetMart live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
             </div>
           </div>
           <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo18.svg" alt="WidgetMart logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -599,11 +596,11 @@
             <button class="tip-btn" type="button" aria-label="About Layout Simple" aria-describedby="tip-layout-simple"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-layout-simple" role="tooltip" hidden><p class="tip__title">Layout Simple</p><p class="tip__date">Feb 2025</p><p class="tip__kind">Vue landing page built from components</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Content as data modules</li><li>One stylesheet per section</li><li>Nine sections that stand alone</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">Layout Simple</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/layout-simple/">Layout Simple</a></h3>
+              <p class="portfolio__kind">Vue landing page built from components</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/Layout-Simple-Vue" target="_blank" rel="noopener noreferrer" aria-label="Layout Simple source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://simplelayout.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="Layout Simple live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/layout-simple/">Show<span class="visually-hidden"> Layout Simple</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/Layout-Simple-Vue" target="_blank" rel="noopener noreferrer" aria-label="Layout Simple source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://simplelayout.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="Layout Simple live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo15.svg" alt="Simple Layout logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -616,11 +613,11 @@
             <button class="tip-btn" type="button" aria-label="About FrameVision" aria-describedby="tip-framevision"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-framevision" role="tooltip" hidden><p class="tip__title">FrameVision</p><p class="tip__date">May 2025</p><p class="tip__kind">Single-page studio website</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Reveal animations written by hand</li><li>A navigation that reacts to position</li><li>A burger menu that closes itself</li></ul></div>
             <div class="portfolio__shadow">
-              <p class="portfolio__shadow-title">FrameVision</p>
+              <h3 class="portfolio__shadow-title"><a href="/projects/framevision/">FrameVision</a></h3>
+              <p class="portfolio__kind">Single-page studio website</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS" target="_blank" rel="noopener noreferrer" aria-label="FrameVision source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-                <a class="portfolio__link" href="https://framevision.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="FrameVision live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/framevision/">Show<span class="visually-hidden"> FrameVision</span></a>
+                <a class="portfolio__link" href="https://github.com/dawidolko/FrameVision-Project-HTML-CSS-JS-SASS" target="_blank" rel="noopener noreferrer" aria-label="FrameVision source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+                <a class="portfolio__link" href="https://framevision.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="FrameVision live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo38.svg" alt="FrameVision logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -638,341 +635,307 @@
         <h2 class="more__heading" id="more-heading">More projects</h2>
         <ul class="more__grid container">
           <li class="more__card">
-            <h3 class="more__title">Fleetscope</h3>
+            <h3 class="more__title"><a href="/projects/fleetscope/">Fleetscope</a></h3>
             <p class="more__date">Nov 2026 – Dec 2026</p>
             <p class="more__tagline">What the roads really drive: official registration data from Poland's CEPiK register and Eurostat</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/fleetscope/">Show<span class="visually-hidden"> Fleetscope</span></a>
               <button class="tip-btn" type="button" aria-label="About Fleetscope" aria-describedby="tip-fleetscope"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-fleetscope" role="tooltip" hidden><p class="tip__title">Fleetscope</p><p class="tip__date">Nov 2026 – Dec 2026</p><p class="tip__kind">Bilingual vehicle registration statistics</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Registrations since 2014 for 17 vehicle types and 16 voivodeships</li><li>Speedometer dial for the share of plug-in cars</li><li>Voivodeship map and Europe by NUTS 2 region</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Revline</h3>
+            <h3 class="more__title"><a href="/projects/revline/">Revline</a></h3>
             <p class="more__date">Nov 2026 – Dec 2026</p>
             <p class="more__tagline">Motoring news and safety recalls for the cars you care about</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/revline/">Show<span class="visually-hidden"> Revline</span></a>
               <button class="tip-btn" type="button" aria-label="About Revline" aria-describedby="tip-revline"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-revline" role="tooltip" hidden><p class="tip__title">Revline</p><p class="tip__date">Nov 2026 – Dec 2026</p><p class="tip__kind">Bilingual motoring news and recalls feed</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Motoring news from many publishers in one feed</li><li>EU Safety Gate and NHTSA recalls</li><li>Browser-only garage with service reminders</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Voltfare</h3>
+            <h3 class="more__title"><a href="/projects/voltfare/">Voltfare</a></h3>
             <p class="more__date">Nov 2026 – Dec 2026</p>
             <p class="more__tagline">What charging an electric car really costs</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/voltfare/">Show<span class="visually-hidden"> Voltfare</span></a>
               <button class="tip-btn" type="button" aria-label="About Voltfare" aria-describedby="tip-voltfare"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-voltfare" role="tooltip" hidden><p class="tip__title">Voltfare</p><p class="tip__date">Nov 2026 – Dec 2026</p><p class="tip__kind">Bilingual EV charging cost calculator</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Median DC and AC charging price per kWh from EIPA</li><li>Charger finder on a map with plug types and power</li><li>Electric or petrol cost per 100 km</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">RigReady</h3>
+            <h3 class="more__title"><a href="/projects/rigready/">RigReady</a></h3>
             <p class="more__date">Nov 2026 – Dec 2026</p>
             <p class="more__tagline">Game deals that your PC can actually run</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/rigready/">Show<span class="visually-hidden"> RigReady</span></a>
               <button class="tip-btn" type="button" aria-label="About RigReady" aria-describedby="tip-rigready"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-rigready" role="tooltip" hidden><p class="tip__title">RigReady</p><p class="tip__date">Nov 2026 – Dec 2026</p><p class="tip__kind">Bilingual game deals and requirements checker</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Verdict per deal for your build</li><li>All-time lows with a buy now or wait hint</li><li>Part-by-part requirement check from Steam</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Ratepulse</h3>
+            <h3 class="more__title"><a href="/projects/ratepulse/">Ratepulse</a></h3>
             <p class="more__date">Nov 2026 – Dec 2026</p>
             <p class="more__tagline">Currencies and gold, with the story behind the numbers</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/ratepulse/">Show<span class="visually-hidden"> Ratepulse</span></a>
               <button class="tip-btn" type="button" aria-label="About Ratepulse" aria-describedby="tip-ratepulse"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-ratepulse" role="tooltip" hidden><p class="tip__title">Ratepulse</p><p class="tip__date">Nov 2026 – Dec 2026</p><p class="tip__kind">Bilingual exchange rate and gold tracker</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>NBP tables A, B and C and ECB cross rates</li><li>History from 2002 with shareable charts</li><li>Gold per gram and per troy ounce</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Airwise</h3>
+            <h3 class="more__title"><a href="/projects/airwise/">Airwise</a></h3>
             <p class="more__date">Nov 2026 – Dec 2026</p>
             <p class="more__tagline">When is the air good enough to open the window</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/airwise/">Show<span class="visually-hidden"> Airwise</span></a>
               <button class="tip-btn" type="button" aria-label="About Airwise" aria-describedby="tip-airwise"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-airwise" role="tooltip" hidden><p class="tip__title">Airwise</p><p class="tip__date">Nov 2026 – Dec 2026</p><p class="tip__kind">Bilingual air quality forecast</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Plain answers from the hourly forecast</li><li>Nearest GIOŚ station against WHO guidelines</li><li>Map of every station with a table alternative</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Citymatch</h3>
+            <h3 class="more__title"><a href="/projects/citymatch/">Citymatch</a></h3>
             <p class="more__date">Nov 2026 – Dec 2026</p>
             <p class="more__tagline">Find the city that fits your life</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/citymatch/">Show<span class="visually-hidden"> Citymatch</span></a>
               <button class="tip-btn" type="button" aria-label="About Citymatch" aria-describedby="tip-citymatch"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-citymatch" role="tooltip" hidden><p class="tip__title">Citymatch</p><p class="tip__date">Nov 2026 – Dec 2026</p><p class="tip__kind">Bilingual city ranking tool</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Sliders for eight weights with a live ranking</li><li>About 885 European cities from the Urban Audit</li><li>Head to head for two or three cities</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Rollcall</h3>
+            <h3 class="more__title"><a href="/projects/rollcall/">Rollcall</a></h3>
             <p class="more__date">Nov 2026 – Dec 2026</p>
             <p class="more__tagline">Official voting records of the Polish Sejm and Polish MEPs</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/rollcall/">Show<span class="visually-hidden"> Rollcall</span></a>
               <button class="tip-btn" type="button" aria-label="About Rollcall" aria-describedby="tip-rollcall"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-rollcall" role="tooltip" hidden><p class="tip__title">Rollcall</p><p class="tip__date">Nov 2026 – Dec 2026</p><p class="tip__kind">Bilingual parliamentary voting record</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>499 Sejm MPs and 53 Polish MEPs</li><li>Attendance and party-line dissent</li><li>Neutral SVG hemicycle with table fallback</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Verifirm</h3>
+            <h3 class="more__title"><a href="/projects/verifirm/">Verifirm</a></h3>
             <p class="more__date">Nov 2026 – Dec 2026</p>
             <p class="more__tagline">Check a company before you pay it: KRS, VAT white list, VIES and GLEIF</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/verifirm/">Show<span class="visually-hidden"> Verifirm</span></a>
               <button class="tip-btn" type="button" aria-label="About Verifirm" aria-describedby="tip-verifirm"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-verifirm" role="tooltip" hidden><p class="tip__title">Verifirm</p><p class="tip__date">Nov 2026 – Dec 2026</p><p class="tip__kind">Bilingual company verification tool</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Strict NIP, KRS, REGON, VAT, LEI and IBAN checksums</li><li>KRS, MF VAT white list, VIES and GLEIF registers</li><li>Zero-logging Hono Cloudflare Worker</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Skyboard</h3>
+            <h3 class="more__title"><a href="/projects/skyboard/">Skyboard</a></h3>
             <p class="more__date">Nov 2026 – Dec 2026</p>
             <p class="more__tagline">Split-flap departures board, live airport METAR weather and runways</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/skyboard/">Show<span class="visually-hidden"> Skyboard</span></a>
               <button class="tip-btn" type="button" aria-label="About Skyboard" aria-describedby="tip-skyboard"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-skyboard" role="tooltip" hidden><p class="tip__title">Skyboard</p><p class="tip__date">Nov 2026 – Dec 2026</p><p class="tip__kind">Bilingual airport departures and weather board</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>360 European airports and 15 Polish airports</li><li>Live METAR weather and VFR/MVFR/IFR badges</li><li>Split-flap dark board and blueprint light theme</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Comment Moderator LLM</h3>
+            <h3 class="more__title"><a href="/projects/comment-moderator-llm/">Comment Moderator LLM</a></h3>
             <p class="more__date">Nov 2026</p>
             <p class="more__tagline">Forum comment moderation with a local LLM and RAG over the forum rules</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/comment-moderator-llm/">Show<span class="visually-hidden"> Comment Moderator LLM</span></a>
               <button class="tip-btn" type="button" aria-label="About Comment Moderator LLM" aria-describedby="tip-comment-moderator-llm"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-comment-moderator-llm" role="tooltip" hidden><p class="tip__title">Comment Moderator LLM</p><p class="tip__date">Nov 2026</p><p class="tip__kind">LLM application</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Verdicts constrained by a JSON schema</li><li>Memes read by a vision model</li><li>Batch moderation with TXT and SVG reports</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Student Assistant LLM</h3>
+            <h3 class="more__title"><a href="/projects/student-assistant-llm/">Student Assistant LLM</a></h3>
             <p class="more__date">Nov 2026</p>
             <p class="more__tagline">Polish student assistant on Bielik with RAG over university documents</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/student-assistant-llm/">Show<span class="visually-hidden"> Student Assistant LLM</span></a>
               <button class="tip-btn" type="button" aria-label="About Student Assistant LLM" aria-describedby="tip-student-assistant-llm"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-student-assistant-llm" role="tooltip" hidden><p class="tip__title">Student Assistant LLM</p><p class="tip__date">Nov 2026</p><p class="tip__kind">LLM application</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Answers that cite the paragraph</li><li>Hybrid search with bge-m3</li><li>Questions about photos</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Marketing Creator LLM</h3>
+            <h3 class="more__title"><a href="/projects/marketing-creator-llm/">Marketing Creator LLM</a></h3>
             <p class="more__date">Nov 2026</p>
             <p class="more__tagline">Marketing copy from a local LLM, from typed facts or a product photo</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/marketing-creator-llm/">Show<span class="visually-hidden"> Marketing Creator LLM</span></a>
               <button class="tip-btn" type="button" aria-label="About Marketing Creator LLM" aria-describedby="tip-marketing-creator-llm"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-marketing-creator-llm" role="tooltip" hidden><p class="tip__title">Marketing Creator LLM</p><p class="tip__date">Nov 2026</p><p class="tip__kind">LLM application</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Three brand voices in two languages</li><li>Copy from a product photo</li><li>Batch catalogue from a CSV</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">CV</h3>
+            <h3 class="more__title"><a href="/projects/cv/">CV</a></h3>
             <p class="more__date">Sep 2026 – present</p>
             <p class="more__tagline">The page is the source, the PDF is the export</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/cv/">Show<span class="visually-hidden"> CV</span></a>
               <button class="tip-btn" type="button" aria-label="About CV" aria-describedby="tip-cv"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-cv" role="tooltip" hidden><p class="tip__title">CV</p><p class="tip__date">Sep 2026 – present</p><p class="tip__kind">Static résumé website</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>One layout, two languages</li><li>The print output is the deliverable</li><li>Light palette forced when printing</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Airline Passenger Satisfaction</h3>
+            <h3 class="more__title"><a href="/projects/airline-passenger-satisfaction/">Airline Passenger Satisfaction</a></h3>
             <p class="more__date">May 2026 – Jun 2026</p>
             <p class="more__tagline">Multiclass flight-class prediction with a PyTorch MLP built from scratch</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/airline-passenger-satisfaction/">Show<span class="visually-hidden"> Airline Passenger Satisfaction</span></a>
               <button class="tip-btn" type="button" aria-label="About Airline Passenger Satisfaction" aria-describedby="tip-airline-passenger-satisfaction"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-airline-passenger-satisfaction" role="tooltip" hidden><p class="tip__title">Airline Passenger Satisfaction</p><p class="tip__date">May 2026 – Jun 2026</p><p class="tip__kind">Machine learning classifier</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>MLP from scratch in PyTorch</li><li>18-configuration grid search</li><li>Random Forest reference</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Cyber Security Attacks Classifier</h3>
+            <h3 class="more__title"><a href="/projects/cyber-security-attacks-classifier/">Cyber Security Attacks Classifier</a></h3>
             <p class="more__date">Apr 2026 – Jun 2026</p>
             <p class="more__tagline">End-to-end multiclass classification of network attacks</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/cyber-security-attacks-classifier/">Show<span class="visually-hidden"> Cyber Security Attacks Classifier</span></a>
               <button class="tip-btn" type="button" aria-label="About Cyber Security Attacks Classifier" aria-describedby="tip-cyber-security-attacks-classifier"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-cyber-security-attacks-classifier" role="tooltip" hidden><p class="tip__title">Cyber Security Attacks Classifier</p><p class="tip__date">Apr 2026 – Jun 2026</p><p class="tip__kind">Machine learning classifier</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Balanced three-class target</li><li>Automatic data acquisition</li><li>Full EDA suite</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Wine Quality Classification</h3>
+            <h3 class="more__title"><a href="/projects/wine-quality-classification/">Wine Quality Classification</a></h3>
             <p class="more__date">Apr 2026 – May 2026</p>
             <p class="more__tagline">Multiclass wine quality classification with leakage-free scikit-learn pipelines</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/wine-quality-classification/">Show<span class="visually-hidden"> Wine Quality Classification</span></a>
               <button class="tip-btn" type="button" aria-label="About Wine Quality Classification" aria-describedby="tip-wine-quality-classification"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-wine-quality-classification" role="tooltip" hidden><p class="tip__title">Wine Quality Classification</p><p class="tip__date">Apr 2026 – May 2026</p><p class="tip__kind">Machine learning study</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Multiclass target</li><li>Nine classifier variants</li><li>Majority-voting ensemble</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">ANFIS vs Classical Machine Learning</h3>
+            <h3 class="more__title"><a href="/projects/anfis-vs-classical-machine-learning/">ANFIS vs Classical Machine Learning</a></h3>
             <p class="more__date">Oct 2025 – Dec 2025</p>
             <p class="more__tagline">A model that can be read out loud</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/anfis-vs-classical-machine-learning/">Show<span class="visually-hidden"> ANFIS vs Classical Machine Learning</span></a>
               <button class="tip-btn" type="button" aria-label="About ANFIS vs Classical Machine Learning" aria-describedby="tip-anfis-vs-classical-machine-learning"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-anfis-vs-classical-machine-learning" role="tooltip" hidden><p class="tip__title">ANFIS vs Classical Machine Learning</p><p class="tip__date">Oct 2025 – Dec 2025</p><p class="tip__kind">Machine learning comparison study</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>ANFIS implemented, not imported</li><li>Rules exported as JSON</li><li>Membership functions plotted</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">IT Help Desk</h3>
+            <h3 class="more__title"><a href="/projects/it-help-desk/">IT Help Desk</a></h3>
             <p class="more__date">Oct 2025 – Nov 2025</p>
             <p class="more__tagline">Modern IT Help Desk Ticketing System</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/it-help-desk/">Show<span class="visually-hidden"> IT Help Desk</span></a>
               <button class="tip-btn" type="button" aria-label="About IT Help Desk" aria-describedby="tip-it-help-desk"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-it-help-desk" role="tooltip" hidden><p class="tip__title">IT Help Desk</p><p class="tip__date">Oct 2025 – Nov 2025</p><p class="tip__kind">Full-stack ticketing system</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Full CRUD Operations</li><li>Assignment System</li><li>Seven Ticket Statuses</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">TaskApp</h3>
+            <h3 class="more__title"><a href="/projects/taskapp/">TaskApp</a></h3>
             <p class="more__date">Mar 2025 – Jun 2025</p>
             <p class="more__tagline">Four roles, four applications</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/taskapp/">Show<span class="visually-hidden"> TaskApp</span></a>
               <button class="tip-btn" type="button" aria-label="About TaskApp" aria-describedby="tip-taskapp"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-taskapp" role="tooltip" hidden><p class="tip__title">TaskApp</p><p class="tip__date">Mar 2025 – Jun 2025</p><p class="tip__kind">JavaFX desktop application</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>A separate interface per role</li><li>Tasks with a history</li><li>Projects, teams and members as real relations</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">DataFusion</h3>
+            <h3 class="more__title"><a href="/projects/datafusion/">DataFusion</a></h3>
             <p class="more__date">Mar 2025 – May 2025</p>
             <p class="more__tagline">A CSV workbench that runs on the desktop</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/datafusion/">Show<span class="visually-hidden"> DataFusion</span></a>
               <button class="tip-btn" type="button" aria-label="About DataFusion" aria-describedby="tip-datafusion"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-datafusion" role="tooltip" hidden><p class="tip__title">DataFusion</p><p class="tip__date">Mar 2025 – May 2025</p><p class="tip__kind">Python desktop application for data preparation</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Undo is a first-class button</li><li>Descriptive statistics on demand</li><li>Both correlation matrices, side by side</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Shop</h3>
+            <h3 class="more__title"><a href="/projects/shop/">Shop</a></h3>
             <p class="more__date">Mar 2025</p>
             <p class="more__tagline">The same shop, without a backend</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/shop/">Show<span class="visually-hidden"> Shop</span></a>
               <button class="tip-btn" type="button" aria-label="About Shop" aria-describedby="tip-shop"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-shop" role="tooltip" hidden><p class="tip__title">Shop</p><p class="tip__date">Mar 2025</p><p class="tip__kind">Serverless Vue and Firestore shop</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>No backend to run</li><li>The dataset ships with the code</li><li>A basket per account</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Employee Directory</h3>
+            <h3 class="more__title"><a href="/projects/employee-directory/">Employee Directory</a></h3>
             <p class="more__date">Feb 2025</p>
             <p class="more__tagline">300 000 employees, one query at a time</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/employee-directory/">Show<span class="visually-hidden"> Employee Directory</span></a>
               <button class="tip-btn" type="button" aria-label="About Employee Directory" aria-describedby="tip-employee-directory"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-employee-directory" role="tooltip" hidden><p class="tip__title">Employee Directory</p><p class="tip__date">Feb 2025</p><p class="tip__kind">Laravel data browser</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Filters that compose</li><li>Exports match the screen</li><li>One person, their whole history</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Shop App</h3>
+            <h3 class="more__title"><a href="/projects/shop-app/">Shop App</a></h3>
             <p class="more__date">Feb 2025</p>
             <p class="more__tagline">A basket that survives the browser</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/shop-app/">Show<span class="visually-hidden"> Shop App</span></a>
               <button class="tip-btn" type="button" aria-label="About Shop App" aria-describedby="tip-shop-app"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-shop-app" role="tooltip" hidden><p class="tip__title">Shop App</p><p class="tip__date">Feb 2025</p><p class="tip__kind">Full-stack Laravel and Vue shop</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>The basket is a table, not browser state</li><li>Checkout writes the paperwork</li><li>Browse by category or by brand</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">WiFiDirect File Transfer</h3>
+            <h3 class="more__title"><a href="/projects/wifidirect-file-transfer/">WiFiDirect File Transfer</a></h3>
             <p class="more__date">Nov 2024 – Jan 2025</p>
             <p class="more__tagline">Two phones, no network</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/wifidirect-file-transfer/">Show<span class="visually-hidden"> WiFiDirect File Transfer</span></a>
               <button class="tip-btn" type="button" aria-label="About WiFiDirect File Transfer" aria-describedby="tip-wifidirect-file-transfer"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-wifidirect-file-transfer" role="tooltip" hidden><p class="tip__title">WiFiDirect File Transfer</p><p class="tip__date">Nov 2024 – Jan 2025</p><p class="tip__kind">Android application</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Peer-to-peer, not cloud</li><li>Sender and receiver are separate screens</li><li>Transfer history</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">dawidolko.pl</h3>
+            <h3 class="more__title"><a href="/projects/dawidolko-pl/">dawidolko.pl</a></h3>
             <p class="more__date">Jan 2023 – present</p>
             <p class="more__tagline">Multi-page personal website built from scratch</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/dawidolko-pl/">Show<span class="visually-hidden"> dawidolko.pl</span></a>
               <button class="tip-btn" type="button" aria-label="About dawidolko.pl" aria-describedby="tip-dawidolko-pl"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-dawidolko-pl" role="tooltip" hidden><p class="tip__title">dawidolko.pl</p><p class="tip__date">Jan 2023 – present</p><p class="tip__kind">Personal website without a framework</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Multi-page structure</li><li>Modular SASS architecture</li><li>Responsive image pipeline</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Language Courses</h3>
+            <h3 class="more__title"><a href="/projects/language-courses/">Language Courses</a></h3>
             <p class="more__date">May 2024 – Jun 2024</p>
             <p class="more__tagline">Enrolment, not just a catalogue</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/language-courses/">Show<span class="visually-hidden"> Language Courses</span></a>
               <button class="tip-btn" type="button" aria-label="About Language Courses" aria-describedby="tip-language-courses"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-language-courses" role="tooltip" hidden><p class="tip__title">Language Courses</p><p class="tip__date">May 2024 – Jun 2024</p><p class="tip__kind">Laravel course enrolment platform</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>A basket that produces enrolments</li><li>A date chosen at the point of buying</li><li>Roles enforced by middleware</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">RentalVOD</h3>
+            <h3 class="more__title"><a href="/projects/rentalvod/">RentalVOD</a></h3>
             <p class="more__date">Apr 2024 – May 2024</p>
             <p class="more__tagline">Rules the admin can rewrite</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/rentalvod/">Show<span class="visually-hidden"> RentalVOD</span></a>
               <button class="tip-btn" type="button" aria-label="About RentalVOD" aria-describedby="tip-rentalvod"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-rentalvod" role="tooltip" hidden><p class="tip__title">RentalVOD</p><p class="tip__date">Apr 2024 – May 2024</p><p class="tip__kind">Laravel film rental platform</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>An editable recommendation rule</li><li>Rentals, not purchases</li><li>Loyalty points and referral codes</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">ATM Simulator</h3>
+            <h3 class="more__title"><a href="/projects/atm-simulator/">ATM Simulator</a></h3>
             <p class="more__date">Dec 2023 – Jan 2024</p>
             <p class="more__tagline">A cash machine with a real ledger</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/atm-simulator/">Show<span class="visually-hidden"> ATM Simulator</span></a>
               <button class="tip-btn" type="button" aria-label="About ATM Simulator" aria-describedby="tip-atm-simulator"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-atm-simulator" role="tooltip" hidden><p class="tip__title">ATM Simulator</p><p class="tip__date">Dec 2023 – Jan 2024</p><p class="tip__kind">Java desktop simulator</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>State in the database, not in the process</li><li>A PIN gate with card selection</li><li>Four operations, each its own window</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Deepin Desktop Portfolio</h3>
+            <h3 class="more__title"><a href="/projects/deepin-desktop-portfolio/">Deepin Desktop Portfolio</a></h3>
             <p class="more__date">Jun 2023 – Apr 2024</p>
             <p class="more__tagline">A desktop with a blog inside it</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/deepin-desktop-portfolio/">Show<span class="visually-hidden"> Deepin Desktop Portfolio</span></a>
               <button class="tip-btn" type="button" aria-label="About Deepin Desktop Portfolio" aria-describedby="tip-deepin-desktop-portfolio"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-deepin-desktop-portfolio" role="tooltip" hidden><p class="tip__title">Deepin Desktop Portfolio</p><p class="tip__date">Jun 2023 – Apr 2024</p><p class="tip__kind">Portfolio shaped like a Deepin desktop</p><p class="tip__kind">Based on GoodManWEN.github.io by GoodManWEN</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>A blog that lives in a window</li><li>A toy terminal</li><li>A music player</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Website Templates</h3>
+            <h3 class="more__title"><a href="/projects/website-templates/">Website Templates</a></h3>
             <p class="more__date">Jul 2023 – Apr 2024</p>
             <p class="more__tagline">170 templates, all of them openable</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/website-templates/">Show<span class="visually-hidden"> Website Templates</span></a>
               <button class="tip-btn" type="button" aria-label="About Website Templates" aria-describedby="tip-website-templates"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-website-templates" role="tooltip" hidden><p class="tip__title">Website Templates</p><p class="tip__date">Jul 2023 – Apr 2024</p><p class="tip__kind">Collection of HTML templates</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Every template previewable</li><li>Complete sites, not fragments</li><li>Responsive throughout</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">GitHub Achievements</h3>
+            <h3 class="more__title"><a href="/projects/github-achievements/">GitHub Achievements</a></h3>
             <p class="more__date">Jul 2023 – Apr 2024</p>
             <p class="more__tagline">Every badge, with the numbers behind it</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/github-achievements/">Show<span class="visually-hidden"> GitHub Achievements</span></a>
               <button class="tip-btn" type="button" aria-label="About GitHub Achievements" aria-describedby="tip-github-achievements"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-github-achievements" role="tooltip" hidden><p class="tip__title">GitHub Achievements</p><p class="tip__date">Jul 2023 – Apr 2024</p><p class="tip__kind">Reference site for GitHub badges</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Every achievement with its thresholds</li><li>Honest about the unknowns</li><li>Skin-tone variants</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">Portfolio</h3>
+            <h3 class="more__title"><a href="/projects/portfolio/">Portfolio</a></h3>
             <p class="more__date">Feb 2026 – present</p>
             <p class="more__tagline">Personal portfolio website of Dawid Olko</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/portfolio/">Show<span class="visually-hidden"> Portfolio</span></a>
               <button class="tip-btn" type="button" aria-label="About Portfolio" aria-describedby="tip-portfolio"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-portfolio" role="tooltip" hidden><p class="tip__title">Portfolio</p><p class="tip__date">Feb 2026 – present</p><p class="tip__kind">React personal portfolio</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Modern UI</li><li>Responsive Design</li><li>Project Showcase</li></ul></div>
             </div>
           </li>
           <li class="more__card">
-            <h3 class="more__title">WordPress Cinema</h3>
+            <h3 class="more__title"><a href="/projects/wordpress-cinema/">WordPress Cinema</a></h3>
             <p class="more__date">Feb 2025</p>
             <p class="more__tagline">A cinema in two containers</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/wordpress-cinema/">Show<span class="visually-hidden"> WordPress Cinema</span></a>
               <button class="tip-btn" type="button" aria-label="About WordPress Cinema" aria-describedby="tip-wordpress-cinema"><span aria-hidden="true">i</span></button>
               <div class="tip" id="tip-wordpress-cinema" role="tooltip" hidden><p class="tip__title">WordPress Cinema</p><p class="tip__date">Feb 2025</p><p class="tip__kind">WordPress site run in Docker</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>One command from nothing to a running site</li><li>wp-content in git, core in the image</li><li>A custom theme</li></ul></div>
             </div>
@@ -981,80 +944,40 @@
       </section>
       <!-- more-projects:end -->
 
-      <div class="container1">
-        <div class="card move" data-project="ubuntu-desktop-portfolio">
-          <div class="face face1">
-            <button class="tip-btn" type="button" aria-label="About Ubuntu Desktop Portfolio" aria-describedby="tip-ubuntu-desktop-portfolio"><span aria-hidden="true">i</span></button>
-            <div class="tip" id="tip-ubuntu-desktop-portfolio" role="tooltip" hidden><p class="tip__title">Ubuntu Desktop Portfolio</p><p class="tip__date">Jul 2023 – Apr 2024</p><p class="tip__kind">Portfolio shaped like an Ubuntu desktop</p><p class="tip__kind">Based on vivek9patel.github.io by Vivek Patel</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Applications defined in one config</li><li>A GNOME dock and window behaviour</li><li>Static export</li></ul></div>
-            <div class="content">
-              <i class="fa-brands fa-ubuntu"></i>
-              <h3>Simulating Ubuntu system's GUI</h3>
+      <!-- desks:start -->
+      <section class="d-desks" aria-labelledby="desks-heading">
+        <h2 class="more__heading" id="desks-heading">Desktops in the browser</h2>
+        <ul class="d-desks__grid container">
+          <li class="d-desk" data-project="ubuntu-desktop-portfolio">
+            <i class="fa-brands fa-ubuntu" aria-hidden="true"></i>
+            <h3>Ubuntu Desktop Portfolio</h3>
+            <p>GNOME, rebuilt as a static site. Based on vivek9patel.github.io by Vivek Patel.</p>
+            <div class="d-desk__links">
+              <a class="d-link" href="/projects/ubuntu-desktop-portfolio/">Details<span class="visually-hidden"> of Ubuntu Desktop Portfolio</span></a>
+              <a class="d-link" href="https://ubuntu.dawidolko.pl" target="_blank" rel="noopener noreferrer">Open the desktop<span class="visually-hidden"> of Ubuntu Desktop Portfolio (opens in a new tab)</span></a>
             </div>
-          </div>
-          <div class="face face2">
-            <div class="content">
-              <p>
-                A personal website portfolio project that simulates the look of Ubuntu 20.04, 
-                created using Next.js and Tailwind CSS. The home page of the device to present the 
-                author's projects and experience in an attractive way, a modern link with electric 
-                navigation.
-              </p>
-              <a href="https://ubuntu.dawidolko.pl/"
-                >Read More<span class="visually-hidden"> about Simulating Ubuntu system's GUI</span></a
-              >
-              <a class="project-show" href="/projects/ubuntu-desktop-portfolio/">Show<span class="visually-hidden"> Ubuntu Desktop Portfolio</span></a>
+          </li>
+          <li class="d-desk" data-project="macos-desktop-portfolio">
+            <i class="fa-brands fa-apple" aria-hidden="true"></i>
+            <h3>macOS Desktop Portfolio</h3>
+            <p>The dock, the launchpad and the animations. Based on playground-macos by Xiaohan Zou.</p>
+            <div class="d-desk__links">
+              <a class="d-link" href="/projects/macos-desktop-portfolio/">Details<span class="visually-hidden"> of macOS Desktop Portfolio</span></a>
+              <a class="d-link" href="https://macos.dawidolko.pl" target="_blank" rel="noopener noreferrer">Open the desktop<span class="visually-hidden"> of macOS Desktop Portfolio (opens in a new tab)</span></a>
             </div>
-          </div>
-        </div>
-
-        <div class="card move" data-project="macos-desktop-portfolio">
-          <div class="face face1">
-            <button class="tip-btn" type="button" aria-label="About macOS Desktop Portfolio" aria-describedby="tip-macos-desktop-portfolio"><span aria-hidden="true">i</span></button>
-            <div class="tip" id="tip-macos-desktop-portfolio" role="tooltip" hidden><p class="tip__title">macOS Desktop Portfolio</p><p class="tip__date">Jun 2023 – Apr 2024</p><p class="tip__kind">Portfolio shaped like a macOS desktop</p><p class="tip__kind">Based on playground-macos by Xiaohan Zou</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>A dock that magnifies</li><li>Launchpad and window management</li><li>A real markdown editor</li></ul></div>
-            <div class="content">
-              <i class="fa-brands fa-apple"></i>
-              <h3>Simulating macOS system's GUI</h3>
+          </li>
+          <li class="d-desk" data-project="windows-desktop-portfolio">
+            <i class="fa-brands fa-windows" aria-hidden="true"></i>
+            <h3>Windows Desktop Portfolio</h3>
+            <p>A portfolio that boots. Based on Portfolio_OS_Theme by Srinibas Biswal.</p>
+            <div class="d-desk__links">
+              <a class="d-link" href="/projects/windows-desktop-portfolio/">Details<span class="visually-hidden"> of Windows Desktop Portfolio</span></a>
+              <a class="d-link" href="https://windows.dawidolko.pl" target="_blank" rel="noopener noreferrer">Open the desktop<span class="visually-hidden"> of Windows Desktop Portfolio (opens in a new tab)</span></a>
             </div>
-          </div>
-          <div class="face face2">
-            <div class="content">
-              <p>
-                The project is a personal portfolio site simulating the macOS user interface, 
-                created using React, UnoCSS, TypeScript and Vite. Thanks to a faithful simulation
-                 of the appearance of the macOS system.
-              </p>
-              <a href="https://macos.dawidolko.pl/"
-                >Read More<span class="visually-hidden"> about Simulating macOS system's GUI</span></a
-              >
-              <a class="project-show" href="/projects/macos-desktop-portfolio/">Show<span class="visually-hidden"> macOS Desktop Portfolio</span></a>
-            </div>
-          </div>
-        </div>
-
-        <div class="card move" data-project="windows-desktop-portfolio">
-          <div class="face face1">
-            <button class="tip-btn" type="button" aria-label="About Windows Desktop Portfolio" aria-describedby="tip-windows-desktop-portfolio"><span aria-hidden="true">i</span></button>
-            <div class="tip" id="tip-windows-desktop-portfolio" role="tooltip" hidden><p class="tip__title">Windows Desktop Portfolio</p><p class="tip__date">Apr 2024</p><p class="tip__kind">Portfolio shaped like a Windows desktop</p><p class="tip__kind">Based on Portfolio_OS_Theme by Srinibas Biswal</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Windows that behave like windows</li><li>A working start menu</li><li>Fluent UI for the controls</li></ul></div>
-            <div class="content">
-              <i class="fab fa-windows"></i>
-              <h3>Simulating Windows system's GUI</h3>
-            </div>
-          </div>
-          <div class="face face2">
-            <div class="content">
-              <p>
-                The project is a personal portfolio page that simulates the look of Windows 10, allowing you to 
-                interactively showcase your projects and experience. It was created using JavaScript, React and 
-                other modern technologies.
-              </p>
-              <a href="https://windows.dawidolko.pl/"
-                >Read More<span class="visually-hidden"> about Simulating Windows system's GUI</span></a
-              >
-              <a class="project-show" href="/projects/windows-desktop-portfolio/">Show<span class="visually-hidden"> Windows Desktop Portfolio</span></a>
-            </div>
-          </div>
-        </div>
-      </div>
+          </li>
+        </ul>
+      </section>
+      <!-- desks:end -->
     </main>
 
     <footer class="footer">

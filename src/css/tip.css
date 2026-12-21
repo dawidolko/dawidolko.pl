@@ -102,22 +102,6 @@
   border-radius: 50%;
   background: #e2b4f7;
 }
-.project-show {
-  display: inline-flex;
-  align-items: center;
-  min-height: 32px;
-  padding: 0 14px;
-  border: 1px solid #f0f0f0;
-  border-radius: 999px;
-  color: #f0f0f0;
-  font-size: 1.4rem;
-  font-weight: 600;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-.project-show:hover {
-  background: #f0f0f0;
-  color: #0d0d0d;
-}
 .portfolio__icons {
   align-items: center;
 }
@@ -126,25 +110,6 @@
 }
 .card .tip-btn {
   z-index: 3;
-}
-.container1 .card:focus-within .face.face1 {
-  transform: translateY(0);
-}
-.container1 .card:focus-within .face.face1 .content {
-  opacity: 1;
-}
-.container1 .card:focus-within .face.face2 {
-  transform: translateY(0);
-}
-.container1 .card .face.face2 .content .project-show {
-  margin: 15px 0 0 8px;
-  border-color: #333;
-  color: #111;
-  font-size: 10pt;
-}
-.container1 .card .face.face2 .content .project-show:hover {
-  background: #333;
-  color: whitesmoke;
 }
 .more {
   padding: 2em 16px 5em;
@@ -197,8 +162,7 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .tip,
-  .tip-btn,
-  .project-show {
+  .tip-btn {
     transition: none;
   }
 }

@@ -235,6 +235,20 @@ ${items}
   return blocks.join("\n");
 }
 
+/*
+ * A long summary is one string in the data; on the page it is split at sentence ends into paragraphs a reader can
+ * keep their place in.
+ */
+function paragraphs(text) {
+  const parts = [];
+  for (const sentence of text.split(/(?<=[.!?])\s+(?=[A-Z])/)) {
+    const last = parts.length - 1;
+    if (last >= 0 && parts[last].length + sentence.length < 360) parts[last] += ` ${sentence}`;
+    else parts.push(sentence);
+  }
+  return parts.map((part) => `        <p class="project__text">${esc(part)}</p>`).join("\n");
+}
+
 function renderPage(p, index, shell, media, posters, ogImage) {
   const url = `${SITE}/projects/${p.slug}/`;
   const title = pageTitle(p);
@@ -314,8 +328,9 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <meta name="twitter:image" content="${ogImage}" />
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
+    <link rel="preload" as="style" href="/src/css/system.css?v=1" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
-    <link rel="stylesheet" href="/src/css/projects.css?v=8" />
+    <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
     <script type="application/ld+json">${jsonLd(work)}</script>
     <script type="application/ld+json">${jsonLd(breadcrumbs)}</script>
@@ -323,11 +338,11 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#101311" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="stylesheet" href="/src/css/support.css?v=1" />
+    <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
-    <link rel="stylesheet" href="/skribly/skribly-gate.css?v=1" />
-    <link rel="stylesheet" href="/src/css/phone.css?v=1" />
-    <script src="/skribly/skribly-gate.js?v=1" defer></script>
+    <link rel="stylesheet" href="/skribly/skribly-gate.css?v=4" />
+    <link rel="stylesheet" href="/src/css/system.css?v=1" />
+    <script src="/skribly/skribly-gate.js?v=2" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
   </head>
@@ -354,7 +369,7 @@ ${p.creditUrl ? `        <p class="project__credit"><a href="${esc(p.creditUrl)}
     <main id="main-content" class="project__inner" tabindex="-1">
       <section class="project__section" aria-labelledby="about-heading">
         <h2 class="project__heading" id="about-heading">About the project</h2>
-        <p class="project__text">${esc(p.summary)}</p>
+${paragraphs(p.summary)}
       </section>
       <section class="project__section" aria-labelledby="shows-heading">
         <h2 class="project__heading" id="shows-heading">What it demonstrates</h2>
@@ -398,14 +413,13 @@ function cardLinks(p, pad) {
   const github = p.repo && !p.private;
   const video = youtube(p.video);
   const items = [];
-  if (github) items.push(`<a class="portfolio__link" href="https://github.com/dawidolko/${p.repo}" target="_blank" rel="noopener noreferrer" aria-label="${esc(`${p.title} source code on GitHub (opens in a new tab)`)}"><i aria-hidden="true" class="fa-brands fa-github"></i></a>`);
-  if (p.live) items.push(`<a class="portfolio__link" href="${esc(p.live)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(`${p.title} live site (opens in a new tab)`)}"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>`);
-  else if (video) items.push(`<a class="portfolio__link" href="${esc(p.video)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(`${p.title} video on YouTube (opens in a new tab)`)}"><i aria-hidden="true" class="fa-brands fa-youtube"></i></a>`);
-  items.push(`<a class="project-show" href="/projects/${p.slug}/">Show<span class="visually-hidden"> ${esc(p.title)}</span></a>`);
+  if (github) items.push(`<a class="portfolio__link" href="https://github.com/dawidolko/${p.repo}" target="_blank" rel="noopener noreferrer" aria-label="${esc(`${p.title} source code on GitHub (opens in a new tab)`)}"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>`);
+  if (p.live) items.push(`<a class="portfolio__link" href="${esc(p.live)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(`${p.title} live site (opens in a new tab)`)}"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>`);
+  else if (video) items.push(`<a class="portfolio__link" href="${esc(p.video)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(`${p.title} video on YouTube (opens in a new tab)`)}"><i aria-hidden="true" class="fa-brands fa-youtube"></i>Video</a>`);
   return items.map((item) => pad + item).join("\n");
 }
 
-function refreshCards(html, showTitle = true) {
+function refreshCards(html) {
   let out = html;
   for (const p of projects) {
     const [button, tip] = tipMarkup(p);
@@ -415,17 +429,45 @@ function refreshCards(html, showTitle = true) {
       return `${open}
 ${pad}${button}
 ${pad}${tip}
-${pad}<div class="portfolio__shadow">${showTitle ? `
-${pad}  <p class="portfolio__shadow-title">${esc(p.title)}</p>` : ""}
+${pad}<div class="portfolio__shadow">
+${pad}  <h3 class="portfolio__shadow-title"><a href="/projects/${p.slug}/">${esc(p.title)}</a></h3>
+${pad}  <p class="portfolio__kind">${esc(p.kind)}</p>
 ${pad}  <div class="portfolio__icons">
 ${cardLinks(p, `${pad}    `)}
 ${pad}  </div>
 ${pad}</div>${tail}`;
     });
-    const face = new RegExp(`(<div class="card[^"]*" data-project="${p.slug}">\\s*<div class="face face1">)(?:\\s*<button class="tip-btn".*\\s*<div class="tip".*)?`);
-    out = out.replace(face, (_, open) => `${open}\n            ${button}\n            ${tip}`);
   }
   return out;
+}
+
+/* The three portfolios shaped like an operating system, each with the project it is based on. */
+const DESKS = { "ubuntu-desktop-portfolio": "ubuntu", "macos-desktop-portfolio": "apple", "windows-desktop-portfolio": "windows" };
+
+function desks(html) {
+  const cards = Object.entries(DESKS).map(([slug, icon]) => {
+    const p = projects.find((item) => item.slug === slug);
+    return `          <li class="d-desk" data-project="${slug}">
+            <i class="fa-brands fa-${icon}" aria-hidden="true"></i>
+            <h3>${esc(p.title)}</h3>
+            <p>${esc(p.tagline)}.${p.credit ? ` ${esc(p.credit)}.` : ""}</p>
+            <div class="d-desk__links">
+              <a class="d-link" href="/projects/${slug}/">Details<span class="visually-hidden"> of ${esc(p.title)}</span></a>${p.live ? `
+              <a class="d-link" href="${esc(p.live)}" target="_blank" rel="noopener noreferrer">Open the desktop<span class="visually-hidden"> of ${esc(p.title)} (opens in a new tab)</span></a>` : ""}
+            </div>
+          </li>`;
+  });
+  const start = "<!-- desks:start -->";
+  const end = "<!-- desks:end -->";
+  const body = `${start}
+      <section class="d-desks" aria-labelledby="desks-heading">
+        <h2 class="more__heading" id="desks-heading">Desktops in the browser</h2>
+        <ul class="d-desks__grid container">
+${cards.join("\n")}
+        </ul>
+      </section>
+      ${end}`;
+  return html.slice(0, html.indexOf(start)) + body + html.slice(html.indexOf(end) + end.length);
 }
 
 function moreProjects(html) {
@@ -435,11 +477,10 @@ function moreProjects(html) {
     .map((p) => {
       const [button, tip] = tipMarkup(p);
       return `          <li class="more__card">
-            <h3 class="more__title">${esc(p.title)}</h3>
+            <h3 class="more__title"><a href="/projects/${p.slug}/">${esc(p.title)}</a></h3>
             <p class="more__date">${esc(dateRange(p))}</p>
             <p class="more__tagline">${esc(p.tagline)}</p>
             <div class="more__actions">
-              <a class="project-show" href="/projects/${p.slug}/">Show<span class="visually-hidden"> ${esc(p.title)}</span></a>
               ${button}
               ${tip}
             </div>
@@ -602,12 +643,12 @@ async function main() {
 
   const posters = await videoPosters(sharp);
   const list = read("projects.html");
-  const refreshedList = moreProjects(refreshCards(list)).replace(
+  const refreshedList = moreProjects(refreshCards(desks(list))).replace(
     /<script type="application\/ld\+json">[\s\S]*?<\/script>/,
     `<script type="application/ld+json">\n${collectionJsonLd()}\n    </script>`,
   );
   writeIfChanged("projects.html", refreshedList);
-  writeIfChanged("index.html", refreshCards(read("index.html"), false));
+  writeIfChanged("index.html", refreshCards(read("index.html")));
 
   const shell = {
     nav: sectionBetween(refreshedList, '<nav class="nav">', "</nav>").replace(/src="src\//g, 'src="/src/').replace(' aria-current="page"', ""),

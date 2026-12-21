@@ -33,7 +33,7 @@ converts source photos to responsive WebP.
 - 📬 **Contact form** — server-side handling through `mail.php`
 - 🔍 **SEO foundation** — `robots.txt`, `sitemap.xml`, canonical URLs, Open Graph metadata and Google Search Console verification
 - ♿ **Accessible markup** — landmark regions, skip links, labelled controls and descriptive alternative text
-- 📚 **Self-documenting** — KSS living style guide for CSS and JSDoc for JavaScript
+- 📚 **Self-documenting** — a live [style guide](https://dawidolko.pl/styleguide.html) with its rules in [docs/styleguide.md](docs/styleguide.md), and JSDoc for JavaScript
 - ⚡ **No runtime framework** — ships plain HTML, compiled CSS and a small JS bundle
 
 ---

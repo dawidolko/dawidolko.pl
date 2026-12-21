@@ -155,7 +155,6 @@ body {
   height: 100%;
   color: #f0f0f0;
 }
-.header__text,
 .header__content {
   font-size: 2.4rem;
   text-align: center;
@@ -169,50 +168,6 @@ body {
   color: #d264f5;
   font-weight: 600;
   font-size: 2.2rem;
-}
-.info__heading {
-  margin-bottom: 0.5em;
-  font-size: 2.4rem;
-}
-.info__text {
-  margin-bottom: 2.8em;
-  font-size: 1.4rem;
-  color: #9f9f9f;
-}
-.info__content {
-  display: flex;
-  gap: 2em;
-  position: relative;
-}
-.info__icons,
-.info__items {
-  display: flex;
-  flex-direction: column;
-  gap: 1em;
-  font-size: 2.4rem;
-}
-.info__icons {
-  color: #d264f5;
-}
-.info__items {
-  font-size: 1.6rem;
-}
-.info__item {
-  font-weight: 600;
-}
-.info__item-name {
-  font-weight: 400;
-  color: #9f9f9f;
-  font-size: 1.4rem;
-}
-.info__icons::after {
-  content: "";
-  position: absolute;
-  width: 2px;
-  height: 100%;
-  top: 0;
-  left: 1.5em;
-  background-color: #9f9f9f;
 }
 
 .about__message,
@@ -325,13 +280,6 @@ body {
   -moz-box-shadow: 0px 29px 38px -15px rgba(0, 0, 0, 0.43);
   box-shadow: 0px 29px 38px -15px rgba(0, 0, 0, 0.43);
 }
-.second {
-  background-image: url(../assets/img/Studies/desk-2.webp);
-  background-attachment: fixed;
-}
-.second::before {
-  background-image: url(../assets/img/Studies/desk-2.webp);
-}
 
 .blank h3 {
   text-align: center;
@@ -441,22 +389,10 @@ h3 {
   background-image: url(../assets/img/Studies/php.webp);
 }
 
-.second {
-  flex-direction: row;
-  gap: 1.6em;
-}
-
 .container1 .studies__heading {
   margin-bottom: 0.3em;
   font-size: 3.8rem;
   text-align: center;
-  color: #d264f5;
-}
-
-.photo-gallery h2 {
-  font-weight: bold;
-  padding-top: 40px;
-  color: inherit;
   color: #d264f5;
 }
 @media (min-width: 810px) {
@@ -502,30 +438,6 @@ iframe {
   display: flex;
   justify-content: center;
   margin-bottom: 2em;
-}
-.line__green {
-  position: relative;
-  width: 100px;
-  height: 3px;
-  background-color: #ba00e9;
-  overflow: hidden;
-}
-.line__black {
-  position: absolute;
-  height: 7px;
-  left: 5px;
-  width: 6px;
-  background-color: #202020;
-  border: 1.5px solid black;
-  animation: moving 3s linear infinite;
-}
-@keyframes moving {
-  0% {
-    left: -20px;
-  }
-  100% {
-    left: 100%;
-  }
 }
 
 *,
@@ -581,7 +493,6 @@ li {
     height: 300px;
   }
 
-  .second,
   .blank {
     display: flex;
     flex-direction: column;
@@ -685,7 +596,6 @@ li {
     gap: 0.3em;
     color: #f0f0f0;
   }
-  .header__text,
   .header__content {
     font-size: 3rem;
     text-align: center;
@@ -698,9 +608,6 @@ li {
     color: #d264f5;
     font-weight: 600;
     font-size: 3rem;
-  }
-  .info {
-    width: 30%;
   }
   .footer__content {
     flex-direction: row;
@@ -766,7 +673,6 @@ li {
   }
 }
 @media (min-width: 1200px) {
-  .header__text,
   .header__content {
     font-size: 4rem;
     text-align: center;
@@ -778,7 +684,7 @@ li {
   .header__write {
     font-size: 4rem;
   }
-} /*# sourceMappingURL=main.css.map */
+}
 
 /* ==========================================================================
    Accessibility
@@ -813,9 +719,7 @@ select:focus-visible,
 
 /* SC 2.5.8 — pointer targets stay at least 24px, and the icon rows get
    enough padding to clear 44px on touch. */
-.footer__icons a,
-.about__icons a,
-.portfolio__link {
+.footer__icons a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -871,21 +775,6 @@ select:focus-visible,
    landmark, which would otherwise ring the whole page after the jump. */
 main:focus {
   outline: none;
-}
-
-/* SC 2.5.8 — the remaining inline controls (CV download, "See More", the
-   e-mail link) need a 24px minimum target. */
-.about__cv,
-.portfolio__btn,
-.about__name-email {
-  display: inline-flex;
-  align-items: center;
-  min-height: 24px;
-}
-
-.portfolio__btn {
-  justify-content: center;
-  text-align: center;
 }
 
 /* SC 2.1.1 — a region that scrolls must be reachable by keyboard. The FAQ

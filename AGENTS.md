@@ -44,6 +44,10 @@ Non-negotiable, and cheap if you keep to the existing components:
 
 ## Styles
 
+The design system is `src/css/system.css`, written by hand and loaded last on every page: tokens, shared components and
+page layouts. Its rules are in [docs/styleguide.md](docs/styleguide.md), its samples on `/styleguide.html`. Change a
+shared look there, not in a page stylesheet, and raise the `?v=` of a stylesheet when it changes.
+
 SASS partials live in `src/sass/` and compile to `src/css/main.css`.
 
 **The compiled CSS has been hand-edited since the last SASS build**, so running

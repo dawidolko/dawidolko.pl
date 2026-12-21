@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <title>Style guide | dawidolko.pl</title>
+    <meta name="description" content="The colours, type, spacing and components dawidolko.pl is built from." />
+    <meta name="robots" content="noindex, follow" />
+    <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
+    <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
+    <link rel="stylesheet" href="/src/css/main.css?v=8" />
+    <link rel="stylesheet" href="/src/css/tip.css?v=3" />
+    <link rel="stylesheet" href="/src/css/project.css?v=3" />
+    <link rel="stylesheet" href="/skribly/skribly-gate.css?v=2" />
+    <link rel="stylesheet" href="/src/css/system.css?v=1" />
+    <style>
+      .sg { padding-block: var(--s-section); }
+      .sg > section + section { margin-top: var(--s-section); }
+      .sg h1 { margin-bottom: var(--s-2); font-size: var(--t-h1); letter-spacing: -0.035em; line-height: 1.04; }
+      .sg h2 { margin-bottom: var(--s-2); font-size: var(--t-h2); letter-spacing: -0.025em; line-height: 1.12; }
+      .sg p.note { max-width: var(--w-text); margin-bottom: var(--s-3); color: var(--d-soft); font-size: var(--t-body); }
+      .sg__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: var(--s-2); }
+      .sg__swatch span { display: block; height: 8rem; margin-bottom: 0.8rem; border: 1px solid var(--d-line); border-radius: var(--r-control); }
+      .sg__row { display: grid; gap: 0.4rem var(--s-3); padding-block: var(--s-2); border-top: 1px solid var(--d-line); }
+      .sg__row code, .sg__swatch code { color: var(--d-soft); font-size: var(--t-small); }
+      .sg__bar { height: 1.6rem; border-radius: 4px; background: var(--d-faint); }
+      .sg__buttons { display: flex; flex-wrap: wrap; gap: 1.2rem; }
+      @media (min-width: 700px) { .sg__row { grid-template-columns: 22rem 1fr; align-items: center; } }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="container"><nav aria-label="Primary"><a class="d-link" href="/">Back to dawidolko.pl</a></nav></header>
+    <main id="main-content" class="container sg" tabindex="-1">
+      <section>
+        <h1>Style guide</h1>
+        <p class="note">What the site is built from. The values live in src/css/system.css; this page reads them, so it cannot drift from the site.</p>
+      </section>
+      <section aria-labelledby="sg-colour">
+        <h2 id="sg-colour">Colour</h2>
+        <p class="note">Violet marks what can be used: a link, a button, an open answer. Headings are always the text colour. Photographs stay black and white; project logos keep their own colours.</p>
+        <div class="sg__grid">
+          <div class="sg__swatch"><span style="background: var(--d-ground)"></span>Ground<br /><code>--d-ground</code></div>
+          <div class="sg__swatch"><span style="background: var(--d-ground-2)"></span>Second ground<br /><code>--d-ground-2</code></div>
+          <div class="sg__swatch"><span style="background: var(--d-raised)"></span>Card<br /><code>--d-raised</code></div>
+          <div class="sg__swatch"><span style="background: var(--d-line)"></span>Line<br /><code>--d-line</code></div>
+          <div class="sg__swatch"><span style="background: var(--d-text)"></span>Text<br /><code>--d-text</code></div>
+          <div class="sg__swatch"><span style="background: var(--d-soft)"></span>Long text<br /><code>--d-soft</code></div>
+          <div class="sg__swatch"><span style="background: var(--d-faint)"></span>Dates and labels<br /><code>--d-faint</code></div>
+          <div class="sg__swatch"><span style="background: var(--d-accent)"></span>Links and focus<br /><code>--d-accent</code></div>
+          <div class="sg__swatch"><span style="background: var(--d-fill)"></span>Main button<br /><code>--d-fill</code></div>
+        </div>
+      </section>
+      <section aria-labelledby="sg-type">
+        <h2 id="sg-type">Type</h2>
+        <p class="note">Open Sans in six sizes, set from the left. Lines of long text stop at 68 characters. Arizonia is only for the name in the bar.</p>
+        <div class="sg__row"><code>--t-h1</code><span style="font-size: var(--t-h1); font-weight: 700; letter-spacing: -0.035em; line-height: 1.04">Projects</span></div>
+        <div class="sg__row"><code>--t-h2</code><span style="font-size: var(--t-h2); font-weight: 700; letter-spacing: -0.025em; line-height: 1.12">Selected projects</span></div>
+        <div class="sg__row"><code>--t-h3</code><span style="font-size: var(--t-h3); font-weight: 700">SmartRecommender</span></div>
+        <div class="sg__row"><code>--t-lead</code><span style="font-size: var(--t-lead)">My name is Dawid, I am a Fullstack / AI Developer.</span></div>
+        <div class="sg__row"><code>--t-body</code><span style="font-size: var(--t-body); color: var(--d-soft)">Since January 2023 I have been intensively developing my programming skills.</span></div>
+        <div class="sg__row"><code>--t-small</code><span style="font-size: var(--t-small); color: var(--d-faint)">Dec 2024 to Feb 2026</span></div>
+      </section>
+      <section aria-labelledby="sg-space">
+        <h2 id="sg-space">Space</h2>
+        <p class="note">Multiples of 8 px. A section takes --s-section above and below, a grid --s-3 between cards. Controls have 8 px corners, cards 14 px.</p>
+        <div class="sg__row"><code>--s-1</code><div class="sg__bar" style="width: var(--s-1)"></div></div>
+        <div class="sg__row"><code>--s-2</code><div class="sg__bar" style="width: var(--s-2)"></div></div>
+        <div class="sg__row"><code>--s-3</code><div class="sg__bar" style="width: var(--s-3)"></div></div>
+        <div class="sg__row"><code>--s-4</code><div class="sg__bar" style="width: var(--s-4)"></div></div>
+        <div class="sg__row"><code>--s-6</code><div class="sg__bar" style="width: var(--s-6)"></div></div>
+        <div class="sg__row"><code>--s-section</code><div class="sg__bar" style="width: var(--s-section)"></div></div>
+      </section>
+      <section aria-labelledby="sg-parts">
+        <h2 id="sg-parts">Buttons and links</h2>
+        <p class="note">One main button in a view. Every target is at least 44 px high.</p>
+        <div class="sg__buttons">
+          <a class="d-btn" href="/projects">See my projects</a>
+          <a class="d-btn d-btn--quiet" href="/contact">Contact me</a>
+          <a class="d-link" href="/projects">Details</a>
+        </div>
+      </section>
+      <section aria-labelledby="sg-card">
+        <h2 id="sg-card">Project card</h2>
+        <p class="note">The name and what the project is are always visible. The whole card opens the project; Code and Live go straight to the source and the running site.</p>
+        <div class="sg__grid" style="grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr))">
+          <div class="portfolio__box">
+            <div class="portfolio__shadow">
+              <h3 class="portfolio__shadow-title"><a href="/projects/skribly/">Skribly</a></h3>
+              <p class="portfolio__kind">Developer tools for AI coding agents</p>
+              <div class="portfolio__icons"><a class="portfolio__link" href="https://skribly.pl" target="_blank" rel="noopener noreferrer" aria-label="Skribly live site (opens in a new tab)"><i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square"></i>Live</a></div>
+            </div>
+            <img class="portfolio__img" src="/src/assets/img/Home/logo_project/skribly.svg" alt="Skribly logo" width="64" height="64" loading="lazy" decoding="async" />
+            <div class="portfolio__stock"><i class="fa-brands fa-node-js portfolio__title-icon"></i><i class="fa-brands fa-square-js portfolio__title-icon"></i></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><div class="footer__content container"><p>dawidolko.pl style guide</p></div></footer>
+  </body>
+</html>

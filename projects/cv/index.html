@@ -26,8 +26,9 @@
     <meta name="twitter:image" content="https://dawidolko.pl/src/assets/img/og/cv.jpg" />
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
+    <link rel="preload" as="style" href="/src/css/system.css?v=1" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
-    <link rel="stylesheet" href="/src/css/projects.css?v=8" />
+    <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","@id":"https://dawidolko.pl/projects/cv/#project","name":"CV","headline":"The page is the source, the PDF is the export","description":"The page is the source, the PDF is the export. CV is my curriculum vitae as a website, in Polish and English. See the stack and how it was built.","url":"https://dawidolko.pl/projects/cv/","image":"https://dawidolko.pl/src/assets/img/og/cv.jpg","author":{"@type":"Person","name":"Dawid Olko","url":"https://dawidolko.pl/"},"dateCreated":"2026-09","keywords":"HTML5, CSS3, No JavaScript","inLanguage":"en","sameAs":["https://cv.dawidolko.pl","https://github.com/dawidolko/cv.dawidolko.pl"]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dawidolko.pl/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://dawidolko.pl/projects"},{"@type":"ListItem","position":3,"name":"CV","item":"https://dawidolko.pl/projects/cv/"}]}</script>
@@ -35,11 +36,11 @@
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#101311" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="stylesheet" href="/src/css/support.css?v=1" />
+    <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
-    <link rel="stylesheet" href="/skribly/skribly-gate.css?v=1" />
-    <link rel="stylesheet" href="/src/css/phone.css?v=1" />
-    <script src="/skribly/skribly-gate.js?v=1" defer></script>
+    <link rel="stylesheet" href="/skribly/skribly-gate.css?v=4" />
+    <link rel="stylesheet" href="/src/css/system.css?v=1" />
+    <script src="/skribly/skribly-gate.js?v=2" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
   </head>
@@ -58,24 +59,23 @@
           <img src="/src/assets/img/icon_hamburger.webp" alt="" width="25" height="25" loading="lazy" decoding="async" />
         </button>
         <ul class="nav__links" id="nav-links">
-          <li><a class="nav__link" href="/">home</a></li>
-          <li><a class="nav__link" href="/studies">studies</a></li>
-          <li><a class="nav__link" href="/projects">projects</a></li>
-          <li><a class="nav__link skg-link" href="https://skribly.pl/" data-skribly-gate><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>skribly</a></li>
-          <li><a class="nav__link" href="/contact">contact</a></li>
-          <li><a class="nav__link" href="/gallery">gallery</a></li>
-          <li><a class="nav__link" href="/faq">faq</a></li>
-          <li><a class="nav__link" href="https://workstation.dawidolko.pl" target="_blank" rel="noopener noreferrer">my station</a></li>
+          <li><a class="nav__link" href="/">Home</a></li>
+          <li><a class="nav__link" href="/studies">Studies</a></li>
+          <li><a class="nav__link" href="/projects">Projects</a></li>
+          <li><a class="nav__link" href="/contact">Contact</a></li>
+          <li><a class="nav__link" href="/gallery">Gallery</a></li>
+          <li><a class="nav__link" href="/faq">FAQ</a></li>
+          <li><a class="nav__link" href="https://workstation.dawidolko.pl" target="_blank" rel="noopener noreferrer">My station</a></li>
             <li>
               <a
                 class="nav__link"
                 href="https://cv.dawidolko.pl"
                 target="_blank" rel="noopener noreferrer"
-                >cv</a
+                >CV</a
               >
             </li>
           <li>
-            <a class="nav__link nav__link-blog" href="/blog">blog</a>
+            <a class="nav__link nav__link-blog" href="/blog">Blog</a>
           </li>
           <li class="nav__support">
             <div class="nsup" data-nsup>
@@ -92,6 +92,7 @@
               <a class="nsup__opt" href="https://buycoffee.to/dawidolko" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2M14 2v2M6 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></svg><span><strong>Buy Coffee</strong><small>one-time tip in PLN</small></span><span class="nsup__sr">(opens in a new tab)</span></a>
             </div>
           </li>
+          <li><a class="nav__link skg-link" href="https://skribly.pl/" data-skribly-gate><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>Skribly</a></li>
         </ul>
       </div>
     </nav>

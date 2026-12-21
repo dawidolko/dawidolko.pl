@@ -183,13 +183,6 @@ body {
   font-size: 3.8rem;
   color: #f0f0f0;
 }
-.about__line {
-  height: 1px;
-  width: 100%;
-  margin: 1em 0;
-  background-color: rgba(159, 159, 159, 0.3960784314);
-  border: none;
-}
 .about__content {
   display: flex;
   flex-direction: column;
@@ -212,12 +205,6 @@ body {
   display: flex;
   flex-direction: column;
 }
-.about__who {
-  margin-bottom: 1em;
-  margin-top: 0.5em;
-  font-size: 2.4rem;
-  color: #d264f5;
-}
 .about__iam {
   font-size: 2.6rem;
   font-weight: 700;
@@ -230,39 +217,14 @@ body {
   text-indent: 1.5em;
   text-align: justify;
 }
-.about__more {
-  color: #d264f5;
-  transition: 0.3s ease;
-}
-.about__more:hover {
-  color: #d264f5;
-}
 .about__personal {
   display: flex;
   flex-direction: column;
-}
-.about__name {
-  display: flex;
-  flex-direction: column;
-  margin-bottom: 2em;
-  color: #dadada;
-}
-.about__name-item {
-  margin-bottom: 1em;
-}
-.about__span {
-  color: #9f9f9f;
-  margin-left: 0.5em;
 }
 .about__wrap {
   display: flex;
   justify-content: space-between;
 }
-.about__name-email {
-  margin-left: 0.3em;
-  color: #d264f5;
-}
-.about__btn,
 .about__cv {
   margin-bottom: 1em;
   padding: 0.8em 1.6em;
@@ -402,35 +364,6 @@ body {
   background: linear-gradient(to right, #080808, #ba00e9, #080808);
 }
 
-.portfolio__btn {
-  padding: 0.8em 1.6em;
-  color: #f0f0f0;
-  font-size: 1.4rem;
-  background-color: #a800d1;
-  border: none;
-  border-radius: 5px;
-  width: -moz-fit-content;
-  width: fit-content;
-  margin-bottom: 3em;
-  margin-top: 130px;
-}
-
-.portfolio__btn:hover {
-  background-color: #5e0183;
-}
-
-.portfolio__btn a {
-  color: #f0f0f0;
-}
-
-.portfolio__btn a:hover {
-  color: #f0f0f0;
-}
-
-.portfolio__btn a:visited {
-  color: #f0f0f0;
-}
-
 .contact {
   padding: 3em 0;
   background-color: #111;
@@ -440,13 +373,6 @@ body {
   margin-bottom: 0.3em;
   text-align: center;
   font-size: 3.8rem;
-}
-.contact__wrapper {
-  max-width: 550px;
-}
-.contact__form-title {
-  margin-bottom: 1em;
-  font-size: 2.4rem;
 }
 .contact__form-input,
 .contact__textarea {
@@ -467,72 +393,8 @@ body {
   min-height: 150px;
   max-height: 300px;
 }
-.contact__form-btn {
-  color: #f0f0f0;
-  font-size: 1.4rem;
-  padding: 0.8em 1.6em;
-  background-color: #a800d1;
-  border: none;
-  border-radius: 5px;
-  width: -moz-fit-content;
-  width: fit-content;
-  margin-bottom: 3em;
-}
 .contact__msg-status {
   display: none;
-}
-.contact__sent {
-  display: block;
-  color: #d264f5;
-}
-.contact__error {
-  display: block;
-  color: rgb(88, 9, 9);
-}
-
-.info__heading {
-  margin-bottom: 0.5em;
-  font-size: 2.4rem;
-}
-.info__text {
-  margin-bottom: 2.8em;
-  font-size: 1.4rem;
-  color: #9f9f9f;
-}
-.info__content {
-  display: flex;
-  gap: 2em;
-  position: relative;
-}
-.info__icons,
-.info__items {
-  display: flex;
-  flex-direction: column;
-  gap: 1em;
-  font-size: 2.4rem;
-}
-.info__icons {
-  color: #d264f5;
-}
-.info__items {
-  font-size: 1.6rem;
-}
-.info__item {
-  font-weight: 600;
-}
-.info__item-name {
-  font-weight: 400;
-  color: #9f9f9f;
-  font-size: 1.4rem;
-}
-.info__icons::after {
-  content: "";
-  position: absolute;
-  width: 2px;
-  height: 100%;
-  top: 0;
-  left: 1.5em;
-  background-color: #9f9f9f;
 }
 
 .about__message,
@@ -574,30 +436,6 @@ body {
   display: flex;
   justify-content: center;
   margin-bottom: 2em;
-}
-.line__green {
-  position: relative;
-  width: 100px;
-  height: 3px;
-  background-color: #ba00e9;
-  overflow: hidden;
-}
-.line__black {
-  position: absolute;
-  height: 7px;
-  left: 5px;
-  width: 6px;
-  background-color: #202020;
-  border: 1.5px solid black;
-  animation: moving 3s linear infinite;
-}
-@keyframes moving {
-  0% {
-    left: -20px;
-  }
-  100% {
-    left: 100%;
-  }
 }
 
 *,
@@ -770,10 +608,6 @@ li {
     width: 70%;
     max-width: 550px;
   }
-  .about__name {
-    flex-direction: row;
-    justify-content: space-between;
-  }
   .about__message {
     margin-top: 0.1em;
     margin-bottom: -0.6em;
@@ -783,11 +617,9 @@ li {
     align-items: center;
     gap: 7em;
   }
-  .about__btn,
   .about__cv {
     transition: background-color 0.3s ease;
   }
-  .about__btn:hover,
   .about__cv:hover {
     background-color: #5e0183;
   }
@@ -844,41 +676,12 @@ li {
     align-items: center;
   }
   .contact__heading,
-  .contact .line,
-  .contact .info {
+  .contact .line {
     transform: translateY(150px);
     opacity: 0;
     transition:
       opacity 2s,
       transform 1.5s;
-  }
-  .contact__wrapper {
-    display: flex;
-    justify-content: center;
-    gap: 2em;
-    max-width: 1000px;
-    margin-top: 4em;
-  }
-  .contact__form {
-    transform: translateY(150px);
-    opacity: 0;
-    transition:
-      opacity 2s,
-      transform 1.5s;
-    width: 70%;
-  }
-  .contact__form-top {
-    display: flex;
-    gap: 1em;
-  }
-  .contact__form-btn {
-    transition: background-color 0.3s ease;
-  }
-  .contact__form-btn:hover {
-    background-color: #5e0183;
-  }
-  .info {
-    width: 30%;
   }
   .footer__content {
     flex-direction: row;
@@ -991,7 +794,7 @@ li {
   .header__write {
     font-size: 4rem;
   }
-} /*# sourceMappingURL=main.css.map */
+}
 
 /* ==========================================================================
    Accessibility
@@ -1088,17 +891,10 @@ main:focus {
 
 /* SC 2.5.8 — the remaining inline controls (CV download, "See More", the
    e-mail link) need a 24px minimum target. */
-.about__cv,
-.portfolio__btn,
-.about__name-email {
+.about__cv {
   display: inline-flex;
   align-items: center;
   min-height: 24px;
-}
-
-.portfolio__btn {
-  justify-content: center;
-  text-align: center;
 }
 
 /* SC 2.1.1 — a region that scrolls must be reachable by keyboard. The FAQ

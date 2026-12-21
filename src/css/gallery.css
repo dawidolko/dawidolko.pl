@@ -196,7 +196,6 @@ li {
   height: 100%;
   color: #f0f0f0;
 }
-.header__text,
 .header__content {
   font-size: 2.4rem;
   text-align: center;
@@ -280,14 +279,6 @@ li {
     font-size: 24px;
   }
 }
-.photo-gallery .intro {
-  font-size: 16px;
-  max-width: 500px;
-  margin: 0 auto 40px;
-}
-.photo-gallery .intro p {
-  margin-bottom: 0;
-}
 .photo-gallery .photos {
   padding-bottom: 20px;
 }
@@ -347,52 +338,6 @@ figure:hover figcaption {
   padding: 1em;
 }
 
-/* INFO */
-.info__heading {
-  margin-bottom: 0.5em;
-  font-size: 2.4rem;
-}
-.info__text {
-  margin-bottom: 2.8em;
-  font-size: 1.4rem;
-  color: #9f9f9f;
-}
-.info__content {
-  display: flex;
-  gap: 2em;
-  position: relative;
-}
-.info__icons,
-.info__items {
-  display: flex;
-  flex-direction: column;
-  gap: 1em;
-  font-size: 2.4rem;
-}
-.info__icons {
-  color: #d264f5;
-}
-.info__items {
-  font-size: 1.6rem;
-}
-.info__item {
-  font-weight: 600;
-}
-.info__item-name {
-  font-weight: 400;
-  color: #9f9f9f;
-  font-size: 1.4rem;
-}
-.info__icons::after {
-  content: "";
-  position: absolute;
-  width: 2px;
-  height: 100%;
-  top: 0;
-  left: 1.5em;
-  background-color: #9f9f9f;
-}
-
 /* ABOUT & INFO MESSAGE */
 .about__message,
 .info__message {
@@ -443,32 +388,6 @@ figure:hover figcaption {
   display: flex;
   justify-content: center;
   margin-bottom: 2.5em;
-}
-.line__green {
-  position: relative;
-  width: 120px;
-  height: 4px;
-  background: linear-gradient(90deg, #ba00e9, #d400ff, #ba00e9);
-  overflow: hidden;
-  border-radius: 2px;
-  box-shadow: 0 0 10px rgba(186, 0, 233, 0.5);
-}
-.line__black {
-  position: absolute;
-  height: 7px;
-  left: 5px;
-  width: 6px;
-  background-color: #202020;
-  border: 1.5px solid black;
-  animation: moving 3s linear infinite;
-}
-@keyframes moving {
-  0% {
-    left: -20px;
-  }
-  100% {
-    left: 100%;
-  }
 }
 
 /* MEDIA QUERIES */
@@ -572,7 +491,6 @@ figure:hover figcaption {
     gap: 0.3em;
     color: #f0f0f0;
   }
-  .header__text,
   .header__content {
     font-size: 3rem;
     text-align: center;
@@ -585,9 +503,6 @@ figure:hover figcaption {
     color: #d264f5;
     font-weight: 600;
     font-size: 3rem;
-  }
-  .info {
-    width: 30%;
   }
   .footer__content {
     flex-direction: row;
@@ -606,7 +521,6 @@ figure:hover figcaption {
   }
 }
 @media (min-width: 1200px) {
-  .header__text,
   .header__content {
     font-size: 4rem;
     text-align: center;
@@ -619,8 +533,6 @@ figure:hover figcaption {
     font-size: 4rem;
   }
 }
-
-/*# sourceMappingURL=main.css.map */
 
 /* ==========================================================================
    Accessibility
@@ -655,9 +567,7 @@ select:focus-visible,
 
 /* SC 2.5.8 — pointer targets stay at least 24px, and the icon rows get
    enough padding to clear 44px on touch. */
-.footer__icons a,
-.about__icons a,
-.portfolio__link {
+.footer__icons a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -713,21 +623,6 @@ select:focus-visible,
    landmark, which would otherwise ring the whole page after the jump. */
 main:focus {
   outline: none;
-}
-
-/* SC 2.5.8 — the remaining inline controls (CV download, "See More", the
-   e-mail link) need a 24px minimum target. */
-.about__cv,
-.portfolio__btn,
-.about__name-email {
-  display: inline-flex;
-  align-items: center;
-  min-height: 24px;
-}
-
-.portfolio__btn {
-  justify-content: center;
-  text-align: center;
 }
 
 /* SC 2.1.1 — a region that scrolls must be reachable by keyboard. The FAQ

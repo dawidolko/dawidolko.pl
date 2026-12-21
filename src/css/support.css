@@ -336,7 +336,7 @@ html[data-pwa='ios'] .sk-support .sk-install {
   border: 0;
 }
 
-@media (min-width: 768px) and (max-width: 1100px) {
+@media (min-width: 1080px) and (max-width: 1180px) {
   .nsup .nsup__btn {
     padding: 6px;
     justify-content: center;
@@ -384,7 +384,7 @@ html[data-pwa='ios'] .sk-support .sk-install {
  * The open phone menu scrolls, and its end clears the floating support and
  * accessibility buttons in the bottom corner.
  */
-@media (max-width: 809px) {
+@media (max-width: 1079px) {
   .nav__links {
     justify-content: safe center;
     overflow-y: auto;
@@ -392,7 +392,7 @@ html[data-pwa='ios'] .sk-support .sk-install {
   }
 }
 
-@media (min-width: 810px) {
+@media (min-width: 1080px) {
   .nav__support {
     width: auto;
     max-width: none;

@@ -69,10 +69,11 @@
       imagesizes="(max-width: 809px) 120vw, max(100vw, 152vh)" fetchpriority="high" />
     <!-- Preload Critical CSS -->
     <link rel="preload" as="font" type="font/woff2" href="src/assets/fonts/web/opensans-latin.woff2" crossorigin />
+    <link rel="preload" as="style" href="/src/css/system.css?v=1" />
     <link rel="stylesheet" href="src/css/fonts.css?v=8" />
-    <link rel="preload" href="src/css/main.css?v=8" as="style" />
-    <link rel="stylesheet" href="src/css/main.css?v=8" />
-    <link rel="stylesheet" href="src/css/tip.css?v=3" />
+    <link rel="preload" href="src/css/main.css?v=9" as="style" />
+    <link rel="stylesheet" href="src/css/main.css?v=9" />
+    <link rel="stylesheet" href="src/css/tip.css?v=4" />
 
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -124,15 +125,15 @@
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="theme-color" content="#101311" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="stylesheet" href="/src/css/support.css?v=1" />
+    <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
-    <link rel="stylesheet" href="/skribly/skribly-gate.css?v=1" />
-    <link rel="stylesheet" href="/src/css/phone.css?v=1" />
-    <script src="/skribly/skribly-gate.js?v=1" defer></script>
+    <link rel="stylesheet" href="/skribly/skribly-gate.css?v=4" />
+    <link rel="stylesheet" href="/src/css/system.css?v=1" />
+    <script src="/skribly/skribly-gate.js?v=2" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
   </head>
-  <body>
+  <body class="home">
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <nav class="nav">
       <div class="nav__body container">
@@ -147,19 +148,18 @@
           <img src="src/assets/img/icon_hamburger.webp" alt="" width="25" height="25" loading="lazy" decoding="async" />
         </button>
         <ul class="nav__links" id="nav-links">
-          <li><a class="nav__link" href="/" aria-current="page">home</a></li>
-          <li><a class="nav__link" href="/studies">studies</a></li>
-          <li><a class="nav__link" href="/projects">projects</a></li>
-          <li><a class="nav__link skg-link" href="https://skribly.pl/" data-skribly-gate><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>skribly</a></li>
-          <li><a class="nav__link" href="/contact">contact</a></li>
-          <li><a class="nav__link" href="/gallery">gallery</a></li>
-          <li><a class="nav__link" href="/faq">faq</a></li>
+          <li><a class="nav__link" href="/" aria-current="page">Home</a></li>
+          <li><a class="nav__link" href="/studies">Studies</a></li>
+          <li><a class="nav__link" href="/projects">Projects</a></li>
+          <li><a class="nav__link" href="/contact">Contact</a></li>
+          <li><a class="nav__link" href="/gallery">Gallery</a></li>
+          <li><a class="nav__link" href="/faq">FAQ</a></li>
           <li>
             <a
               class="nav__link"
               href="https://workstation.dawidolko.pl"
               target="_blank" rel="noopener noreferrer"
-              >my station</a
+              >My station</a
             >
           </li>
             <li>
@@ -167,11 +167,11 @@
                 class="nav__link"
                 href="https://cv.dawidolko.pl"
                 target="_blank" rel="noopener noreferrer"
-                >cv</a
+                >CV</a
               >
             </li>
           <li>
-            <a class="nav__link nav__link-blog" href="/blog">blog</a>
+            <a class="nav__link nav__link-blog" href="/blog">Blog</a>
           </li>
           <li class="nav__support">
             <div class="nsup" data-nsup>
@@ -188,11 +188,12 @@
               <a class="nsup__opt" href="https://buycoffee.to/dawidolko" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2M14 2v2M6 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></svg><span><strong>Buy Coffee</strong><small>one-time tip in PLN</small></span><span class="nsup__sr">(opens in a new tab)</span></a>
             </div>
           </li>
+          <li><a class="nav__link skg-link" href="https://skribly.pl/" data-skribly-gate><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>Skribly</a></li>
         </ul>
       </div>
     </nav>
 
-    <header class="header">
+    <header class="header header--home">
       <img class="header__photo" src="src/assets/img/hero/home-0829-1600.webp"
         srcset="src/assets/img/hero/home-0829-640.webp 640w, src/assets/img/hero/home-0829-960.webp 960w, src/assets/img/hero/home-0829-1600.webp 1600w, src/assets/img/hero/home-0829-2400.webp 2400w, src/assets/img/hero/home-0829-3200.webp 3200w"
         sizes="(max-width: 809px) 120vw, max(100vw, 152vh)"
@@ -205,11 +206,16 @@
             I'm a <span class="header__write"></span>
           </p>
         </div>
+        <div class="header__actions">
+          <a class="d-btn" href="/projects">See my projects</a>
+          <a class="d-btn d-btn--quiet" href="/contact">Contact me</a>
+        </div>
       </div>
     </header>
 
     <main id="main-content" tabindex="-1">
       <section class="skg-band" aria-labelledby="skribly-title">
+        <div class="skg-tiles" aria-hidden="true"><i style="--l:4%;--t:16%;--w:9.2rem;--h:9.2rem;--z:1;--n:0"></i><i style="--l:37%;--t:91%;--w:15.0rem;--h:4.4rem;--z:2;--n:1"></i><i style="--l:47%;--t:9%;--w:5.8rem;--h:8.4rem;--z:3;--n:2"></i><i style="--l:55%;--t:84%;--w:4.0rem;--h:4.0rem;--z:1;--n:3"></i><i style="--l:91%;--t:24%;--w:12.0rem;--h:12.0rem;--z:2;--n:4"></i><i style="--l:95%;--t:74%;--w:7.0rem;--h:10.0rem;--z:3;--n:5"></i><i style="--l:66%;--t:6%;--w:13.0rem;--h:3.6rem;--z:1;--n:6"></i><i style="--l:13%;--t:88%;--w:6.4rem;--h:6.4rem;--z:3;--n:7"></i></div>
         <div class="skg-band__in">
           <div>
             <p class="skg-band__lead">My largest project</p>
@@ -230,24 +236,21 @@
             </div>
           </div>
           <nav class="skg-map" aria-label="Live parts of Skribly">
-            <svg class="skg-map__threads" viewBox="0 0 100 86" aria-hidden="true" focusable="false"><path d="M50 43Q28.5 33.5 21 11.2" vector-effect="non-scaling-stroke"/><path class="run" pathLength="100" style="--skg-run:#ffa559;animation-delay:-0.0s" d="M50 43Q28.5 33.5 21 11.2" vector-effect="non-scaling-stroke"/><path d="M50 43Q58.4 21.4 80 12.9" vector-effect="non-scaling-stroke"/><path class="run" pathLength="100" style="--skg-run:#b79bff;animation-delay:-0.9s" d="M50 43Q58.4 21.4 80 12.9" vector-effect="non-scaling-stroke"/><path d="M50 43Q69.4 37.0 87 47.3" vector-effect="non-scaling-stroke"/><path class="run" pathLength="100" style="--skg-run:#7db7ff;animation-delay:-1.8s" d="M50 43Q69.4 37.0 87 47.3" vector-effect="non-scaling-stroke"/><path d="M50 43Q67.4 55.4 70 76.5" vector-effect="non-scaling-stroke"/><path class="run" pathLength="100" style="--skg-run:#ff9df5;animation-delay:-2.7s" d="M50 43Q67.4 55.4 70 76.5" vector-effect="non-scaling-stroke"/><path d="M50 43Q40.6 63.6 19 70.5" vector-effect="non-scaling-stroke"/><path class="run" pathLength="100" style="--skg-run:#7fd8e8;animation-delay:-3.6s" d="M50 43Q40.6 63.6 19 70.5" vector-effect="non-scaling-stroke"/></svg>
+            <svg class="skg-map__threads" viewBox="0 0 100 86" aria-hidden="true" focusable="false"><path d="M50 43Q28.5 33.5 21 11.2"/><path class="run" pathLength="100" style="--skg-run:#ffa559;--n:0" d="M50 43Q28.5 33.5 21 11.2"/><path d="M50 43Q58.4 21.4 80 12.9"/><path class="run" pathLength="100" style="--skg-run:#b79bff;--n:1" d="M50 43Q58.4 21.4 80 12.9"/><path d="M50 43Q69.4 37.0 87 47.3"/><path class="run" pathLength="100" style="--skg-run:#7db7ff;--n:2" d="M50 43Q69.4 37.0 87 47.3"/><path d="M50 43Q67.4 55.4 70 76.5"/><path class="run" pathLength="100" style="--skg-run:#ff9df5;--n:3" d="M50 43Q67.4 55.4 70 76.5"/><path d="M50 43Q40.6 63.6 19 70.5"/><path class="run" pathLength="100" style="--skg-run:#7fd8e8;--n:4" d="M50 43Q40.6 63.6 19 70.5"/></svg>
             <div class="skg-map__core"><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg></div>
             <ul>
-              <li style="--x:21%;--y:13%"><a class="skg-node" style="--skg-dot:#ffa559" href="https://agent.skribly.pl/">Skribly Agent</a></li>
-              <li style="--x:80%;--y:15%"><a class="skg-node" style="--skg-dot:#b79bff" href="https://skills.skribly.pl/">agent-skills</a></li>
-              <li style="--x:87%;--y:55%"><a class="skg-node" style="--skg-dot:#7db7ff" href="https://tracker.skribly.pl/">Tracker</a></li>
-              <li style="--x:70%;--y:89%"><a class="skg-node" style="--skg-dot:#ff9df5" href="https://ui.skribly.pl/">Skribly UI</a></li>
-              <li style="--x:19%;--y:82%"><a class="skg-node" style="--skg-dot:#7fd8e8" href="https://docs.skribly.pl/">Docs</a></li>
+              <li style="--x:21%;--y:13%;--n:0"><a class="skg-node" style="--skg-accent:#ffa559" href="https://agent.skribly.pl/"><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>Skribly Agent</a></li>
+              <li style="--x:80%;--y:15%;--n:1"><a class="skg-node" style="--skg-accent:#b79bff" href="https://skills.skribly.pl/"><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>agent-skills</a></li>
+              <li style="--x:87%;--y:55%;--n:2"><a class="skg-node" style="--skg-accent:#7db7ff" href="https://tracker.skribly.pl/"><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>Tracker</a></li>
+              <li style="--x:70%;--y:89%;--n:3"><a class="skg-node" style="--skg-accent:#ff9df5" href="https://ui.skribly.pl/"><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>Skribly UI</a></li>
+              <li style="--x:19%;--y:82%;--n:4"><a class="skg-node" style="--skg-accent:#7fd8e8" href="https://docs.skribly.pl/"><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>Docs</a></li>
             </ul>
           </nav>
         </div>
       </section>
 
       <section class="about" id="about">
-        <h2 class="about__heading moves">About Me</h2>
-        <div class="line move">
-          <div class="line__green"><span class="line__black"></span></div>
-        </div>
+        <div class="container"><h2 class="about__heading">About me</h2></div>
         <div class="about__content container move">
           <div class="about__center">
             <img
@@ -258,47 +261,13 @@
               alt="Portrait of Dawid Olko" width="640" height="640" loading="lazy" decoding="async" />
           </div>
           <div class="about__body">
-            <h3 class="about__who">Who am i ?</h3>
             <h3 class="about__iam">My name is Dawid, I am a Fullstack / AI Developer.</h3>
-            <p class="about__text">
-              Since January 2023, I have been intensively developing my
-              programming skills, moving from the frontend to fullstack work
-              with React, TypeScript, Laravel and Django, and to building
-              with AI coding agents. My passion for creating
-              websites, coupled with basic knowledge in UX/UI design, allows me
-              to craft sites that are not only aesthetically pleasing but also
-              intuitive and user-friendly. I believe that effective design
-              integrates both aesthetics and functionality, which is evident in
-              my projects. In my work, I also pay attention to technical aspects
-              like SEO optimization, visible in my GitHub profile where each
-              project is thoroughly described and analyzed. After my BEng in
-              Computer Science I keep combining academic knowledge with practical
-              programming projects, enabling continuous development and
-              deepening of my skills. My passion for computers extends beyond
-              programming to encompass various aspects of information
-              technology, motivating me to continuously expand my horizons and
-              explore new trends in the IT field.
-            </p>
-            <hr class="about__line" />
+            <div class="about__copy">
+              <p class="about__text">Since January 2023, I have been intensively developing my programming skills, moving from the frontend to fullstack work with React, TypeScript, Laravel and Django, and to building with AI coding agents.</p>
+              <p class="about__text">My passion for creating websites, coupled with basic knowledge in UX/UI design, allows me to craft sites that are not only aesthetically pleasing but also intuitive and user-friendly. I believe that effective design integrates both aesthetics and functionality, which is evident in my projects. In my work, I also pay attention to technical aspects like SEO optimization, visible in my GitHub profile where each project is thoroughly described and analyzed.</p>
+              <p class="about__text">After my BEng in Computer Science I keep combining academic knowledge with practical programming projects, enabling continuous development and deepening of my skills. My passion for computers extends beyond programming to encompass various aspects of information technology, motivating me to continuously expand my horizons and explore new trends in the IT field.</p>
+            </div>
             <div class="about__personal">
-              <div class="about__name">
-                <div>
-                  <p class="about__name-item">
-                    Name: <span class="about__span">Dawid Olko</span>
-                  </p>
-                </div>
-                <div>
-                  <p class="about__name-item">
-                    Email:
-                    <a
-                      class="about__name-email"
-                      href="mailto:contact@dawidolko.pl"
-                      >contact@dawidolko.pl</a
-                    >
-                    <span class="about__message">Email has been copied</span>
-                  </p>
-                </div>
-              </div>
               <div class="about__wrap">
                 <a
                   class="about__cv moves"
@@ -329,18 +298,16 @@
       </section>
 
       <section class="portfolio" id="portfolio">
-        <h2 class="portfolio__heading moves">Portfolio</h2>
-        <div class="line moves">
-          <div class="line__green"><span class="line__black"></span></div>
-        </div>
+        <div class="container"><h2 class="portfolio__heading">Selected projects</h2></div>
         <div class="portfolio__body container">
           <div class="portfolio__box move" data-project="skribly">
             <button class="tip-btn" type="button" aria-label="About Skribly" aria-describedby="tip-skribly"><span aria-hidden="true">i</span></button>
             <div class="tip" id="tip-skribly" role="tooltip" hidden><p class="tip__title">Skribly</p><p class="tip__date">Oct 2026 – present</p><p class="tip__kind">Developer tools for AI coding agents</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Coding agents side by side in one desktop app</li><li>58 skills for 15 coding agents</li><li>Open source under the MIT licence</li></ul></div>
             <div class="portfolio__shadow">
+              <h3 class="portfolio__shadow-title"><a href="/projects/skribly/">Skribly</a></h3>
+              <p class="portfolio__kind">Developer tools for AI coding agents</p>
               <div class="portfolio__icons">
-                <a class="portfolio__link" href="https://skribly.pl" target="_blank" rel="noopener noreferrer" aria-label="Skribly live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-                <a class="project-show" href="/projects/skribly/">Show<span class="visually-hidden"> Skribly</span></a>
+                <a class="portfolio__link" href="https://skribly.pl" target="_blank" rel="noopener noreferrer" aria-label="Skribly live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
             <img class="portfolio__img" src="src/assets/img/Home/logo_project/skribly.svg" alt="Skribly logo" width="64" height="64" loading="lazy" decoding="async" />
@@ -354,10 +321,11 @@
           <button class="tip-btn" type="button" aria-label="About SmartRecommender" aria-describedby="tip-smartrecommender"><span aria-hidden="true">i</span></button>
           <div class="tip" id="tip-smartrecommender" role="tooltip" hidden><p class="tip__title">SmartRecommender</p><p class="tip__date">Dec 2024 – Feb 2026</p><p class="tip__kind">Full-stack e-commerce recommendation platform</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Collaborative Filtering</li><li>Content-Based Filtering</li><li>Association Rules</li></ul></div>
           <div class="portfolio__shadow">
+            <h3 class="portfolio__shadow-title"><a href="/projects/smartrecommender/">SmartRecommender</a></h3>
+            <p class="portfolio__kind">Full-stack e-commerce recommendation platform</p>
             <div class="portfolio__icons">
-              <a class="portfolio__link" href="https://github.com/dawidolko/SmartRecommender-Project-Django-React" target="_blank" rel="noopener noreferrer" aria-label="SmartRecommender source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-              <a class="portfolio__link" href="https://project.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="SmartRecommender live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-              <a class="project-show" href="/projects/smartrecommender/">Show<span class="visually-hidden"> SmartRecommender</span></a>
+              <a class="portfolio__link" href="https://github.com/dawidolko/SmartRecommender-Project-Django-React" target="_blank" rel="noopener noreferrer" aria-label="SmartRecommender source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+              <a class="portfolio__link" href="https://project.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="SmartRecommender live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
             </div>
           </div>
           <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo3.svg" alt="SmartRecommender logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -372,9 +340,10 @@
           <button class="tip-btn" type="button" aria-label="About MP Industries" aria-describedby="tip-mp-industries"><span aria-hidden="true">i</span></button>
           <div class="tip" id="tip-mp-industries" role="tooltip" hidden><p class="tip__title">MP Industries</p><p class="tip__date">Jun 2025 – present</p><p class="tip__kind">Laravel company website</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>A real model per branch</li><li>Everything editable in Filament</li><li>Page content is data</li></ul></div>
           <div class="portfolio__shadow">
+            <h3 class="portfolio__shadow-title"><a href="/projects/mp-industries/">MP Industries</a></h3>
+            <p class="portfolio__kind">Laravel company website</p>
             <div class="portfolio__icons">
-              <a class="portfolio__link" href="https://mp-industries.pl" target="_blank" rel="noopener noreferrer" aria-label="MP Industries live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-              <a class="project-show" href="/projects/mp-industries/">Show<span class="visually-hidden"> MP Industries</span></a>
+              <a class="portfolio__link" href="https://mp-industries.pl" target="_blank" rel="noopener noreferrer" aria-label="MP Industries live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
             </div>
           </div>
           <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo30.svg" alt="MP Industries logo" width="120" height="120" loading="lazy" decoding="async" />
@@ -388,10 +357,11 @@
           <button class="tip-btn" type="button" aria-label="About TechByte" aria-describedby="tip-techbyte"><span aria-hidden="true">i</span></button>
           <div class="tip" id="tip-techbyte" role="tooltip" hidden><p class="tip__title">TechByte</p><p class="tip__date">Mar 2024 – May 2024</p><p class="tip__kind">Laravel computer store on Oracle</p><p class="tip__label">Demonstrates</p><ul class="tip__list"><li>Oracle as the primary database</li><li>Logic in PL/SQL where it belongs</li><li>Two guards, two areas</li></ul></div>
           <div class="portfolio__shadow">
+            <h3 class="portfolio__shadow-title"><a href="/projects/techbyte/">TechByte</a></h3>
+            <p class="portfolio__kind">Laravel computer store on Oracle</p>
             <div class="portfolio__icons">
-              <a class="portfolio__link" href="https://github.com/dawidolko/TechByte-Project-Laravel" target="_blank" rel="noopener noreferrer" aria-label="TechByte source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-              <a class="portfolio__link" href="https://techbyte.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="TechByte live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i></a>
-              <a class="project-show" href="/projects/techbyte/">Show<span class="visually-hidden"> TechByte</span></a>
+              <a class="portfolio__link" href="https://github.com/dawidolko/TechByte-Project-Laravel" target="_blank" rel="noopener noreferrer" aria-label="TechByte source code on GitHub (opens in a new tab)"><i aria-hidden="true" class="fa-brands fa-github"></i>Code</a>
+              <a class="portfolio__link" href="https://techbyte.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="TechByte live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
             </div>
           </div>
           <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo10.svg" alt="TechByte logo" width="50" height="50" loading="lazy" decoding="async" />
@@ -403,87 +373,30 @@
           </div>
           </div>
         </div>
-        <a class="portfolio__btn" href="/projects">See all projects</a>
+        <div class="container portfolio__more"><a class="d-btn" href="/projects">See all projects</a></div>
       </section>
 
       <section class="contact" id="contact">
-        <h2 class="contact__heading moves">Get in Touch</h2>
-        <div class="line moves">
-          <div class="line__green"><span class="line__black"></span></div>
-        </div>
-        <div class="contact__wrapper container">
-          <!-- <form
-            id="contact-form"
-            action="https://form.dawidolko.pl/mail.php"
-            method="POST"
-            class="contact__form move">
-            <h3 class="contact__form-title">Message Me</h3>
-            <div class="contact__form-top">
-              <input
-                type="text"
-                class="contact__form-input"
-                name="name"
-                placeholder="Name"
-                required />
-              <input
-                type="email"
-                name="email"
-                class="contact__form-input"
-                placeholder="Email"
-                required />
-            </div>
-            <div class="contact__form-bottom">
-              <input
-                type="text"
-                class="contact__form-input"
-                name="subject"
-                placeholder="Subject"
-                required />
-              <textarea
-                class="contact__textarea"
-                name="message"
-                placeholder="Message"
-                required></textarea>
-            </div>
-            <button type="submit" name="send" class="contact__form-btn">
-              Send Message
-            </button>
-            <p class="contact__msg-status"></p>
-          </form> -->
-
-          <div style="text-align: center" class="info move">
-            <h3 class="info__heading">Contact Info</h3>
-            <p class="info__text">
-              Feel free to contact me!
-            </p>
-            <div class="info__content">
-              <div class="info__icons">
-                <p><i class="info__icon fa-solid fa-user"></i></p>
-                <p>
-                  <i class="info__icon fa-solid fa-location-crosshairs"></i>
-                </p>
-                <p><i class="info__icon fa-regular fa-paper-plane"></i></p>
-              </div>
-              <ul class="info__items">
-                <li style="text-align: left" class="info__item">
-                  Name
-                  <p style="text-align: left" class="info__item-name">Dawid</p>
-                </li>
-                <li style="text-align: left" class="info__item">
-                  Location
-                  <p class="info__item-name">Rzeszow</p>
-                </li>
-                <li style="text-align: left" class="info__item">
-                  Email Me
-                  <a href="mailto:contact@dawidolko.pl">
-                    <p style="text-align: left" class="info__item-name">
-                      contact@dawidolko.pl
-                    </p>
-                  </a>
-                </li>
-              </ul>
-            </div>
-            <span class="info__message">Email has been copied</span>
+        <div class="container d-contact">
+          <div>
+            <h2 class="contact__heading">Get in touch</h2>
+            <p class="d-contact__lead">Feel free to contact me!</p>
+          </div>
+          <div class="d-contact__card">
+            <a class="d-contact__mail" href="mailto:contact@dawidolko.pl">contact@dawidolko.pl</a>
+            <p class="info__message" role="status">Email has been copied</p>
+            <dl class="d-contact__facts">
+              <div><dt>Name</dt><dd>Dawid Olko</dd></div>
+              <div><dt>Location</dt><dd>Rzeszów, Poland</dd></div>
+            </dl>
+            <ul class="d-social">
+              <li><a href="https://www.linkedin.com/in/dawidolko/" target="_blank" rel="noopener noreferrer"><i aria-hidden="true" class="fa-brands fa-linkedin"></i>LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              <li><a href="https://github.com/dawidolko" target="_blank" rel="noopener noreferrer"><i aria-hidden="true" class="fa-brands fa-github"></i>GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              <li><a href="https://www.instagram.com/dawid_olko/" target="_blank" rel="noopener noreferrer"><i aria-hidden="true" class="fa-brands fa-instagram"></i>Instagram<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              <li><a href="https://www.youtube.com/@dawid_olko" target="_blank" rel="noopener noreferrer"><i aria-hidden="true" class="fa-brands fa-youtube"></i>YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              <li><a href="https://www.facebook.com/olkodawid/" target="_blank" rel="noopener noreferrer"><i aria-hidden="true" class="fa-brands fa-square-facebook"></i>Facebook<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+              <li><a href="https://www.tiktok.com/@dawid_olko" target="_blank" rel="noopener noreferrer"><i aria-hidden="true" class="fa-brands fa-tiktok"></i>TikTok<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            </ul>
           </div>
         </div>
       </section>

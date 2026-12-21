@@ -438,20 +438,7 @@ li {
     max-width: unset;
     width: 500px;
   }
-} /* SC 1.3.1 / 2.4.6 — the blog headline is supplied for assistive tech and
-   search engines without altering the existing hero visual. */
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
 }
-/*# sourceMappingURL=about.css.map */
 
 /* ==========================================================================
    Accessibility
@@ -486,9 +473,7 @@ select:focus-visible,
 
 /* SC 2.5.8 — pointer targets stay at least 24px, and the icon rows get
    enough padding to clear 44px on touch. */
-.footer__icons a,
-.about__icons a,
-.portfolio__link {
+.footer__icons a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -544,21 +529,6 @@ select:focus-visible,
    landmark, which would otherwise ring the whole page after the jump. */
 main:focus {
   outline: none;
-}
-
-/* SC 2.5.8 — the remaining inline controls (CV download, "See More", the
-   e-mail link) need a 24px minimum target. */
-.about__cv,
-.portfolio__btn,
-.about__name-email {
-  display: inline-flex;
-  align-items: center;
-  min-height: 24px;
-}
-
-.portfolio__btn {
-  justify-content: center;
-  text-align: center;
 }
 
 /* SC 2.1.1 — a region that scrolls must be reachable by keyboard. The FAQ

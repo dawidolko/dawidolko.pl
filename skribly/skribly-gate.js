@@ -2,6 +2,8 @@
  * Opens Skribly with a transition: a plain click on a link marked data-skribly-gate lets the amber ground of
  * skribly.pl grow from the clicked place, sets the mark down block by block and then follows the link. Modified
  * clicks, keyboard shortcuts for a new tab, reduced motion and browsers without JavaScript follow the link at once.
+ * On the home page it also lets the Skribly band enter once when it comes into view, and leans its map and blocks
+ * towards a mouse.
  */
 (function () {
   "use strict";
@@ -21,7 +23,7 @@
     var link = event.target.closest && event.target.closest("a[data-skribly-gate]");
     if (!link || event.defaultPrevented || event.button !== 0) return;
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (still()) return;
     event.preventDefault();
     if (document.querySelector(".skg-veil")) return;
     var box = link.getBoundingClientRect();
@@ -36,6 +38,43 @@
       window.location.assign(link.href);
     }, WAIT);
   });
+
+  function still() {
+    return (
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      document.documentElement.classList.contains("a11yp-motion")
+    );
+  }
+
+  var band = document.querySelector(".skg-band");
+  if (band && !still()) {
+    if ("IntersectionObserver" in window && band.getBoundingClientRect().top >= window.innerHeight - 2) {
+      band.classList.add("is-waiting");
+      var seen = new IntersectionObserver(
+        function (entries) {
+          if (!entries.some(function (entry) { return entry.isIntersecting; })) return;
+          band.classList.remove("is-waiting");
+          seen.disconnect();
+        },
+        { rootMargin: "0px 0px -22% 0px" }
+      );
+      seen.observe(band);
+      /* A focus that arrives from the keyboard must never land on hidden links. */
+      band.addEventListener("focusin", function () { band.classList.remove("is-waiting"); }, { once: true });
+    }
+    if (window.matchMedia("(hover: hover) and (min-width: 900px)").matches) {
+      band.addEventListener("pointermove", function (event) {
+        if (still()) return;
+        var box = band.getBoundingClientRect();
+        band.style.setProperty("--skg-px", ((event.clientX - box.left) / box.width - 0.5).toFixed(3));
+        band.style.setProperty("--skg-py", ((event.clientY - box.top) / box.height - 0.5).toFixed(3));
+      });
+      band.addEventListener("pointerleave", function () {
+        band.style.removeProperty("--skg-px");
+        band.style.removeProperty("--skg-py");
+      });
+    }
+  }
 
   /* Coming back with the browser's Back button restores the page as it was left, overlay included. */
   window.addEventListener("pageshow", function (event) {
