@@ -59,17 +59,37 @@ p { text-wrap: pretty; }
 .nav__links { letter-spacing: 0; text-transform: none; }
 .nav__link { font-size: 1.5rem; font-weight: 500; }
 .nav__link[aria-current="page"] { color: var(--d-accent); }
-/* The five entries on the right are one family: the same box, height and gap, each in the colour of where it leads. */
+/* The five entries on the right are one family: the same box, height and gap, a mark of two-tone blocks that moves
+   under the pointer, and the same opening overlay (skribly/skribly-gate.js), each in the colour of where it leads. */
 .nav__box, .nav__support { --box: #3f0a50; --box-lift: #5f1078; --box-line: #d97bf7; --box-ink: #fbeeff; }
 .nav__box--cv { --box: #0a3b2c; --box-lift: #0f5a43; --box-line: #5fd6a8; --box-ink: #e9fff6; }
 .nav__box--station { --box: #0b3352; --box-lift: #114d7a; --box-line: #74bdf5; --box-ink: #ebf6ff; }
 .nav__box--skribly { --box: #532c02; --box-lift: #744208; --box-line: #ffc766; --box-ink: #fff6e6; }
 .nav__support { --box: #55102f; --box-lift: #7a1a45; --box-line: #f58ab8; --box-ink: #fff0f6; }
+.nav__box { --skg-ground: var(--box); --skg-lift: var(--box-lift); --skg-ink: var(--box-ink); --skg-accent: var(--box-line); }
 a.nav__box, .nav__support .nsup .nsup__btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5em; box-sizing: border-box; min-height: 0; height: 4rem; padding: 0 0.85em; border: 1px solid color-mix(in srgb, var(--box-line) 55%, transparent); border-radius: 8px; color: var(--box-ink); background: linear-gradient(100deg, var(--box), var(--box-lift)); font-size: 1.5rem; font-weight: 500; line-height: 1; white-space: nowrap; transition: border-color 0.25s ease, box-shadow 0.25s ease; }
 a.nav__box::before, a.nav__box::after { content: none !important; }
 a.nav__box:hover, a.nav__box:focus-visible, a.nav__box[aria-current="page"], .nav__support .nsup .nsup__btn:is(:hover, :focus-visible, [aria-expanded="true"]) { border-color: var(--box-line); color: var(--box-ink); background: linear-gradient(100deg, var(--box), var(--box-lift)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--box-line) 20%, transparent); }
-.nav__box-mark, .nav__box .skg-mark, .nav__support .nsup .nsup__btn svg { flex: none; width: 1.15em; height: 1.15em; }
-.nav__box-mark, .nav__support .nsup .nsup__btn svg { color: var(--box-line); }
+.nav__box .skg-mark, .nav__support .nsup .nsup__btn svg { flex: none; width: 1.15em; height: 1.15em; }
+.nav__support .nsup .nsup__btn svg { color: var(--box-line); transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.3); }
+.nav__box .skg-mark > *, .skg-veil .skg-mark > * { transform-box: fill-box; transform-origin: center; }
+.nav__box .skg-mark > * { transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.3); }
+.nav__box--blog .skg-mark > :nth-child(3) { transform-origin: right; }
+.nav__box--station .skg-mark > .a, .nav__box--cv .skg-mark > .i { transform-origin: left; }
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.a11yp-motion) .nav__box--blog:is(:hover, :focus-visible) .skg-mark > :nth-child(-n + 2) { transform: translate(3px, -3px) rotate(6deg); }
+  html:not(.a11yp-motion) .nav__box--blog:is(:hover, :focus-visible) .skg-mark > :nth-child(3) { transform: scaleX(1.7); }
+  html:not(.a11yp-motion) .nav__box--cv:is(:hover, :focus-visible) .skg-mark > .a { transform: translate(-2px, -3px); }
+  html:not(.a11yp-motion) .nav__box--cv:is(:hover, :focus-visible) .skg-mark > .i { transform: translateX(3px); }
+  html:not(.a11yp-motion) .nav__box--cv:is(:hover, :focus-visible) .skg-mark > :nth-child(4) { transform: translateX(3px) scaleX(0.7); }
+  html:not(.a11yp-motion) .nav__box--cv:is(:hover, :focus-visible) .skg-mark > :nth-child(5) { transform: translateX(3px) scaleX(1.5); }
+  html:not(.a11yp-motion) .nav__box--cv:is(:hover, :focus-visible) .skg-mark > :nth-child(6) { transform: translateY(3px); }
+  html:not(.a11yp-motion) .nav__box--station:is(:hover, :focus-visible) .skg-mark > :nth-child(1) { transform: translateY(-3px); }
+  html:not(.a11yp-motion) .nav__box--station:is(:hover, :focus-visible) .skg-mark > :nth-child(2) { transform: translateY(-3px) scaleX(1.55); }
+  html:not(.a11yp-motion) .nav__box--station:is(:hover, :focus-visible) .skg-mark > :nth-child(3) { transform: translateY(-3px) scaleX(0.55); }
+  html:not(.a11yp-motion) .nav__box--station:is(:hover, :focus-visible) .skg-mark > :nth-child(4) { transform: translateY(2px) scaleX(1.3); }
+  html:not(.a11yp-motion) .nav__support .nsup .nsup__btn:is(:hover, :focus-visible) svg { transform: scale(1.22) rotate(-8deg); }
+}
 
 @media (min-width: 1080px) {
   .nav__button { display: none; }

@@ -2,6 +2,8 @@
  * Opens Skribly with a transition: a plain click on a link marked data-skribly-gate lets the amber ground of
  * skribly.pl grow from the clicked place, sets the mark down block by block and then follows the link. Modified
  * clicks, keyboard shortcuts for a new tab, reduced motion and browsers without JavaScript follow the link at once.
+ * Blog, CV and My station open the same way: data-gate holds the words of the overlay, and the overlay takes the
+ * colours and the mark of the link that was clicked.
  * On the home page it also lets the Skribly band enter once when it comes into view, and leans its map and blocks
  * towards a mouse.
  */
@@ -19,11 +21,22 @@
     if (veil) veil.remove();
   }
 
+  function dress(veil, link) {
+    var colours = window.getComputedStyle(link);
+    ["ground", "lift", "ink", "accent"].forEach(function (name) {
+      veil.style.setProperty("--skg-" + name, colours.getPropertyValue("--skg-" + name));
+    });
+    var mark = link.querySelector(".skg-mark").cloneNode(true);
+    Array.prototype.forEach.call(mark.children, function (part, i) { part.style.setProperty("--i", i); });
+    veil.querySelector(".skg-mark").replaceWith(mark);
+    veil.querySelector("p").textContent = link.dataset.gate;
+  }
+
   document.addEventListener("click", function (event) {
-    var link = event.target.closest && event.target.closest("a[data-skribly-gate]");
+    var link = event.target.closest && event.target.closest("a[data-skribly-gate], a[data-gate]");
     if (!link || event.defaultPrevented || event.button !== 0) return;
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    if (still()) return;
+    if (still() || link.getAttribute("aria-current") === "page") return;
     event.preventDefault();
     if (document.querySelector(".skg-veil")) return;
     var box = link.getBoundingClientRect();
@@ -33,6 +46,7 @@
     veil.style.setProperty("--skg-x", (event.clientX || box.left + box.width / 2) + "px");
     veil.style.setProperty("--skg-y", (event.clientY || box.top + box.height / 2) + "px");
     veil.innerHTML = '<div class="skg-veil__in">' + MARK + "<p>Opening Skribly</p></div>";
+    if (link.dataset.gate) dress(veil, link);
     document.body.appendChild(veil);
     window.setTimeout(function () {
       window.location.assign(link.href);
