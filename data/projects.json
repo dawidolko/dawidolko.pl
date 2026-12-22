@@ -412,11 +412,11 @@
     "dateSource": "user",
     "kind": "Developer tools for AI coding agents",
     "tagline": "From a task to an approved commit",
-    "summary": "Skribly is a private project I build with four friends: an open ecosystem of developer tools, integrations and apps for people who work with AI coding agents, built on shared foundations. It is non-commercial: nothing is sold, it has no clients and offers no services. Skribly Agent 1.2.0, released on 5 December 2026, is a desktop app for macOS, Windows and Linux that runs coding agents such as Claude Code, Codex and Cursor Agent side by side, each in its own Git worktree, and shows which one is working, which waits for a decision and which has finished; it needs no account, sends no telemetry and is open source under the MIT licence, with installers at agent.skribly.pl. agent-skills 0.4.0 gives 15 coding agents 58 tested skills, from a ticket to a tested, reviewed commit, installed with one command; it is open source too, with its catalogue at skills.skribly.pl. Skribly Tracker, the issue tracker for people and agents, rebuilt on Node.js, TypeScript and PostgreSQL with a REST API of 55 operations, is live since 12 December 2026 at tracker.skribly.pl. Skribly Core 0.3.0 holds the shared contracts, Skribly UI 0.3.0 is the design system with 275 accessible React components shown at ui.skribly.pl, and Skribly Docs explains all of it at docs.skribly.pl in English and Polish. Skribly Newsletter is a daily AI digest for developers at newsletter.skribly.pl. Live since the same day: one sign-in for the apps (Skribly ID), the console of the platform (Skribly Hub) and the public API host (Skribly API). In development: a public roadmap with votes (Skribly Feedback) and the templates new apps and sites start from. The team's projects are listed at projects.skribly.pl, the state of the public sites at status.skribly.pl, security, privacy and accessibility notes at trust.skribly.pl and the live tools at tools.skribly.pl; the Discord server is at dc.skribly.pl. Co-created with Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko; Skribly Agent and agent-skills are public at github.com/skribly, and the other repositories open when each part is ready.",
-    "metaDescription": "Skribly is a private, non-commercial project of five developers: open-source Skribly Agent 1.2.0, agent-skills 0.4.0 and shared tools for AI coding agents.",
+    "summary": "Skribly is a private project I build with four friends: an open ecosystem of developer tools, integrations and apps for people who work with AI coding agents, built on shared foundations. It is non-commercial: nothing is sold, it has no clients and offers no services. Skribly Agent 1.2.0, released on 5 December 2026, is a desktop app for macOS, Windows and Linux that runs coding agents such as Claude Code, Codex and Cursor Agent side by side, each in its own Git worktree, and shows which one is working, which waits for a decision and which has finished; it needs no account, sends no telemetry and is open source under the MIT licence, with installers at agent.skribly.pl. agent-skills 0.5.0 gives 15 coding agents 60 tested skills, from a ticket to a tested, reviewed commit, installed with one command; it is open source too, with its catalogue at skills.skribly.pl. Skribly Tracker, the issue tracker for people and agents, rebuilt on Node.js, TypeScript and PostgreSQL with a REST API of 80 operations, is live since 12 December 2026 at tracker.skribly.pl. Skribly Core 0.3.0 holds the shared contracts, Skribly UI 0.3.0 is the design system with 275 accessible React components shown at ui.skribly.pl, and Skribly Docs explains all of it at docs.skribly.pl in English and Polish. Skribly Newsletter is a daily AI digest for developers at newsletter.skribly.pl. Live since the same day: one sign-in for the apps (Skribly ID), the console of the platform (Skribly Hub) and the public API host (Skribly API). In development: a public roadmap with votes (Skribly Feedback) and the templates new apps and sites start from. The team's projects are listed at projects.skribly.pl, the state of the public sites at status.skribly.pl, security, privacy and accessibility notes at trust.skribly.pl and the live tools at tools.skribly.pl; the Discord server is at dc.skribly.pl. Co-created with Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko; Skribly Agent and agent-skills are public at github.com/skribly, and the other repositories open when each part is ready.",
+    "metaDescription": "Skribly is a private, non-commercial project of five developers: open-source Skribly Agent 1.2.0, agent-skills 0.5.0 and shared tools for AI coding agents.",
     "shows": [
       "Coding agents side by side in one desktop app",
-      "58 skills for 15 coding agents",
+      "60 skills for 15 coding agents",
       "Open source under the MIT licence",
       "Task tracking people and agents can share",
       "Shared contracts and one design system",
@@ -1803,26 +1803,26 @@
     "start": "Feb 2026",
     "end": "present",
     "dateSource": "user",
-    "kind": "Personal site in the style of Polish trail signs",
-    "tagline": "64 projects behind a mountain signpost",
-    "summary": "Portfolio is my personal site, drawn like the signs on Polish mountain trails. Painted stripes mark where you are, signpost boards show where to go, and the night theme walks the yellow trail instead of the red one. It lists 64 projects with their screenshots and a filter by technology, a photo journal, the current CV and the way to Skribly. Every address is prerendered HTML that React then hydrates, and the site installs as a PWA that opens offline.",
+    "kind": "Personal site in React",
+    "tagline": "My projects, CV and photo journal in one place",
+    "summary": "Portfolio is my personal site: a React application with a dark green theme. It opens with who I am and four picked projects, then shows Skribly, the largest thing I build. Behind the menu there are 64 projects with pictures and links to the code, a photo journal with a lightbox, the current CV and a page about me with a GitHub activity calendar. Every address is prerendered HTML that React then hydrates, and the site installs as a PWA that opens offline.",
     "shows": [
       "Prerendered React, hydrated in the browser",
-      "Two designed themes, day and night",
-      "Project filter by technology",
+      "64 projects, each with its own page",
+      "Photo journal with a lightbox",
       "PWA that opens offline",
-      "Checked with axe against WCAG 2.2 AA"
+      "Keyboard and screen reader support"
     ],
     "stack": [
       "React",
       "React Router",
-      "CSS",
+      "Bootstrap",
       "PWA"
     ],
     "live": "https://olkodawid.dawidolko.pl",
     "video": "",
     "private": false,
-    "metaDescription": "Personal site of Dawid Olko in the style of Polish trail signs: 64 projects, a filter by technology, a photo journal, day and night themes and a PWA."
+    "metaDescription": "Personal site of Dawid Olko in React: 64 projects with pictures and code, a photo journal, the current CV, a GitHub activity calendar and a PWA."
   },
   {
     "repo": "Wordpress-Cinema-Docker",
