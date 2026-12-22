@@ -328,7 +328,7 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <meta name="twitter:image" content="${ogImage}" />
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
-    <link rel="preload" as="style" href="/src/css/system.css?v=5" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=6" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
@@ -341,7 +341,7 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=4" />
-    <link rel="stylesheet" href="/src/css/system.css?v=5" />
+    <link rel="stylesheet" href="/src/css/system.css?v=6" />
     <script src="/skribly/skribly-gate.js?v=3" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -419,6 +419,17 @@ function cardLinks(p, pad) {
   return items.map((item) => pad + item).join("\n");
 }
 
+/* What a card shows under the pointer (src/js/cards.js): the still picture and, when there is one, the demo. */
+function preview(slug) {
+  const at = (name) => {
+    const file = `src/assets/img/work/${slug}/${name}.webp`;
+    return fs.existsSync(path.join(ROOT, file)) ? `/${file}` : "";
+  };
+  const shot = at("poster") || at("desktop-1") || at("shot-1");
+  const demo = at("demo");
+  return `${shot ? ` data-shot="${shot}"` : ""}${demo ? ` data-demo="${demo}"` : ""}`;
+}
+
 function refreshCards(html) {
   let out = html;
   for (const p of projects) {
@@ -437,6 +448,8 @@ ${cardLinks(p, `${pad}    `)}
 ${pad}  </div>
 ${pad}</div>${tail}`;
     });
+    const logo = new RegExp(`(data-project="${p.slug}">[\\s\\S]*?<img class="portfolio__img")(?: data-shot="[^"]*")?(?: data-demo="[^"]*")?`);
+    out = out.replace(logo, (_, head) => head + preview(p.slug));
   }
   return out;
 }
@@ -476,7 +489,7 @@ function moreProjects(html) {
     .filter((p) => !shown.has(p.slug))
     .map((p) => {
       const [button, tip] = tipMarkup(p);
-      return `          <li class="more__card">
+      return `          <li class="more__card"${preview(p.slug).replace(/ data-demo=.*/, "")}>
             <h3 class="more__title"><a href="/projects/${p.slug}/">${esc(p.title)}</a></h3>
             <p class="more__date">${esc(dateRange(p))}</p>
             <p class="more__tagline">${esc(p.tagline)}</p>

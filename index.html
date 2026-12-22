@@ -69,7 +69,7 @@
       imagesizes="(max-width: 809px) 120vw, max(100vw, 152vh)" fetchpriority="high" />
     <!-- Preload Critical CSS -->
     <link rel="preload" as="font" type="font/woff2" href="src/assets/fonts/web/opensans-latin.woff2" crossorigin />
-    <link rel="preload" as="style" href="/src/css/system.css?v=5" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=6" />
     <link rel="stylesheet" href="src/css/fonts.css?v=8" />
     <link rel="preload" href="src/css/main.css?v=9" as="style" />
     <link rel="stylesheet" href="src/css/main.css?v=9" />
@@ -128,7 +128,7 @@
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=4" />
-    <link rel="stylesheet" href="/src/css/system.css?v=5" />
+    <link rel="stylesheet" href="/src/css/system.css?v=6" />
     <script src="/skribly/skribly-gate.js?v=3" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -294,7 +294,7 @@
                 <a class="portfolio__link" href="https://skribly.pl" target="_blank" rel="noopener noreferrer" aria-label="Skribly live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
               </div>
             </div>
-            <img class="portfolio__img" src="src/assets/img/Home/logo_project/skribly.svg" alt="Skribly logo" width="64" height="64" loading="lazy" decoding="async" />
+            <img class="portfolio__img" data-shot="/src/assets/img/work/skribly/poster.webp" data-demo="/src/assets/img/work/skribly/demo.webp" src="src/assets/img/Home/logo_project/skribly.svg" alt="Skribly logo" width="64" height="64" loading="lazy" decoding="async" />
             <div class="portfolio__stock">
               <i class="fa-brands fa-laravel portfolio__title-icon"></i>
               <i class="fa-brands fa-node-js portfolio__title-icon"></i>
@@ -312,7 +312,7 @@
               <a class="portfolio__link" href="https://project.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="SmartRecommender live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
             </div>
           </div>
-          <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo3.svg" alt="SmartRecommender logo" width="50" height="50" loading="lazy" decoding="async" />
+          <img class="portfolio__img" data-shot="/src/assets/img/work/smartrecommender/poster.webp" data-demo="/src/assets/img/work/smartrecommender/demo.webp" src="src/assets/img/Home/logo_project/logo3.svg" alt="SmartRecommender logo" width="50" height="50" loading="lazy" decoding="async" />
           <div class="portfolio__stock">
           <i class="fa-brands fa-react portfolio__title-icon"></i>
           <i class="fa-brands fa-square-js portfolio__title-icon"></i>
@@ -330,7 +330,7 @@
               <a class="portfolio__link" href="https://mp-industries.pl" target="_blank" rel="noopener noreferrer" aria-label="MP Industries live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
             </div>
           </div>
-          <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo30.svg" alt="MP Industries logo" width="120" height="120" loading="lazy" decoding="async" />
+          <img class="portfolio__img" data-shot="/src/assets/img/work/mp-industries/poster.webp" data-demo="/src/assets/img/work/mp-industries/demo.webp" src="src/assets/img/Home/logo_project/logo30.svg" alt="MP Industries logo" width="120" height="120" loading="lazy" decoding="async" />
           <div class="portfolio__stock">
           <i class="fa-brands fa-laravel portfolio__title-icon"></i>
           <i class="fa-brands fa-html5 portfolio__title-icon"></i>
@@ -348,7 +348,7 @@
               <a class="portfolio__link" href="https://techbyte.dawidolko.pl" target="_blank" rel="noopener noreferrer" aria-label="TechByte live site (opens in a new tab)"><i aria-hidden="true" class="portfolio__icon fa-solid fa-arrow-up-right-from-square"></i>Live</a>
             </div>
           </div>
-          <img class="portfolio__img" src="src/assets/img/Home/logo_project/logo10.svg" alt="TechByte logo" width="50" height="50" loading="lazy" decoding="async" />
+          <img class="portfolio__img" data-shot="/src/assets/img/work/techbyte/poster.webp" data-demo="/src/assets/img/work/techbyte/demo.webp" src="src/assets/img/Home/logo_project/logo10.svg" alt="TechByte logo" width="50" height="50" loading="lazy" decoding="async" />
           <div class="portfolio__stock">
           <i class="fa-brands fa-php portfolio__title-icon"></i>
           <i class="fa-brands fa-square-js portfolio__title-icon"></i>
@@ -431,5 +431,6 @@
     <script src="src/js/content.js" defer></script>
     <script src="src/js/index.js?v=2" defer></script>
     <script src="src/js/tip.js" defer></script>
+    <script src="src/js/cards.js" defer></script>
   </body>
 </html>

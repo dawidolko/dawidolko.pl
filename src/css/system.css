@@ -183,11 +183,26 @@ a.nav__box:hover, a.nav__box:focus-visible, a.nav__box[aria-current="page"], .na
 .portfolio { display: block; padding: var(--s-section) 0; background: var(--d-ground-2); color: var(--d-text); }
 .portfolio__body.container { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 25.6rem), 1fr)); gap: var(--s-3); align-items: stretch; margin-top: 0; }
 .portfolio__box {
-  position: relative; display: flex; flex-direction: column; width: auto; height: auto; overflow: hidden; border: 1px solid var(--d-line); border-radius: var(--r-card); background: var(--d-raised); box-shadow: none;
-  transition: border-color 0.2s ease, translate 0.2s ease;
+  --mx: 50%; --my: 9rem; --rx: 0deg; --ry: 0deg; --out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  position: relative; display: flex; flex-direction: column; width: auto; height: auto; overflow: hidden; border: 1px solid var(--d-line); border-radius: var(--r-card); background: linear-gradient(var(--d-ground) 18.4rem, var(--d-raised) 0); box-shadow: none;
+  transform: perspective(90rem) rotateX(var(--rx)) rotateY(var(--ry)); transition: border-color 0.25s ease, box-shadow 0.35s ease, translate 0.35s var(--out), transform 0.2s ease-out;
 }
-.portfolio__box:hover, .portfolio__box:focus-within { border-color: var(--d-accent); box-shadow: none; translate: 0 -4px; }
-.portfolio__box .portfolio__img, .portfolio__box:hover .portfolio__img { order: 1; width: 100%; height: 18.4rem; padding: 3.2rem; border-bottom: 1px solid var(--d-line); background: var(--d-ground); filter: none; object-fit: contain; transform: none; }
+.portfolio__box:hover, .portfolio__box:focus-within { border-color: color-mix(in srgb, var(--d-accent) 45%, var(--d-line)); box-shadow: 0 2.4rem 4.8rem -2.4rem color-mix(in srgb, var(--d-fill) 70%, transparent); translate: 0 -6px; transform: perspective(90rem) rotateX(var(--rx)) rotateY(var(--ry)); }
+/* A light that follows the pointer: over the ground of the card and, brighter, along its edge. */
+.portfolio__box::before, .more__card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; background: radial-gradient(26rem circle at var(--mx) var(--my), color-mix(in srgb, var(--d-accent) 16%, transparent), transparent 75%); opacity: 0; pointer-events: none; transition: opacity 0.35s ease; }
+.portfolio__box::after, .more__card::after { content: ""; position: absolute; z-index: 4; inset: 0; padding: 2px; border-radius: inherit; background: radial-gradient(24rem circle at var(--mx) var(--my), #f6d9ff, var(--d-accent) 35%, transparent 80%); opacity: 0; pointer-events: none; transition: opacity 0.35s ease; -webkit-mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
+:is(.portfolio__box, .more__card):is(:hover, :focus-within, .is-open)::before, :is(.portfolio__box, .more__card):is(:hover, :focus-within, .is-open)::after { opacity: 1; }
+/* The picture of the project opens from the pointer; the logo steps aside and becomes its badge (src/js/cards.js). */
+.portfolio__peek { position: absolute; z-index: 1; top: 0; left: 0; width: 100%; height: 18.4rem; overflow: hidden; pointer-events: none; clip-path: circle(0 at var(--mx) var(--my)); transition: clip-path 0.45s var(--out); }
+.is-open > .portfolio__peek { clip-path: circle(150% at var(--mx) var(--my)); transition-duration: 0.75s; }
+.portfolio__shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; scale: 1.14; transition: scale 0.9s var(--out); }
+.is-open .portfolio__shot, .portfolio__shot--film { scale: 1; }
+.portfolio__peek::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 45%, rgb(14 13 16 / 0.82)); }
+.portfolio__cue { position: absolute; z-index: 2; right: 1.4rem; bottom: 1.4rem; display: inline-flex; align-items: center; gap: 0.5em; padding: 0.55em 0.9em; border-radius: 99px; color: #fff; background: var(--d-fill); font-size: 1.4rem; font-weight: 600; line-height: 1.2; opacity: 0; translate: 0 1.6rem; transition: opacity 0.3s ease, translate 0.4s var(--out); }
+.portfolio__cue::after { content: "\2192"; }
+.is-open .portfolio__cue { opacity: 1; translate: 0 0; transition-delay: 0.18s; }
+.portfolio__box .portfolio__img, .portfolio__box:hover .portfolio__img { position: relative; z-index: 2; order: 1; width: 100%; height: 18.4rem; padding: 3.2rem; border-bottom: 1px solid var(--d-line); background: var(--d-ground); filter: none; object-fit: contain; transform: none; transform-origin: 0 100%; clip-path: inset(0); transition: transform 0.55s var(--out), clip-path 0.55s var(--out); }
+.portfolio__box.is-open:has(.portfolio__peek) .portfolio__img { clip-path: inset(0 calc(50% - 9.2rem) round 4rem); transform: translate(calc(1.4rem - (50% - 9.2rem) * 0.32), -1.4rem) scale(0.32); }
 .portfolio__box .portfolio__shadow, .portfolio__box:hover .portfolio__shadow { position: static; z-index: auto; order: 2; display: flex; flex: 1; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 0.4rem; width: auto; height: auto; padding: 2rem 2rem 1.2rem; background: none; }
 .portfolio__shadow-title, .portfolio__box:hover .portfolio__shadow-title { color: var(--d-text); font-size: var(--t-h3); font-weight: 700; letter-spacing: 0; line-height: 1.25; text-shadow: none; transform: none; }
 .portfolio__shadow-title a, .more__title a { color: inherit; }
@@ -198,7 +213,13 @@ a.nav__box:hover, a.nav__box:focus-visible, a.nav__box[aria-current="page"], .na
 .portfolio__link, .portfolio__link:hover { min-width: 0; min-height: 44px; gap: 0.5em; color: var(--d-accent); font-size: 1.5rem; font-weight: 600; transform: none; }
 .portfolio__link:hover { text-decoration: underline; text-underline-offset: 4px; }
 .portfolio__box .portfolio__stock, .portfolio__box:hover .portfolio__stock { position: static; order: 3; justify-content: flex-start; gap: 1.4rem; padding: 0 2rem 2rem; background: none; }
-.portfolio__title-icon, .portfolio__box:hover .portfolio__title-icon { color: var(--d-faint); font-size: 2.2rem; filter: none; transform: none; }
+.portfolio__title-icon, .portfolio__box:hover .portfolio__title-icon { color: var(--d-faint); font-size: 2.2rem; filter: none; transform: none; transition: color 0.3s ease, translate 0.4s cubic-bezier(0.2, 0.9, 0.3, 1.6); }
+/* The technologies light up one after another. */
+.portfolio__box:is(:hover, .is-open) .portfolio__title-icon { color: var(--d-accent); translate: 0 -4px; }
+.portfolio__box:is(:hover, .is-open) .portfolio__title-icon:nth-child(2) { transition-delay: 0.07s; }
+.portfolio__box:is(:hover, .is-open) .portfolio__title-icon:nth-child(3) { transition-delay: 0.14s; }
+.portfolio__box:is(:hover, .is-open) .portfolio__title-icon:nth-child(4) { transition-delay: 0.21s; }
+.portfolio__box:is(:hover, .is-open) .portfolio__title-icon:nth-child(n + 5) { transition-delay: 0.28s; }
 .portfolio__box .tip-btn { z-index: 3; }
 .portfolio__more { margin-top: var(--s-4); }
 .tip { border: 1px solid var(--d-line); border-radius: var(--r-control); background: var(--d-raised); }
@@ -208,8 +229,19 @@ a.nav__box:hover, a.nav__box:focus-visible, a.nav__box[aria-current="page"], .na
 .more { padding: var(--s-section) 0; background: var(--d-ground); }
 .more__heading { max-width: calc(var(--w-page) + 2 * var(--s-gutter)); margin-inline: auto; padding-inline: var(--s-gutter); }
 .more__grid.container { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 30rem), 1fr)); gap: var(--s-2); max-width: calc(var(--w-page) + 2 * var(--s-gutter)); }
-.more__card { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 0.4rem; padding: 2rem 6rem 2rem 2rem; border: 1px solid var(--d-line); border-radius: var(--r-card); background: var(--d-raised); transition: border-color 0.2s ease; }
-.more__card:hover, .more__card:focus-within { border-color: var(--d-accent); }
+.more__card { --mx: 50%; --my: 50%; position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 0.4rem; padding: 2rem 6rem 2rem 2rem; border: 1px solid var(--d-line); border-radius: var(--r-card); background: var(--d-raised); transition: border-color 0.25s ease, translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.35s ease; }
+.more__card:hover, .more__card:focus-within { border-color: color-mix(in srgb, var(--d-accent) 45%, var(--d-line)); box-shadow: 0 1.8rem 3.6rem -2rem color-mix(in srgb, var(--d-fill) 70%, transparent); translate: 0 -4px; }
+.more__title a::before { content: "\2192"; float: right; margin-left: 0.4em; color: var(--d-accent); opacity: 0; translate: -1rem 0; transition: opacity 0.25s ease, translate 0.4s cubic-bezier(0.2, 0.9, 0.3, 1.4); }
+.more__card:is(:hover, :focus-within) .more__title a::before { opacity: 1; translate: 0 0; }
+.more__float { position: fixed; z-index: 50; top: 0; left: 0; width: 32rem; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--d-accent); border-radius: var(--r-card); background: var(--d-ground); box-shadow: 0 2.4rem 6rem -1.2rem #000; opacity: 0; pointer-events: none; translate: var(--x, 0) var(--y, 0); scale: 0.86; transition: opacity 0.2s ease, scale 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.3), translate 0.18s ease-out; }
+.more__float.is-open { opacity: 1; scale: 1; }
+.more__shot { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; animation: more-shot 0.45s cubic-bezier(0.2, 0.8, 0.2, 1); }
+@keyframes more-shot { from { scale: 1.12; opacity: 0.3; } }
+@media (prefers-reduced-motion: reduce) {
+  .portfolio__box, .portfolio__box:hover, .portfolio__box:focus-within, .more__card:hover, .more__card:focus-within { translate: none; transform: none; transition: none; }
+  .portfolio__peek, .portfolio__shot, .portfolio__cue, .portfolio__box .portfolio__img, .portfolio__box .portfolio__title-icon, .more__title a::before, .more__float, .more__shot { transition: none; animation: none; }
+}
+html.a11yp-motion :is(.portfolio__box, .more__card) { translate: none; transform: none; }
 .more__title { margin: 0; color: var(--d-text); font-size: 1.9rem; font-weight: 700; line-height: 1.3; }
 .more__tagline { order: 2; margin: 0; color: var(--d-soft); font-size: 1.5rem; line-height: 1.5; }
 .more__date { order: 3; margin: auto 0 0; padding-top: 0.6rem; color: var(--d-faint); font-size: var(--t-small); }
