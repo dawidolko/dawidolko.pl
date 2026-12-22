@@ -59,17 +59,25 @@ p { text-wrap: pretty; }
 .nav__links { letter-spacing: 0; text-transform: none; }
 .nav__link { font-size: 1.5rem; font-weight: 500; }
 .nav__link[aria-current="page"] { color: var(--d-accent); }
-.nav__link-blog::before { content: none; }
+/* Blog is drawn like the Skribly entry, in the violet of this site: same box, own colour. */
+a.nav__link-blog { display: inline-flex; align-items: center; gap: 0.5em; padding: 0.42em 0.85em; border: 1px solid rgb(217 123 247 / 55%); border-radius: 8px; color: #fbeeff; background: linear-gradient(100deg, #3f0a50, #5f1078); white-space: nowrap; transition: border-color 0.25s ease, box-shadow 0.25s ease; }
+a.nav__link-blog::before, a.nav__link-blog::after { content: none !important; }
+a.nav__link-blog:hover, a.nav__link-blog:focus-visible { border-color: var(--d-accent); color: #fff; box-shadow: 0 0 0 3px rgb(217 123 247 / 18%); }
+a.nav__link-blog[aria-current="page"] { border-color: var(--d-accent); color: #fff; }
+.nav__blog-mark { flex: none; width: 1.05em; height: 1.05em; }
+.nav__support .nsup__btn { border-radius: 8px; }
 
 @media (min-width: 1080px) {
   .nav__button { display: none; }
   .nav__links { gap: 0.2rem; padding: 0; }
   .nav__link { display: inline-block; padding: 0.7rem 1rem; }
-  .nav__links > li:last-child { margin-left: 0.8rem; }
+  .nav__links { align-items: center; }
+  .nav__links > li:has(.nav__link-blog) { margin-inline: 0.6rem 0.4rem; }
+  .nav__links > li:has(.skg-link) { margin-left: 0.6rem; }
   .nav__link::after { bottom: 0.2rem; left: 1rem; width: calc(100% - 2rem); background: var(--d-accent); }
   .nav__link[aria-current="page"]::after { transform: scaleX(1); }
 }
-/* Ten entries need 1080px; below that they live in the menu instead of shrinking. */
+/* Eleven entries need 1080px; below that they live in the menu instead of shrinking. */
 @media (max-width: 1079px) {
   .nav__body.container { padding-right: calc(var(--s-gutter) - 12px); }
   .nav__button { display: grid; place-items: center; width: 52px; height: 52px; margin-left: auto; padding: 0; }
@@ -78,9 +86,7 @@ p { text-wrap: pretty; }
   .nav__links--active { transform: none; visibility: visible; }
   .nav__link { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1em; font-size: 2rem; }
   .nav__link::after { content: none; }
-  /* In the menu the support links close the list, under the Skribly entry. */
-  .nav__links .nav__support { order: 1; }
-  .nav__links .skg-link { margin-block: 0.4rem; }
+  .nav__links .nav__link-blog, .nav__links .skg-link { margin-block: 0.4rem; }
   /* The open menu lists the support links itself. */
   body:has(.nav__links--active) .supb { display: none; }
 }

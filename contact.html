@@ -54,7 +54,7 @@
     <link rel="preload" as="image" imagesrcset="src/assets/img/hero/contact-0847-640.webp 640w, src/assets/img/hero/contact-0847-960.webp 960w, src/assets/img/hero/contact-0847-1600.webp 1600w, src/assets/img/hero/contact-0847-2400.webp 2400w, src/assets/img/hero/contact-0847-3200.webp 3200w"
       imagesizes="(max-width: 809px) 120vw, max(100vw, 152vh)" fetchpriority="high" />
     <link rel="preload" as="font" type="font/woff2" href="src/assets/fonts/web/opensans-latin.woff2" crossorigin />
-    <link rel="preload" as="style" href="/src/css/system.css?v=2" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=3" />
     <link rel="stylesheet" href="src/css/fonts.css?v=8" />
     <link rel="preload" href="src/css/contact.css?v=9" as="style" />
     <link rel="stylesheet" href="src/css/contact.css?v=9" />
@@ -84,7 +84,7 @@
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=4" />
-    <link rel="stylesheet" href="/src/css/system.css?v=2" />
+    <link rel="stylesheet" href="/src/css/system.css?v=3" />
     <script src="/skribly/skribly-gate.js?v=2" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -110,25 +110,10 @@
           <li><a class="nav__link" href="/contact" aria-current="page">Contact</a></li>
           <li><a class="nav__link" href="/gallery">Gallery</a></li>
           <li><a class="nav__link" href="/faq">FAQ</a></li>
-          <li>
-            <a
-              class="nav__link"
-              href="https://workstation.dawidolko.pl"
-              target="_blank" rel="noopener noreferrer"
-              >My station</a
-            >
-          </li>
-            <li>
-              <a
-                class="nav__link"
-                href="https://cv.dawidolko.pl"
-                target="_blank" rel="noopener noreferrer"
-                >CV</a
-              >
-            </li>
-          <li>
-            <a class="nav__link nav__link-blog" href="/blog">Blog</a>
-          </li>
+          <li><a class="nav__link nav__link-blog" href="/blog"><svg class="nav__blog-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>Blog</a></li>
+          <li><a class="nav__link" href="https://cv.dawidolko.pl" target="_blank" rel="noopener noreferrer">CV</a></li>
+          <li><a class="nav__link" href="https://workstation.dawidolko.pl" target="_blank" rel="noopener noreferrer">My station</a></li>
+          <li><a class="nav__link skg-link" href="https://skribly.pl/" data-skribly-gate><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>Skribly</a></li>
           <li class="nav__support">
             <div class="nsup" data-nsup>
               <button type="button" class="nsup__btn" aria-expanded="false" aria-controls="nsup-panel" title="Support"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.655 14.916v-.001h-.002l-.006-.003-.018-.01a22.066 22.066 0 0 1-3.744-2.584C2.045 10.731 0 8.35 0 5.5 0 2.836 2.086 1 4.25 1 5.797 1 7.153 1.802 8 3.02 8.847 1.802 10.203 1 11.75 1 13.914 1 16 2.836 16 5.5c0 2.85-2.044 5.231-3.886 6.818a22.094 22.094 0 0 1-3.433 2.414 7.152 7.152 0 0 1-.31.17l-.018.01-.008.004a.75.75 0 0 1-.69 0Z"/></svg><span class="nsup__label">Support</span></button>
@@ -144,7 +129,6 @@
               <a class="nsup__opt" href="https://buycoffee.to/dawidolko" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2M14 2v2M6 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></svg><span><strong>Buy Coffee</strong><small>one-time tip in PLN</small></span><span class="nsup__sr">(opens in a new tab)</span></a>
             </div>
           </li>
-          <li><a class="nav__link skg-link" href="https://skribly.pl/" data-skribly-gate><svg class="skg-mark" viewBox="13 13 38 41" aria-hidden="true" focusable="false"><rect class="a" x="13" y="13" width="20" height="20" rx="2.5"/><rect class="i" x="37" y="13" width="14" height="20" rx="2"/><rect class="i" x="13" y="37" width="38" height="7.5" rx="2"/><rect class="i" x="13" y="48" width="19" height="6" rx="2"/><circle class="a" cx="38.5" cy="51" r="3"/><circle class="a" cx="47.5" cy="51" r="3"/></svg>Skribly</a></li>
         </ul>
       </div>
     </nav>
