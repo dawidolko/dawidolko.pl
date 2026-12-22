@@ -285,6 +285,61 @@
     "private": false
   },
   {
+    "repo": "Obwodnik",
+    "slug": "obwodnik",
+    "title": "Obwodnik",
+    "start": "Dec 2026",
+    "end": "Dec 2026",
+    "dateSource": "git",
+    "kind": "Electric circuits you wire in the browser",
+    "tagline": "Wire home circuits on the screen and see what happens",
+    "summary": "Obwodnik is a bilingual learning site about home electrics, made by someone who finished a technical school for electricians. You take parts from a palette of 35, join them with wires in the Polish cable colours and switch the power on: the simulation works out voltages, currents, breakers, residual-current devices, relays, timers and motors, and explains in words what is wrong. The same circuit can be read as a picture of the devices or as a diagram. Eighteen guided tasks check your wiring and give hints, and around them stand eight chapters, an atlas of symbols, six calculators with their working, a glossary and a page of sources. The bench works with a mouse, touch or only a keyboard, circuits are saved in the browser and shared by a link, and the site installs as a PWA that opens offline.",
+    "metaDescription": "Obwodnik: wire home electric circuits in the browser, run them and read what is wrong. 35 parts, 18 guided tasks, 8 chapters and 6 calculators.",
+    "shows": [
+      "A circuit simulation written from scratch",
+      "18 guided tasks with hints",
+      "The same circuit as a picture and a diagram",
+      "Works by mouse, touch and keyboard",
+      "PWA that opens offline"
+    ],
+    "stack": [
+      "Astro",
+      "Svelte",
+      "TypeScript",
+      "SVG"
+    ],
+    "live": "https://obwodnik.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
+    "repo": "Kamionka-Game-Flutter",
+    "slug": "kamionka",
+    "title": "Kamionka",
+    "start": "Dec 2026",
+    "end": "Dec 2026",
+    "dateSource": "git",
+    "kind": "Farm and quarry game in Flutter",
+    "tagline": "Dig stone, build a farm and climb the league",
+    "summary": "Kamionka is a browser game about a farm beside a quarry. You break a rock face for stone and ore, where a good hit starts a slide, then cut, burn and mill what you dug, put up buildings, sow fields and keep hens, goats and sheep. There are 24 neighbours to visit and help, orders to deliver, a weekly league, guilds and thirteen badges, and real friends can exchange postcards and bonuses by link. The rules are a separate Dart package without a clock or hidden chance, tested on its own, and a simulator plays two weeks of the game on every push to watch the balance. The drawings, the sounds and the two tunes are made by scripts in the repository. The game is in Polish and English, free, without ads or accounts, and it installs as an app that starts without a network.",
+    "metaDescription": "Kamionka: a free farm and quarry game in Dart and Flutter. Dig stone, build, visit 24 neighbours and climb a weekly league, in Polish and English.",
+    "shows": [
+      "Game rules in a separate, tested Dart package",
+      "A balance simulator in CI",
+      "Art and sound made by scripts",
+      "Weekly league, guilds and postcards",
+      "Installable, starts without a network"
+    ],
+    "stack": [
+      "Dart",
+      "Flutter",
+      "GitHub Actions"
+    ],
+    "live": "https://kamionka.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
     "repo": "frontend-skills",
     "slug": "frontend-skills",
     "title": "Frontend Skills",
@@ -1805,10 +1860,10 @@
     "dateSource": "user",
     "kind": "Personal site in React",
     "tagline": "My projects, CV and photo journal in one place",
-    "summary": "Portfolio is my personal site: a React application with a dark green theme. It opens with who I am and four picked projects, then shows Skribly, the largest thing I build. Behind the menu there are 64 projects with pictures and links to the code, a photo journal with a lightbox, the current CV and a page about me with a GitHub activity calendar. Every address is prerendered HTML that React then hydrates, and the site installs as a PWA that opens offline.",
+    "summary": "Portfolio is my personal site: a React application with a dark green theme. It opens with who I am and four picked projects, then shows Skribly, the largest thing I build. Behind the menu there are 66 projects with pictures and links to the code, a photo journal with a lightbox, the current CV and a page about me with a GitHub activity calendar. Every address is prerendered HTML that React then hydrates, and the site installs as a PWA that opens offline.",
     "shows": [
       "Prerendered React, hydrated in the browser",
-      "64 projects, each with its own page",
+      "66 projects, each with its own page",
       "Photo journal with a lightbox",
       "PWA that opens offline",
       "Keyboard and screen reader support"
@@ -1822,7 +1877,7 @@
     "live": "https://olkodawid.dawidolko.pl",
     "video": "",
     "private": false,
-    "metaDescription": "Personal site of Dawid Olko in React: 64 projects with pictures and code, a photo journal, the current CV, a GitHub activity calendar and a PWA."
+    "metaDescription": "Personal site of Dawid Olko in React: 66 projects with pictures and code, a photo journal, the current CV, a GitHub activity calendar and a PWA."
   },
   {
     "repo": "Wordpress-Cinema-Docker",

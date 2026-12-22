@@ -59,24 +59,33 @@ p { text-wrap: pretty; }
 .nav__links { letter-spacing: 0; text-transform: none; }
 .nav__link { font-size: 1.5rem; font-weight: 500; }
 .nav__link[aria-current="page"] { color: var(--d-accent); }
-/* Blog is drawn like the Skribly entry, in the violet of this site: same box, own colour. */
-a.nav__link-blog { display: inline-flex; align-items: center; gap: 0.5em; padding: 0.42em 0.85em; border: 1px solid rgb(217 123 247 / 55%); border-radius: 8px; color: #fbeeff; background: linear-gradient(100deg, #3f0a50, #5f1078); white-space: nowrap; transition: border-color 0.25s ease, box-shadow 0.25s ease; }
-a.nav__link-blog::before, a.nav__link-blog::after { content: none !important; }
-a.nav__link-blog:hover, a.nav__link-blog:focus-visible { border-color: var(--d-accent); color: #fff; box-shadow: 0 0 0 3px rgb(217 123 247 / 18%); }
-a.nav__link-blog[aria-current="page"] { border-color: var(--d-accent); color: #fff; }
-.nav__blog-mark { flex: none; width: 1.05em; height: 1.05em; }
-.nav__support .nsup__btn { border-radius: 8px; }
+/* The five entries on the right are one family: the same box, height and gap, each in the colour of where it leads. */
+.nav__box, .nav__support { --box: #3f0a50; --box-lift: #5f1078; --box-line: #d97bf7; --box-ink: #fbeeff; }
+.nav__box--cv { --box: #0a3b2c; --box-lift: #0f5a43; --box-line: #5fd6a8; --box-ink: #e9fff6; }
+.nav__box--station { --box: #0b3352; --box-lift: #114d7a; --box-line: #74bdf5; --box-ink: #ebf6ff; }
+.nav__box--skribly { --box: #532c02; --box-lift: #744208; --box-line: #ffc766; --box-ink: #fff6e6; }
+.nav__support { --box: #55102f; --box-lift: #7a1a45; --box-line: #f58ab8; --box-ink: #fff0f6; }
+a.nav__box, .nav__support .nsup .nsup__btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5em; box-sizing: border-box; min-height: 0; height: 4rem; padding: 0 0.85em; border: 1px solid color-mix(in srgb, var(--box-line) 55%, transparent); border-radius: 8px; color: var(--box-ink); background: linear-gradient(100deg, var(--box), var(--box-lift)); font-size: 1.5rem; font-weight: 500; line-height: 1; white-space: nowrap; transition: border-color 0.25s ease, box-shadow 0.25s ease; }
+a.nav__box::before, a.nav__box::after { content: none !important; }
+a.nav__box:hover, a.nav__box:focus-visible, a.nav__box[aria-current="page"], .nav__support .nsup .nsup__btn:is(:hover, :focus-visible, [aria-expanded="true"]) { border-color: var(--box-line); color: var(--box-ink); background: linear-gradient(100deg, var(--box), var(--box-lift)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--box-line) 20%, transparent); }
+.nav__box-mark, .nav__box .skg-mark, .nav__support .nsup .nsup__btn svg { flex: none; width: 1.15em; height: 1.15em; }
+.nav__box-mark, .nav__support .nsup .nsup__btn svg { color: var(--box-line); }
 
 @media (min-width: 1080px) {
   .nav__button { display: none; }
   .nav__links { gap: 0.2rem; padding: 0; }
   .nav__link { display: inline-block; padding: 0.7rem 1rem; }
   .nav__links { align-items: center; }
-  .nav__links > li:has(.nav__link-blog) { margin-inline: 0.6rem 0.4rem; }
-  .nav__links > li:has(.skg-link) { margin-left: 0.6rem; }
+  .nav__links > li:has(.nav__box), .nav__links > .nav__support { margin-left: 0.6rem; }
   .nav__link::after { bottom: 0.2rem; left: 1rem; width: calc(100% - 2rem); background: var(--d-accent); }
   .nav__link[aria-current="page"]::after { transform: scaleX(1); }
 }
+/* On a narrow desktop the row tightens, and at its narrowest the boxes drop their marks, so it stays one line. */
+@media (min-width: 1080px) and (max-width: 1319px) {
+  .nav__links > li > .nav__link:not(.nav__box) { padding-inline: 0.7rem; }
+  a.nav__box, .nav__support .nsup .nsup__btn { padding-inline: 0.7em; }
+}
+@media (min-width: 1080px) and (max-width: 1159px) { a.nav__box > svg { display: none; } }
 /* Eleven entries need 1080px; below that they live in the menu instead of shrinking. */
 @media (max-width: 1079px) {
   .nav__body.container { padding-right: calc(var(--s-gutter) - 12px); }
@@ -86,7 +95,7 @@ a.nav__link-blog[aria-current="page"] { border-color: var(--d-accent); color: #f
   .nav__links--active { transform: none; visibility: visible; }
   .nav__link { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1em; font-size: 2rem; }
   .nav__link::after { content: none; }
-  .nav__links .nav__link-blog, .nav__links .skg-link { margin-block: 0.4rem; }
+  .nav__links a.nav__box { width: 24rem; height: 4.8rem; margin-block: 0.4rem; font-size: 1.8rem; }
   /* The open menu lists the support links itself. */
   body:has(.nav__links--active) .supb { display: none; }
 }
