@@ -142,7 +142,8 @@ a.nav__box:hover, a.nav__box:focus-visible, a.nav__box[aria-current="page"], .na
 .d-btn:hover, .about__cv:hover, .portfolio__btn:hover, .project__button:hover { background: var(--d-fill-2); color: #fff; }
 .d-btn--quiet, .project__button--ghost { border-color: rgb(244 241 247 / 45%); background: rgb(14 13 16 / 45%); color: var(--d-text); }
 .d-btn--quiet:hover, .project__button--ghost:hover { border-color: var(--d-text); background: var(--d-text); color: var(--d-ground); }
-.sk-btn { border-color: var(--d-line); border-radius: var(--r-control); background: var(--d-raised); }
+.sk-support .sk-btn { min-height: 4.8rem; padding: 0 2.4rem; border-color: rgb(244 241 247 / 45%); border-radius: var(--r-control); background: rgb(14 13 16 / 45%); color: var(--d-text); font-size: 1.6rem; }
+.sk-support .sk-btn:hover { border-color: var(--d-text); background: var(--d-text); color: var(--d-ground); }
 
 /* ---------- sections and their headings ---------- */
 .about__heading, .portfolio__heading, .contact__heading, .more__heading, .faq__heading, .hobbies__heading, .galleries__heading, .container1 .studies__heading {
