@@ -46,7 +46,7 @@ window.addEventListener("scroll", () => {
 const showElement = (element) => {
   element.classList.add("active");
   element.style.opacity = "1";
-  element.style.transform = "translateY(0)";
+  if (!element.classList.contains("portfolio__box")) element.style.transform = "translateY(0)";
 };
 const revealObserver = new IntersectionObserver(
   (entries) => {
