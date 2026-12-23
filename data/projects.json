@@ -626,14 +626,14 @@
     "end": "Sep 2026",
     "dateSource": "linkedin",
     "kind": "CV builder that runs in the browser",
-    "tagline": "The preview is the print",
-    "summary": "CVForge turns a form into a finished CV. Fill in your details, choose one of six templates, and print an A4 sheet that looks exactly like the preview. A separate tab reviews the document the way an applicant tracking system would, and tells you what it found.",
+    "tagline": "Write on the sheet, print what you see",
+    "summary": "CVForge is a CV editor that works on the A4 sheet itself: click a line to rewrite it, drag sections and single points, crop a photo into the template. A check with 86 written rules marks the places to correct and says why, for a CV made here or for a PDF and DOCX file you already have. Everything stays in the browser.",
     "shows": [
-      "The preview is the printed sheet",
-      "Open the finished CV in its own tab",
-      "Import an existing CV from a PDF",
-      "An ATS check that explains itself",
-      "Six templates, one set of content"
+      "Editing on the printed sheet, with undo and keyboard moves",
+      "25 templates sharing one document model",
+      "A CV check with 86 rules, each with its reason",
+      "Import from PDF, DOCX and LinkedIn, export to PDF, DOCX, PNG and text",
+      "130 pages in Polish and English with examples and guides"
     ],
     "stack": [
       "Next.js",
@@ -644,7 +644,7 @@
     "live": "https://cvforge.dawidolko.pl",
     "video": "",
     "private": false,
-    "metaDescription": "CVForge turns a form into a finished CV: six templates, an A4 print that matches the preview and a check like an applicant tracking system."
+    "metaDescription": "CVForge is a free CV editor that works on the A4 sheet itself: 25 templates, a check with 86 rules, import from PDF and DOCX, all in the browser."
   },
   {
     "repo": "ReelCut-Platform",
