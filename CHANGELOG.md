@@ -5,7 +5,7 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 ## Unreleased
 
 - The picture shown when a project page is shared is clear: the name on a solid ground and the screenshot beside it, drawn by `scripts/share-pictures.mjs`.
-- New screenshots of CVForge, EzScout, EzPace and NeoBank.
+- New screenshots of CVForge, EzScout, EzPace, NeoBank and ReelCut.
 
 ## 3.1 (2026-12-07)
 
