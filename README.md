@@ -73,7 +73,7 @@ converts source photos to responsive WebP.
 ### Backend & Hosting
 
 - **PHP** — `mail.php` handles contact form submissions
-- **GitHub Pages** — serves the built site from `docs/`
+- **GitHub Pages** — serves the site from the repository root
 
 ---
 
