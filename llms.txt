@@ -55,7 +55,7 @@
 - [IT Help Desk](https://dawidolko.pl/projects/it-help-desk/): Full-stack ticketing system, Oct 2025 – Nov 2025. Modern IT Help Desk Ticketing System.
 - [TaskApp](https://dawidolko.pl/projects/taskapp/): JavaFX desktop application, Mar 2025 – Jun 2025. Four roles, four applications.
 - [DataFusion](https://dawidolko.pl/projects/datafusion/): Python desktop application for data preparation, Mar 2025 – May 2025. A CSV workbench that runs on the desktop.
-- [FrameVision](https://dawidolko.pl/projects/framevision/): Single-page studio website, May 2025. One page, five sections, no framework.
+- [FrameVision](https://dawidolko.pl/projects/framevision/): Photography studio you can look through, May 2025 – Dec 2026. Turn the rings and the picture answers.
 - [Rent App](https://dawidolko.pl/projects/rent-app/): Flat finder on an interactive building, Apr 2025 – Dec 2026. Lift a floor off and choose a flat.
 - [Kebab](https://dawidolko.pl/projects/kebab/): React restaurant ordering page, Mar 2025. The cart is in one place.
 - [Shop](https://dawidolko.pl/projects/shop/): Serverless Vue and Firestore shop, Mar 2025. The same shop, without a backend.

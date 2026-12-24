@@ -876,7 +876,7 @@
     "dateSource": "linkedin",
     "kind": "IT job board front end",
     "tagline": "IT Career Platform",
-    "summary": "BitRecruit is a modern IT job board platform built with Next.js 13, React 18, Mantine UI and Tailwind CSS. It ships with built-in mock data (48 realistic job offers generated at build time), so the whole application runs client-side with no server required.",
+    "summary": "BitRecruit is a modern IT job board platform built with Next.js, React, Mantine UI and Tailwind CSS. It ships with built-in mock data (48 realistic job offers generated at build time), so the whole application runs client-side with no server required.",
     "shows": [
       "Filter offers",
       "Pagination",
@@ -1185,27 +1185,28 @@
     "slug": "framevision",
     "title": "FrameVision",
     "start": "May 2025",
-    "end": "May 2025",
-    "dateSource": "linkedin",
-    "kind": "Single-page studio website",
-    "tagline": "One page, five sections, no framework",
-    "summary": "FrameVision is a single-page site for a photography studio: opening header, about, services, team and contact. Sections reveal as they enter the viewport, the navigation gains a background once you scroll past the header, a scroll-to-top button appears after 450 pixels, and a booking modal collects a name and a phone number with its own validation.",
+    "end": "Dec 2026",
+    "dateSource": "git",
+    "kind": "Photography studio you can look through",
+    "tagline": "Turn the rings and the picture answers",
+    "summary": "FrameVision is a demonstration site of a photography studio with a working viewfinder in its hero. Aperture, shutter and ISO change the picture as in a real camera: blur follows the optics, slow speeds add shake and high ISO adds grain. Around it stand an exposure simulator with assignments, a gallery, a session planner with a calendar file and a golden hour calculator. It is written without a framework.",
     "shows": [
-      "Reveal animations written by hand",
-      "A navigation that reacts to position",
-      "A burger menu that closes itself",
-      "A booking modal with validation",
-      "A scroll-to-top button that stays out of the way"
+      "A viewfinder with real optics, drawn in WebGL",
+      "An exposure simulator with four assignments",
+      "A golden hour calculator for eight cities",
+      "A session planner that saves a calendar file",
+      "A roll of pictures kept on the device"
     ],
     "stack": [
-      "HTML5",
-      "Sass",
       "JavaScript",
-      "WebP"
+      "WebGL",
+      "Sass",
+      "HTML5"
     ],
     "live": "https://framevision.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "metaDescription": "FrameVision is a demonstration photography studio: turn aperture, shutter and ISO in a working viewfinder, plan a session and find the golden hour."
   },
   {
     "repo": "Rent-App-Vue",
