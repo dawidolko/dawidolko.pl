@@ -623,8 +623,8 @@
     "slug": "cvforge",
     "title": "CVForge",
     "start": "Aug 2026",
-    "end": "Sep 2026",
-    "dateSource": "linkedin",
+    "end": "Dec 2026",
+    "dateSource": "git",
     "kind": "CV builder that runs in the browser",
     "tagline": "Write on the sheet, print what you see",
     "summary": "CVForge is a CV editor that works on the A4 sheet itself: click a line to rewrite it, drag sections and single points, crop a photo into the template. A check with 86 written rules marks the places to correct and says why, for a CV made here or for a PDF and DOCX file you already have. Everything stays in the browser.",
@@ -651,8 +651,8 @@
     "slug": "reelcut",
     "title": "ReelCut",
     "start": "Aug 2026",
-    "end": "Sep 2026",
-    "dateSource": "linkedin",
+    "end": "Dec 2026",
+    "dateSource": "git",
     "kind": "Video editor that runs in the browser",
     "tagline": "Cut the film by its words",
     "summary": "ReelCut is a video editor that runs inside a browser tab. Delete a word in the transcript and the picture and sound go with it, or press once to tidy the speech, level the sound, frame it for a phone and add captions. Everything lands on a real timeline with tracks, keyframes and transitions, and the footage never leaves the device.",
@@ -872,28 +872,27 @@
     "slug": "bitrecruit",
     "title": "BitRecruit",
     "start": "Feb 2026",
-    "end": "Mar 2026",
-    "dateSource": "linkedin",
-    "kind": "IT job board front end",
-    "tagline": "IT Career Platform",
-    "summary": "BitRecruit is a modern IT job board platform built with Next.js 13, React 18, Mantine UI and Tailwind CSS. It ships with built-in mock data (48 realistic job offers generated at build time), so the whole application runs client-side with no server required.",
+    "end": "Dec 2026",
+    "dateSource": "git",
+    "kind": "IT job board built around your skills",
+    "tagline": "Pick what you work with, the offers sort themselves",
+    "summary": "BitRecruit is a job board that starts with the visitor. You mark the skills you have, and the offers move between three columns: you have it all, one skill away, two skills away. There is a list with search and a preview, a comparison of two offers, a calculator of B2B against an employment contract for 2026, a board for your own applications, and pages about technologies, roles and interviews in Polish and English. The offers and companies are invented, the tools work, and everything you enter stays in the browser.",
     "shows": [
-      "Filter offers",
-      "Pagination",
-      "Sorting",
-      "Grid / List view",
-      "Salary display"
+      "A living board that sorts offers by your skills",
+      "Search with suggestions, filters with counts and a preview",
+      "B2B against employment, counted for 2026",
+      "An application tracker with drag and keyboard moves",
+      "No interface library, only Next.js and React"
     ],
     "stack": [
       "Next.js",
       "React",
-      "TypeScript",
-      "Mantine",
-      "Tailwind CSS"
+      "TypeScript"
     ],
     "live": "https://bitrecruit.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "metaDescription": "BitRecruit: a demo IT job board that sorts offers by your skills, compares two of them, counts B2B against employment and tracks applications."
   },
   {
     "repo": "CinemaReserve-Project-Node-Angular",

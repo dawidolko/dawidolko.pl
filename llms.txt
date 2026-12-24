@@ -35,8 +35,8 @@
 - [CV](https://dawidolko.pl/projects/cv/): Static résumé website, Sep 2026 – present. The page is the source, the PDF is the export.
 - [ZbudujKompa](https://dawidolko.pl/projects/zbudujkompa/): Bilingual reference website for PC builders, Jul 2026 – Dec 2026. Build your PC without guessing.
 - [MP Industries](https://dawidolko.pl/projects/mp-industries/): Laravel company website, Jun 2025 – present. Four businesses, one website.
-- [CVForge](https://dawidolko.pl/projects/cvforge/): CV builder that runs in the browser, Aug 2026 – Sep 2026. Write on the sheet, print what you see.
-- [ReelCut](https://dawidolko.pl/projects/reelcut/): Video editor that runs in the browser, Aug 2026 – Sep 2026. Cut the film by its words.
+- [CVForge](https://dawidolko.pl/projects/cvforge/): CV builder that runs in the browser, Aug 2026 – Dec 2026. Write on the sheet, print what you see.
+- [ReelCut](https://dawidolko.pl/projects/reelcut/): Video editor that runs in the browser, Aug 2026 – Dec 2026. Cut the film by its words.
 - [NeoBank](https://dawidolko.pl/projects/neobank/): Full-stack retail banking system, Jul 2026 – Aug 2026. Fullstack Retail Banking Platform.
 - [BodyKit](https://dawidolko.pl/projects/bodykit/): Front-end web shop with static export, Jun 2026 – Jul 2026. A front-end shop for car body kits and styling parts.
 - [EzPace](https://dawidolko.pl/projects/ezpace/): Running coach product site, Jun 2026 – Jul 2026. A plan counted back from the race date, not bolted onto it.
@@ -44,7 +44,7 @@
 - [Airline Passenger Satisfaction](https://dawidolko.pl/projects/airline-passenger-satisfaction/): Machine learning classifier, May 2026 – Jun 2026. Multiclass flight-class prediction with a PyTorch MLP built from scratch.
 - [Cyber Security Attacks Classifier](https://dawidolko.pl/projects/cyber-security-attacks-classifier/): Machine learning classifier, Apr 2026 – Jun 2026. End-to-end multiclass classification of network attacks.
 - [Wine Quality Classification](https://dawidolko.pl/projects/wine-quality-classification/): Machine learning study, Apr 2026 – May 2026. Multiclass wine quality classification with leakage-free scikit-learn pipelines.
-- [BitRecruit](https://dawidolko.pl/projects/bitrecruit/): IT job board front end, Feb 2026 – Mar 2026. IT Career Platform.
+- [BitRecruit](https://dawidolko.pl/projects/bitrecruit/): IT job board built around your skills, Feb 2026 – Dec 2026. Pick what you work with, the offers sort themselves.
 - [CinemaReserve](https://dawidolko.pl/projects/cinemareserve/): Full-stack cinema booking application, Jan 2026 – Feb 2026. Full-Stack Cinema Seat Reservation Platform.
 - [DevPulse](https://dawidolko.pl/projects/devpulse/): Developer blog as a React single-page app, Jan 2026 – Feb 2026. Modern Developer Tech Blog with React & TypeScript.
 - [MovieVault](https://dawidolko.pl/projects/movievault/): Full-stack movie review platform, Jan 2026 – Feb 2026. Full-Stack Movie Review Platform.
