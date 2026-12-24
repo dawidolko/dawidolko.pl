@@ -67,9 +67,9 @@ p { text-wrap: pretty; }
 .nav__box--skribly { --box: #532c02; --box-lift: #744208; --box-line: #ffc766; --box-ink: #fff6e6; }
 .nav__support { --box: #55102f; --box-lift: #7a1a45; --box-line: #f58ab8; --box-ink: #fff0f6; }
 .nav__box { --skg-ground: var(--box); --skg-lift: var(--box-lift); --skg-ink: var(--box-ink); --skg-accent: var(--box-line); }
-a.nav__box, .nav__support .nsup .nsup__btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5em; box-sizing: border-box; min-height: 0; height: 4rem; padding: 0 0.85em; border: 1px solid color-mix(in srgb, var(--box-line) 55%, transparent); border-radius: 8px; color: var(--box-ink); background: linear-gradient(100deg, var(--box), var(--box-lift)); font-size: 1.5rem; font-weight: 500; line-height: 1; white-space: nowrap; transition: border-color 0.25s ease, box-shadow 0.25s ease; }
+a.nav__box, .nav__support .nsup .nsup__btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5em; box-sizing: border-box; min-height: 0; height: 4rem; padding: 0 0.85em; border: 1px solid color-mix(in srgb, var(--box-line) 55%, transparent); border-radius: 8px; color: var(--box-ink); --slide: linear-gradient(100deg, color-mix(in srgb, var(--box-line) 26%, var(--box-lift)) 50%, transparent 50.2%); background: var(--slide) 100% 0 / 230% 100% no-repeat, linear-gradient(100deg, var(--box), var(--box-lift)); font-size: 1.5rem; font-weight: 500; line-height: 1; white-space: nowrap; transition: background-position 0.45s cubic-bezier(0.6, 0, 0.2, 1), border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease; }
 a.nav__box::before, a.nav__box::after { content: none !important; }
-a.nav__box:hover, a.nav__box:focus-visible, a.nav__box[aria-current="page"], .nav__support .nsup .nsup__btn:is(:hover, :focus-visible, [aria-expanded="true"]) { border-color: var(--box-line); color: var(--box-ink); background: linear-gradient(100deg, var(--box), var(--box-lift)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--box-line) 20%, transparent); }
+a.nav__box:hover, a.nav__box:focus-visible, a.nav__box[aria-current="page"], .nav__support .nsup .nsup__btn:is(:hover, :focus-visible, [aria-expanded="true"]) { border-color: var(--box-line); color: var(--box-ink); background: var(--slide) 0 0 / 230% 100% no-repeat, linear-gradient(100deg, var(--box), var(--box-lift)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--box-line) 20%, transparent); }
 .nav__box .skg-mark, .nav__support .nsup .nsup__btn svg { flex: none; width: 1.15em; height: 1.15em; }
 .nav__support .nsup .nsup__btn svg { color: var(--box-line); transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.3); }
 .nav__box .skg-mark > *, .skg-veil .skg-mark > * { transform-box: fill-box; transform-origin: center; }
@@ -137,13 +137,29 @@ a.nav__box:hover, a.nav__box:focus-visible, a.nav__box[aria-current="page"], .na
 .d-btn, .about__cv, .portfolio__btn, .project__button {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.6em; min-height: 4.8rem; margin: 0; padding: 0 2.4rem;
   border: 1px solid transparent; border-radius: var(--r-control); background: var(--d-fill); color: #fff; font-size: 1.6rem; font-weight: 600; line-height: 1.2;
-  transition: background-color 0.18s ease, border-color 0.18s ease;
 }
-.d-btn:hover, .about__cv:hover, .portfolio__btn:hover, .project__button:hover { background: var(--d-fill-2); color: #fff; }
 .d-btn--quiet, .project__button--ghost { border-color: rgb(244 241 247 / 45%); background: rgb(14 13 16 / 45%); color: var(--d-text); }
-.d-btn--quiet:hover, .project__button--ghost:hover { border-color: var(--d-text); background: var(--d-text); color: var(--d-ground); }
 .sk-support .sk-btn { min-height: 4.8rem; padding: 0 2.4rem; border-color: rgb(244 241 247 / 45%); border-radius: var(--r-control); background: rgb(14 13 16 / 45%); color: var(--d-text); font-size: 1.6rem; }
-.sk-support .sk-btn:hover { border-color: var(--d-text); background: var(--d-text); color: var(--d-ground); }
+/* One movement for every button, first made for "Enter Skribly": under the pointer a second colour slides in behind a
+   slanted edge, the button rises 2px and its arrow moves on. --rest is the button's own colour, --sweep the second. */
+.d-btn, .about__cv, .portfolio__btn, .project__button, .sk-support .sk-btn {
+  --rest: var(--d-fill); --sweep: #fbeeff; --on-sweep: #3f0a50;
+  background: linear-gradient(100deg, var(--sweep) 50%, var(--rest) 50.2%) 100% 0 / 230% 100% no-repeat;
+  transition: background-position 0.45s cubic-bezier(0.6, 0, 0.2, 1), color 0.16s ease 0.12s, border-color 0.3s ease, transform 0.25s ease;
+}
+.d-btn--quiet, .project__button--ghost, .sk-support .sk-btn { --rest: rgb(14 13 16 / 45%); --sweep: var(--d-text); --on-sweep: var(--d-ground); }
+:is(.d-btn, .about__cv, .portfolio__btn, .project__button, .sk-support .sk-btn):is(:hover, :focus-visible) { border-color: var(--sweep); background: linear-gradient(100deg, var(--sweep) 50%, var(--rest) 50.2%) 0 0 / 230% 100% no-repeat; color: var(--on-sweep); }
+:is(.d-btn, .about__cv, .portfolio__btn, a.project__button)::after {
+  content: ""; position: static; flex: none; width: 1.1em; height: 1.1em; background: currentcolor; transform: none; transition: transform 0.25s ease;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 10h13M11 4.5 16.5 10 11 15.5' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.a11yp-motion) :is(.d-btn, .about__cv, .portfolio__btn, .project__button, .sk-support .sk-btn, a.nav__box, .nav__support .nsup .nsup__btn):is(:hover, :focus-visible) { transform: translateY(-2px); }
+  html:not(.a11yp-motion) :is(.d-btn, .about__cv, .portfolio__btn, a.project__button):is(:hover, :focus-visible)::after { transform: translateX(6px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .d-btn, .about__cv, .portfolio__btn, .project__button, .sk-support .sk-btn, a.nav__box, .nav__support .nsup .nsup__btn { transition: none; }
+}
 
 /* ---------- sections and their headings ---------- */
 .about__heading, .portfolio__heading, .contact__heading, .more__heading, .faq__heading, .hobbies__heading, .galleries__heading, .container1 .studies__heading {
