@@ -1,0 +1,66 @@
+# Changelog
+
+What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
+
+## Unreleased
+
+## 3.1 (2026-12-07)
+
+dawidolko.pl becomes an installable app with support links, gets sharper titles, breadcrumbs and a prerendered blog, and adds pages for the newest projects.
+
+### Highlights
+- Installable PWA with support links, a navbar support entry and the floating support button.
+- Sharper titles and descriptions, breadcrumbs and a prerendered blog.
+- Project pages with screenshots for the live data apps, the LLM course projects and Frontend Skills.
+- Project detail pages, tooltips and extra project links as buttons.
+- New photo set, faster pages, sharper heroes and clean URLs.
+
+### Added
+- Web app manifest, service worker, install button, support links, a navbar support entry and the floating support button.
+- Project pages with screenshots for the newest projects; extra project links shown as buttons.
+- FAQ about projects, stack, studies and contact.
+- Accessibility panel; a CV tab; a Zakopane chapter on the blog.
+- Responsive image variants for backgrounds and thumbnails.
+
+### Changed
+- Sharper titles and descriptions, breadcrumbs and a prerendered blog.
+- New photo set and the Fullstack / AI Developer title; projects ordered from most to least advanced.
+- Faster pages, sharper heroes and clean URLs; transitions use explicit properties to cut scroll jank.
+- Contact address updated; README unified; code comments in English.
+
+### Fixed
+- Centred arrows and close icon in the screenshot viewer.
+- Each project credit is its own contributor in structured data.
+- Card actions stay inside the card; FAQ images no longer stretch; Escape closes the image viewers.
+- Footer text stays clear of the floating buttons up to 1300 px.
+- Dev dependencies bumped and patched overrides pinned.
+
+**Live demo:** https://dawidolko.pl
+
+**Full changelog:** https://github.com/dawidolko/dawidolko.pl/compare/ver3.0...ver3.1
+
+## 3.0 (2026-02-15)
+
+Site refresh: improved hobbies, gallery and studies pages, new banner images and an updated CV.
+
+### Highlights
+- Hobbies and gallery pages updated, with faster loading.
+- New main banner images.
+- Studies header layout and gallery image heights fixed.
+- Updated CV.
+
+### Changed
+- Hobbies and gallery subpages, banner images and the studies footer improved.
+- CV updated.
+
+### Fixed
+- Studies header layout and gallery image heights.
+- Subdomain links of other projects.
+
+**Live demo:** https://dawidolko.pl
+
+**Full changelog:** https://github.com/dawidolko/dawidolko.pl/compare/v2...ver3.0
+
+## 2 (2025-02-12)
+
+version 2

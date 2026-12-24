@@ -4,7 +4,7 @@
 
 # dawidolko.pl — Personal Website
 
-> 🚀 **Multi-page personal website built from scratch** — projects, studies, blog, gallery and contact, hand-built with semantic HTML, SASS and vanilla JavaScript.
+> **Multi-page personal website built from scratch** — projects, studies, blog, gallery and contact, hand-built with semantic HTML, SASS and vanilla JavaScript.
 
 **dawidolko.pl** is my personal website and the central hub of my work. It is a static, multi-page site written without a frontend framework: every page
 is semantic HTML, styles are authored in modular SASS, and interactivity is plain ES modules bundled
@@ -21,24 +21,20 @@ converts source photos to responsive WebP.
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-**[Live site](https://dawidolko.pl/)** · [Screenshots](#️-screenshots) · [Getting started](#-getting-started)
+**[Live site](https://dawidolko.pl/)** · [Screenshots](#screenshots) · [Getting started](#getting-started)
 
----
+## Features
 
-## 🎯 Key Features
+- **Multi-page structure**: Home, Projects, Studies, Blog, Gallery, Hobbies, FAQ and Contact, each a standalone semantic HTML document
+- **Modular SASS architecture**: styles split into partials and compiled to a single minified stylesheet
+- **Responsive image pipeline**: `scripts/convert-to-webp.js` and `scripts/convert-heic.js` generate WebP variants at multiple widths from source photography
+- **Contact form**: server-side handling through `mail.php`
+- **SEO foundation**: `robots.txt`, `sitemap.xml`, canonical URLs, Open Graph metadata and Google Search Console verification
+- **Accessible markup**: landmark regions, skip links, labelled controls and descriptive alternative text
+- **Self-documenting**: a live [style guide](https://dawidolko.pl/styleguide.html) with its rules in [docs/styleguide.md](docs/styleguide.md), and JSDoc for JavaScript
+- **No runtime framework**: ships plain HTML, compiled CSS and a small JS bundle
 
-- 🗂️ **Multi-page structure** — Home, Projects, Studies, Blog, Gallery, Hobbies, FAQ and Contact, each a standalone semantic HTML document
-- 🧱 **Modular SASS architecture** — styles split into partials and compiled to a single minified stylesheet
-- 🖼️ **Responsive image pipeline** — `scripts/convert-to-webp.js` and `scripts/convert-heic.js` generate WebP variants at multiple widths from source photography
-- 📬 **Contact form** — server-side handling through `mail.php`
-- 🔍 **SEO foundation** — `robots.txt`, `sitemap.xml`, canonical URLs, Open Graph metadata and Google Search Console verification
-- ♿ **Accessible markup** — landmark regions, skip links, labelled controls and descriptive alternative text
-- 📚 **Self-documenting** — a live [style guide](https://dawidolko.pl/styleguide.html) with its rules in [docs/styleguide.md](docs/styleguide.md), and JSDoc for JavaScript
-- ⚡ **No runtime framework** — ships plain HTML, compiled CSS and a small JS bundle
-
----
-
-## 🖼️ Screenshots
+## Screenshots
 
 | Home | Projects |
 |---|---|
@@ -52,32 +48,28 @@ converts source photos to responsive WebP.
 |---|---|
 | [<img src="docs/screenshots/gallery.webp" alt="Photo gallery page with a responsive image grid"/>](docs/screenshots/gallery.webp) | [<img src="docs/screenshots/contact.webp" alt="Contact page with a form and social media links"/>](docs/screenshots/contact.webp) |
 
----
-
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Frontend
 
-- **HTML5** — semantic, accessible multi-page markup
-- **SASS/SCSS** — modular stylesheets compiled to compressed CSS
-- **JavaScript (ES6+)** — vanilla modules, no UI framework
+- **HTML5**: semantic, accessible multi-page markup
+- **SASS/SCSS**: modular stylesheets compiled to compressed CSS
+- **JavaScript (ES6+)**: vanilla modules, no UI framework
 
 ### Build & Tooling
 
-- **webpack 5** — bundling and development server
-- **sass** — stylesheet compilation (`build:css` / `watch:css`)
+- **webpack 5**: bundling and development server
+- **sass**: stylesheet compilation (`build:css` / `watch:css`)
 - **sharp** + **heic-convert** — image conversion and responsive WebP generation
-- **KSS** — living CSS style guide
-- **JSDoc** — JavaScript API documentation
+- **KSS**: living CSS style guide
+- **JSDoc**: JavaScript API documentation
 
 ### Backend & Hosting
 
-- **PHP** — `mail.php` handles contact form submissions
-- **GitHub Pages** — serves the site from the repository root
+- **PHP**: `mail.php` handles contact form submissions
+- **GitHub Pages**: serves the site from the repository root
 
----
-
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -135,9 +127,7 @@ node scripts/convert-heic.js     # convert HEIC source photos to a web format
 node scripts/convert-to-webp.js  # produce responsive WebP variants
 ```
 
----
-
-## 📁 Project Structure
+## Project Structure
 
 ```
 dawidolko.pl/
@@ -168,9 +158,7 @@ dawidolko.pl/
 └── 📖 README.md             # Project documentation
 ```
 
----
-
-## 🔍 SEO & Accessibility
+## SEO & Accessibility
 
 - Semantic landmark structure (`header`, `nav`, `main`, `footer`) with a skip link on every page
 - Descriptive `alt` text on content imagery and `aria-label` on icon-only controls
@@ -180,32 +168,28 @@ dawidolko.pl/
 - Google Search Console verification file included
 - Responsive WebP images with explicit dimensions to avoid layout shift
 
----
-
-## ♿ Accessibility
+## Accessibility
 
 An accessibility panel in the corner of every page changes text size, contrast, font and motion, and remembers the choice on the device. It sits on top of the markup and does not replace accessible markup.
 
----
+## Contact
 
-## 📫 Contact
+- **Website**: [dawidolko.pl](https://dawidolko.pl)
+- **LinkedIn**: [dawidolko](https://www.linkedin.com/in/dawidolko)
+- **Facebook**: [olkodawid](https://www.facebook.com/olkodawid/)
+- **Instagram**: [@dawid_olko](https://www.instagram.com/dawid_olko)
+- **YouTube**: [@dawid_olko](https://www.youtube.com/@dawid_olko)
 
-- **Website** — [dawidolko.pl](https://dawidolko.pl)
-- **LinkedIn** — [dawidolko](https://www.linkedin.com/in/dawidolko)
-- **Facebook** — [olkodawid](https://www.facebook.com/olkodawid/)
-- **Instagram** — [@dawid_olko](https://www.instagram.com/dawid_olko)
-- **YouTube** — [@dawid_olko](https://www.youtube.com/@dawid_olko)
+## Support
 
----
+If dawidolko.pl was useful to you, you can support further work through [GitHub Sponsors](https://github.com/sponsors/dawidolko) or [Buy Coffee](https://buycoffee.to/dawidolko).
 
-## 📄 License
+## License
 
-This project is open source and available under the [MIT License](LICENSE).
+[MIT](LICENSE) © [Dawid Olko](https://dawidolko.pl).
 
----
+## Author
 
-## 👨‍💻 Author
+**Dawid Olko**, Fullstack / AI Developer
 
-**Dawid Olko** · Fullstack / AI Developer
-
-[Portfolio](https://olkodawid.dawidolko.pl) · [CV](https://cv.dawidolko.pl) · [LinkedIn](https://www.linkedin.com/in/dawidolko/) · [GitHub](https://github.com/dawidolko)
+[Website](https://dawidolko.pl) · [Portfolio](https://olkodawid.dawidolko.pl) · [CV](https://cv.dawidolko.pl) · [LinkedIn](https://www.linkedin.com/in/dawidolko/) · [GitHub](https://github.com/dawidolko)
