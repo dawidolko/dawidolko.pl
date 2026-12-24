@@ -707,17 +707,17 @@
     "slug": "bodykit",
     "title": "BodyKit",
     "start": "Jun 2026",
-    "end": "Jul 2026",
-    "dateSource": "linkedin",
-    "kind": "Front-end web shop with static export",
-    "tagline": "A front-end shop for car body kits and styling parts",
-    "summary": "BodyKit Shop is a complete front-end store selling body modification parts: front splitters, spoilers, diffusers, wheels and carbon fibre components. There is no backend: the whole thing compiles to static HTML that can be hosted on GitHub Pages, any CDN, or behind nginx in a container.",
+    "end": "Dec 2026",
+    "dateSource": "git",
+    "kind": "Car parts shop with a configurator",
+    "tagline": "See the parts on the car before the cart",
+    "summary": "BodyKit is a demonstration shop where the parts go straight onto a drawn car. Eight car models, 16 parts, colours and finishes come together with a live price, and a set can go to the cart, to a link or to a picture. Every car has its own page, and six guides explain splitters, materials, spoilers, fitting, springs and wheel offset, with a calculator for the last one. English and Polish are both complete.",
     "shows": [
-      "Bilingual",
-      "Full catalog",
-      "Cart & checkout",
-      "Themes",
-      "Accessibility"
+      "A configurator with eight drawn cars and 16 parts",
+      "A set that becomes a cart, a link or a picture",
+      "A wheel offset calculator with a drawing",
+      "Guides and comparison tables for every kind of part",
+      "English and Polish, light and dark theme"
     ],
     "stack": [
       "Next.js",
@@ -727,7 +727,8 @@
     ],
     "live": "https://bodykit.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "metaDescription": "BodyKit is a demonstration car parts shop: put splitters, spoilers and wheels on a drawn car, see the price, count wheel offset and read the guides."
   },
   {
     "repo": "EzPace-Platform-NextJS",
@@ -928,27 +929,28 @@
     "slug": "devpulse",
     "title": "DevPulse",
     "start": "Jan 2026",
-    "end": "Feb 2026",
-    "dateSource": "linkedin",
-    "kind": "Developer blog as a React single-page app",
-    "tagline": "Modern Developer Tech Blog with React & TypeScript",
-    "summary": "DevPulse is a modern developer tech blog built as a single-page React application with TypeScript, Ant Design and Styled Components. It presents practical engineering articles across categories such as React, TypeScript, Node.js, DevOps, System Design, AI & ML, Web Performance and Career.",
+    "end": "Dec 2026",
+    "dateSource": "git",
+    "kind": "Developer blog written as static pages",
+    "tagline": "Every article has its own pulse",
+    "summary": "DevPulse is a blog for people who build with React, TypeScript and Node.js. Each article is drawn as a line from its own sections: a beat is a section, its height is the length, a dip is a code example. The line leads through the home page, shows how far you have read and works as contents. Pages are written as HTML during the build, so they can be read without a script, and code examples marked as checked are run by the tests.",
     "shows": [
-      "Blog Post Cards",
-      "Post Detail Pages",
-      "Category System",
-      "Separated Data Layer",
-      "Lazy-Loaded Routing"
+      "A pulse line drawn from the structure of every article",
+      "Search over titles, headings and full text, opened with a key",
+      "Eight topics, five reading paths and marks for read articles",
+      "Code examples that are type-checked and run by the tests",
+      "Static pages, an RSS feed, a light and a dark theme"
     ],
     "stack": [
       "React",
       "TypeScript",
-      "Ant Design",
-      "Styled Components"
+      "Vite",
+      "Node.js"
     ],
     "live": "https://devtechblog.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "metaDescription": "DevPulse is a developer blog about React, TypeScript and Node.js: static pages, full-text search, reading paths and code examples run by the tests."
   },
   {
     "repo": "MovieVault-Project-SpringBoot-React",
@@ -1211,52 +1213,54 @@
     "slug": "rent-app",
     "title": "Rent App",
     "start": "Apr 2025",
-    "end": "Apr 2025",
-    "dateSource": "linkedin",
-    "kind": "Vue property search page",
-    "tagline": "Filters that show their work",
-    "summary": "Rent App is the search page of a property developer's site: a list of flats with a filter panel above it. Floor, area and price are range sliders; project, finishing standard and completion deadline are dropdowns. Whatever is active appears as a labelled chip with its own clear button, so the list never quietly hides results behind a filter you forgot you set.",
+    "end": "Dec 2026",
+    "dateSource": "git",
+    "kind": "Flat finder on an interactive building",
+    "tagline": "Lift a floor off and choose a flat",
+    "summary": "Rent App lets a visitor choose a flat on the building itself. Pick a floor and the ones above it lift off, pick a flat and see its plan, price and state. The house can be turned, and light and shadow follow the hour and the season. Around it there is a list with filters, a comparison of three plans at one scale, a mortgage calculator with a repayment schedule and four guides in Polish and English. The building and the prices are invented, and every page says so.",
     "shows": [
-      "Active filters are visible and individually clearable",
-      "Three range sliders, not six number fields",
-      "A panel that expands",
-      "Flats as cards",
-      "An icon set as files, not a font"
+      "A building whose floors lift off to show the flats",
+      "Plans, areas, sun and prices from one set of data",
+      "Filters kept in the address, saved flats and a comparison",
+      "A mortgage calculator with a schedule for every year",
+      "Four guides in Polish and English with named sources"
     ],
     "stack": [
       "Vue.js",
-      "Vite",
-      "noUiSlider"
+      "TypeScript",
+      "Vite"
     ],
     "live": "https://rent.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "metaDescription": "Rent App: choose a flat on an interactive building, see its plan and the hours of sun, compare flats and count a mortgage. A demonstration in Vue."
   },
   {
     "repo": "Kebab-Project-React",
     "slug": "kebab",
     "title": "Kebab",
     "start": "Mar 2025",
-    "end": "Mar 2025",
-    "dateSource": "linkedin",
-    "kind": "React restaurant ordering page",
-    "tagline": "The cart is in one place",
-    "summary": "Kebab is an ordering page for a kebab restaurant: the menu, a sidebar cart and a checkout preview. The cart lives in a React context with a reducer, because three separate parts of the tree need it at once: the add buttons on each product, the counter in the navbar and the panel that lists what you picked. Passing it down as props would have meant threading state through every layer between them.",
+    "end": "Dec 2026",
+    "dateSource": "git",
+    "kind": "Kebab builder and restaurant page",
+    "tagline": "Build it layer by layer",
+    "summary": "Kebab House opens with a kebab that the visitor puts together from bread, fillings, vegetables, sauces and a size. It can be taken apart with a name on every layer, shared as a link or saved as a picture, and the price follows the menu. There is also a menu with six dishes, a calculator for a party, four guides and an order that ends in a receipt. Every dish is drawn in code, and nothing is sent or paid.",
     "shows": [
-      "One cart, three consumers",
-      "Quantities keyed by product name",
-      "A sidebar, not a separate page",
-      "Menu driven by data",
-      "Styled with styled-components"
+      "A kebab that builds and takes apart layer by layer",
+      "A price counted from the menu, with half and half fillings",
+      "A party calculator that also gives amounts for cooking at home",
+      "Every dish drawn in code, without a single stock photo",
+      "A cart that ends in a printable receipt"
     ],
     "stack": [
       "React",
-      "React Router",
-      "styled-components"
+      "JavaScript",
+      "CSS"
     ],
     "live": "https://kebab.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "metaDescription": "Kebab House: build a kebab layer by layer, take it apart, share it, and count how much a party needs. A demonstration restaurant page in React."
   },
   {
     "repo": "Shop-Vue-Firestore-Demo",

@@ -38,7 +38,7 @@
 - [CVForge](https://dawidolko.pl/projects/cvforge/): CV builder that runs in the browser, Aug 2026 – Dec 2026. Write on the sheet, print what you see.
 - [ReelCut](https://dawidolko.pl/projects/reelcut/): Video editor that runs in the browser, Aug 2026 – Dec 2026. Cut the film by its words.
 - [NeoBank](https://dawidolko.pl/projects/neobank/): Full-stack retail banking system, Jul 2026 – Aug 2026. Fullstack Retail Banking Platform.
-- [BodyKit](https://dawidolko.pl/projects/bodykit/): Front-end web shop with static export, Jun 2026 – Jul 2026. A front-end shop for car body kits and styling parts.
+- [BodyKit](https://dawidolko.pl/projects/bodykit/): Car parts shop with a configurator, Jun 2026 – Dec 2026. See the parts on the car before the cart.
 - [EzPace](https://dawidolko.pl/projects/ezpace/): Running coach product site, Jun 2026 – Jul 2026. A plan counted back from the race date, not bolted onto it.
 - [EzScout](https://dawidolko.pl/projects/ezscout/): Football scouting product site, Jun 2026 – Jul 2026. A report that says whether he is worth buying.
 - [Airline Passenger Satisfaction](https://dawidolko.pl/projects/airline-passenger-satisfaction/): Machine learning classifier, May 2026 – Jun 2026. Multiclass flight-class prediction with a PyTorch MLP built from scratch.
@@ -46,7 +46,7 @@
 - [Wine Quality Classification](https://dawidolko.pl/projects/wine-quality-classification/): Machine learning study, Apr 2026 – May 2026. Multiclass wine quality classification with leakage-free scikit-learn pipelines.
 - [BitRecruit](https://dawidolko.pl/projects/bitrecruit/): IT job board built around your skills, Feb 2026 – Dec 2026. Pick what you work with, the offers sort themselves.
 - [CinemaReserve](https://dawidolko.pl/projects/cinemareserve/): Full-stack cinema booking application, Jan 2026 – Feb 2026. Full-Stack Cinema Seat Reservation Platform.
-- [DevPulse](https://dawidolko.pl/projects/devpulse/): Developer blog as a React single-page app, Jan 2026 – Feb 2026. Modern Developer Tech Blog with React & TypeScript.
+- [DevPulse](https://dawidolko.pl/projects/devpulse/): Developer blog written as static pages, Jan 2026 – Dec 2026. Every article has its own pulse.
 - [MovieVault](https://dawidolko.pl/projects/movievault/): Full-stack movie review platform, Jan 2026 – Feb 2026. Full-Stack Movie Review Platform.
 - [SmartRecommender](https://dawidolko.pl/projects/smartrecommender/): Full-stack e-commerce recommendation platform, Dec 2024 – Feb 2026. Full-Stack Product Recommendation Platform.
 - [HirudoZdrowie](https://dawidolko.pl/projects/hirudozdrowie/): Clinic information website, Jan 2026 – Feb 2026. A clinic site that answers before it sells.
@@ -56,8 +56,8 @@
 - [TaskApp](https://dawidolko.pl/projects/taskapp/): JavaFX desktop application, Mar 2025 – Jun 2025. Four roles, four applications.
 - [DataFusion](https://dawidolko.pl/projects/datafusion/): Python desktop application for data preparation, Mar 2025 – May 2025. A CSV workbench that runs on the desktop.
 - [FrameVision](https://dawidolko.pl/projects/framevision/): Single-page studio website, May 2025. One page, five sections, no framework.
-- [Rent App](https://dawidolko.pl/projects/rent-app/): Vue property search page, Apr 2025. Filters that show their work.
-- [Kebab](https://dawidolko.pl/projects/kebab/): React restaurant ordering page, Mar 2025. The cart is in one place.
+- [Rent App](https://dawidolko.pl/projects/rent-app/): Flat finder on an interactive building, Apr 2025 – Dec 2026. Lift a floor off and choose a flat.
+- [Kebab](https://dawidolko.pl/projects/kebab/): Kebab builder and restaurant page, Mar 2025 – Dec 2026. Build it layer by layer.
 - [Shop](https://dawidolko.pl/projects/shop/): Serverless Vue and Firestore shop, Mar 2025. The same shop, without a backend.
 - [Employee Directory](https://dawidolko.pl/projects/employee-directory/): Laravel data browser, Feb 2025. 300 000 employees, one query at a time.
 - [Layout Simple](https://dawidolko.pl/projects/layout-simple/): Vue landing page built from components, Feb 2025. Content lives in files, not in templates.
