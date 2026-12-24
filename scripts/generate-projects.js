@@ -1,12 +1,13 @@
 /*
  * Builds everything on the site that comes from data/projects.json: a static
  * detail page per project, the cards and tooltips on the listing pages,
- * sitemap.xml, llms.txt, one social image per project and data/media.json,
+ * sitemap.xml, llms.txt and data/media.json,
  * which olkodawid.dawidolko.pl reads to show the same screenshots.
  *
  * Media is discovered, never listed by hand: whatever sits in
  * src/assets/img/work/<slug>/ when this runs ends up on the page. Rerun it
- * after adding files. sharp is optional and only needed for images:
+ * after adding files. The pictures for sharing come from
+ * scripts/share-pictures.mjs. sharp is optional and only needed for posters:
  *
  *   npm install --no-save sharp
  *   node scripts/generate-projects.js
@@ -565,35 +566,6 @@ ${list}
 `;
 }
 
-function wrap(text, limit) {
-  const lines = [""];
-  for (const word of text.split(" ")) {
-    if (`${lines[lines.length - 1]} ${word}`.trim().length > limit) lines.push(word);
-    else lines[lines.length - 1] = `${lines[lines.length - 1]} ${word}`.trim();
-  }
-  return lines;
-}
-
-async function socialImage(sharp, p, media) {
-  const size = p.title.length <= 16 ? 92 : p.title.length <= 26 ? 68 : 54;
-  const kind = wrap(p.kind, 52);
-  const text = [
-    `<text x="72" y="${392 - (kind.length - 1) * 38}" font-size="${size}" font-weight="700" fill="#ffffff">${esc(p.title)}</text>`,
-    ...kind.map((line, i) => `<text x="72" y="${460 - (kind.length - 1 - i) * 38}" font-size="32" fill="#e8e8e8">${esc(line)}</text>`),
-    `<text x="72" y="526" font-size="26" fill="#d9a0f2">${esc(dateRange(p))}</text>`,
-    `<text x="1128" y="568" font-size="26" fill="#bdbdbd" text-anchor="end">dawidolko.pl</text>`,
-  ].join("");
-  const overlay = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" font-family="Open Sans, Helvetica, Arial, sans-serif">
-    <defs><linearGradient id="fade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d0d" stop-opacity="0.72"/><stop offset="1" stop-color="#1a0322" stop-opacity="0.96"/></linearGradient></defs>
-    <rect width="1200" height="630" fill="url(#fade)"/><rect x="0" y="0" width="12" height="630" fill="#ba00e9"/>${text}</svg>`);
-  const shot = media.gallery.find((m) => !m.file.startsWith("mobile"));
-  const base = shot ? sharp(file(shot.url.slice(1))).resize(1200, 630, { fit: "cover", position: "top" }) : sharp({ create: { width: 1200, height: 630, channels: 3, background: "#0d0d0d" } }).png();
-  const out = await sharp(await base.composite([{ input: overlay }]).png().toBuffer()).jpeg({ quality: 78, mozjpeg: true }).toBuffer();
-  fs.mkdirSync(file(OG_DIR), { recursive: true });
-  const target = file(`${OG_DIR}/${p.slug}.jpg`);
-  if (!fs.existsSync(target) || !fs.readFileSync(target).equals(out)) fs.writeFileSync(target, out);
-}
-
 async function videoPosters(sharp) {
   const posters = {};
   for (const p of projects) {
@@ -650,7 +622,7 @@ async function main() {
   try {
     sharp = require("sharp");
   } catch {
-    console.warn("sharp is not installed: social images and video posters stay as they are.");
+    console.warn("sharp is not installed: video posters stay as they are.");
   }
   audit(projects.map((p) => ({ slug: p.slug, title: pageTitle(p), description: pageDescription(p) })));
 
@@ -672,7 +644,6 @@ async function main() {
   const changed = new Set();
   for (const [index, p] of projects.entries()) {
     const media = listMedia(p.slug);
-    if (sharp) await socialImage(sharp, p, media);
     const ogRel = exists(`${OG_DIR}/${p.slug}.jpg`) ? `${OG_DIR}/${p.slug}.jpg` : DEFAULT_OG;
     const html = renderPage(p, index, shell, media, posters, `${SITE}/${ogRel}`);
     if (writeIfChanged(`projects/${p.slug}/index.html`, html)) changed.add(p.slug);

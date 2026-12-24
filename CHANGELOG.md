@@ -4,6 +4,9 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+- The picture shown when a project page is shared is clear: the name on a solid ground and the screenshot beside it, drawn by `scripts/share-pictures.mjs`.
+- New screenshots of CVForge, EzScout, EzPace and NeoBank.
+
 ## 3.1 (2026-12-07)
 
 dawidolko.pl becomes an installable app with support links, gets sharper titles, breadcrumbs and a prerendered blog, and adds pages for the newest projects.

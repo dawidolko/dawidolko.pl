@@ -768,7 +768,7 @@
     "summary": "EzScout is a product site for a football scouting service: packages, process, results and an enquiry form. The premise is deliberately narrow: data collected by hand, minute by minute, and conclusions written by the person who did the watching. Every section on the page exists to support that one claim.",
     "shows": [
       "Four packages",
-      "A sample report card in the hero",
+      "A sample report with the numbers it rests on",
       "Honest results section",
       "CSS-only FAQ",
       "Form that admits what it is"
