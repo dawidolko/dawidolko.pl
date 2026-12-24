@@ -654,24 +654,25 @@
     "end": "Sep 2026",
     "dateSource": "linkedin",
     "kind": "Video editor that runs in the browser",
-    "tagline": "The footage never leaves the tab",
-    "summary": "ReelCut is a video editor that runs inside a browser tab. Load a clip from disk, split it on the timeline, switch off the parts you do not want, crop it to the shape the platform wants, correct picture and sound, and render a finished file you can download straight away.",
+    "tagline": "Cut the film by its words",
+    "summary": "ReelCut is a video editor that runs inside a browser tab. Delete a word in the transcript and the picture and sound go with it, or press once to tidy the speech, level the sound, frame it for a phone and add captions. Everything lands on a real timeline with tracks, keyframes and transitions, and the footage never leaves the device.",
     "shows": [
-      "Several clips on one timeline",
-      "Delete, not just disable",
-      "Nothing is uploaded",
-      "Non-destructive cutting",
-      "A render that actually produces a file"
+      "Editing by text: hesitations, repeats and pauses marked in Polish and English",
+      "One press from a raw recording to a vertical clip",
+      "Clips picked from a long recording, each with its reasons",
+      "Eighteen caption styles, green screen, colour wheels and noise reduction",
+      "Export to MP4, WebM, GIF and sound files on your own device"
     ],
     "stack": [
       "Next.js",
       "React",
       "TypeScript",
-      "Tailwind CSS"
+      "WebCodecs"
     ],
     "live": "https://reelcut.dawidolko.pl",
     "video": "",
-    "private": false
+    "private": false,
+    "metaDescription": "ReelCut is a free online video editor: cut by the transcript, tidy speech, add captions and export MP4 in the browser, with nothing uploaded."
   },
   {
     "repo": "NeoBank-Platform-Nuxt",
