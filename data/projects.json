@@ -707,17 +707,17 @@
     "slug": "bodykit",
     "title": "BodyKit",
     "start": "Jun 2026",
-    "end": "Dec 2026",
-    "dateSource": "git",
-    "kind": "Car parts shop with a configurator",
-    "tagline": "See the parts on the car before the cart",
-    "summary": "BodyKit is a demonstration shop where the parts go straight onto a drawn car. Eight car models, 16 parts, colours and finishes come together with a live price, and a set can go to the cart, to a link or to a picture. Every car has its own page, and six guides explain splitters, materials, spoilers, fitting, springs and wheel offset, with a calculator for the last one. English and Polish are both complete.",
+    "end": "Jul 2026",
+    "dateSource": "linkedin",
+    "kind": "Front-end web shop with static export",
+    "tagline": "A front-end shop for car body kits and styling parts",
+    "summary": "BodyKit Shop is a complete front-end store selling body modification parts: front splitters, spoilers, diffusers, wheels and carbon fibre components. There is no backend: the whole thing compiles to static HTML that can be hosted on GitHub Pages, any CDN, or behind nginx in a container.",
     "shows": [
-      "A configurator with eight drawn cars and 16 parts",
-      "A set that becomes a cart, a link or a picture",
-      "A wheel offset calculator with a drawing",
-      "Guides and comparison tables for every kind of part",
-      "English and Polish, light and dark theme"
+      "Bilingual",
+      "Full catalog",
+      "Cart & checkout",
+      "Themes",
+      "Accessibility"
     ],
     "stack": [
       "Next.js",
@@ -727,8 +727,7 @@
     ],
     "live": "https://bodykit.dawidolko.pl",
     "video": "",
-    "private": false,
-    "metaDescription": "BodyKit is a demonstration car parts shop: put splitters, spoilers and wheels on a drawn car, see the price, count wheel offset and read the guides."
+    "private": false
   },
   {
     "repo": "EzPace-Platform-NextJS",
@@ -873,27 +872,28 @@
     "slug": "bitrecruit",
     "title": "BitRecruit",
     "start": "Feb 2026",
-    "end": "Dec 2026",
-    "dateSource": "git",
-    "kind": "IT job board built around your skills",
-    "tagline": "Pick what you work with, the offers sort themselves",
-    "summary": "BitRecruit is a job board that starts with the visitor. You mark the skills you have, and the offers move between three columns: you have it all, one skill away, two skills away. There is a list with search and a preview, a comparison of two offers, a calculator of B2B against an employment contract for 2026, a board for your own applications, and pages about technologies, roles and interviews in Polish and English. The offers and companies are invented, the tools work, and everything you enter stays in the browser.",
+    "end": "Mar 2026",
+    "dateSource": "linkedin",
+    "kind": "IT job board front end",
+    "tagline": "IT Career Platform",
+    "summary": "BitRecruit is a modern IT job board platform built with Next.js 13, React 18, Mantine UI and Tailwind CSS. It ships with built-in mock data (48 realistic job offers generated at build time), so the whole application runs client-side with no server required.",
     "shows": [
-      "A living board that sorts offers by your skills",
-      "Search with suggestions, filters with counts and a preview",
-      "B2B against employment, counted for 2026",
-      "An application tracker with drag and keyboard moves",
-      "No interface library, only Next.js and React"
+      "Filter offers",
+      "Pagination",
+      "Sorting",
+      "Grid / List view",
+      "Salary display"
     ],
     "stack": [
       "Next.js",
       "React",
-      "TypeScript"
+      "TypeScript",
+      "Mantine",
+      "Tailwind CSS"
     ],
     "live": "https://bitrecruit.dawidolko.pl",
     "video": "",
-    "private": false,
-    "metaDescription": "BitRecruit: a demo IT job board that sorts offers by your skills, compares two of them, counts B2B against employment and tracks applications."
+    "private": false
   },
   {
     "repo": "CinemaReserve-Project-Node-Angular",
@@ -929,28 +929,27 @@
     "slug": "devpulse",
     "title": "DevPulse",
     "start": "Jan 2026",
-    "end": "Dec 2026",
-    "dateSource": "git",
-    "kind": "Developer blog written as static pages",
-    "tagline": "Every article has its own pulse",
-    "summary": "DevPulse is a blog for people who build with React, TypeScript and Node.js. Each article is drawn as a line from its own sections: a beat is a section, its height is the length, a dip is a code example. The line leads through the home page, shows how far you have read and works as contents. Pages are written as HTML during the build, so they can be read without a script, and code examples marked as checked are run by the tests.",
+    "end": "Feb 2026",
+    "dateSource": "linkedin",
+    "kind": "Developer blog as a React single-page app",
+    "tagline": "Modern Developer Tech Blog with React & TypeScript",
+    "summary": "DevPulse is a modern developer tech blog built as a single-page React application with TypeScript, Ant Design and Styled Components. It presents practical engineering articles across categories such as React, TypeScript, Node.js, DevOps, System Design, AI & ML, Web Performance and Career.",
     "shows": [
-      "A pulse line drawn from the structure of every article",
-      "Search over titles, headings and full text, opened with a key",
-      "Eight topics, five reading paths and marks for read articles",
-      "Code examples that are type-checked and run by the tests",
-      "Static pages, an RSS feed, a light and a dark theme"
+      "Blog Post Cards",
+      "Post Detail Pages",
+      "Category System",
+      "Separated Data Layer",
+      "Lazy-Loaded Routing"
     ],
     "stack": [
       "React",
       "TypeScript",
-      "Vite",
-      "Node.js"
+      "Ant Design",
+      "Styled Components"
     ],
     "live": "https://devtechblog.dawidolko.pl",
     "video": "",
-    "private": false,
-    "metaDescription": "DevPulse is a developer blog about React, TypeScript and Node.js: static pages, full-text search, reading paths and code examples run by the tests."
+    "private": false
   },
   {
     "repo": "MovieVault-Project-SpringBoot-React",
@@ -1240,27 +1239,26 @@
     "slug": "kebab",
     "title": "Kebab",
     "start": "Mar 2025",
-    "end": "Dec 2026",
-    "dateSource": "git",
-    "kind": "Kebab builder and restaurant page",
-    "tagline": "Build it layer by layer",
-    "summary": "Kebab House opens with a kebab that the visitor puts together from bread, fillings, vegetables, sauces and a size. It can be taken apart with a name on every layer, shared as a link or saved as a picture, and the price follows the menu. There is also a menu with six dishes, a calculator for a party, four guides and an order that ends in a receipt. Every dish is drawn in code, and nothing is sent or paid.",
+    "end": "Mar 2025",
+    "dateSource": "linkedin",
+    "kind": "React restaurant ordering page",
+    "tagline": "The cart is in one place",
+    "summary": "Kebab is an ordering page for a kebab restaurant: the menu, a sidebar cart and a checkout preview. The cart lives in a React context with a reducer, because three separate parts of the tree need it at once: the add buttons on each product, the counter in the navbar and the panel that lists what you picked. Passing it down as props would have meant threading state through every layer between them.",
     "shows": [
-      "A kebab that builds and takes apart layer by layer",
-      "A price counted from the menu, with half and half fillings",
-      "A party calculator that also gives amounts for cooking at home",
-      "Every dish drawn in code, without a single stock photo",
-      "A cart that ends in a printable receipt"
+      "One cart, three consumers",
+      "Quantities keyed by product name",
+      "A sidebar, not a separate page",
+      "Menu driven by data",
+      "Styled with styled-components"
     ],
     "stack": [
       "React",
-      "JavaScript",
-      "CSS"
+      "React Router",
+      "styled-components"
     ],
     "live": "https://kebab.dawidolko.pl",
     "video": "",
-    "private": false,
-    "metaDescription": "Kebab House: build a kebab layer by layer, take it apart, share it, and count how much a party needs. A demonstration restaurant page in React."
+    "private": false
   },
   {
     "repo": "Shop-Vue-Firestore-Demo",
