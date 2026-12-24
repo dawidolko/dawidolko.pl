@@ -192,7 +192,7 @@
         "height": 1342
       }
     ],
-    "demo": false,
+    "demo": true,
     "still": "/src/assets/img/work/obwodnik/poster.webp",
     "videoPoster": ""
   },

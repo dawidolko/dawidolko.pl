@@ -291,16 +291,16 @@
     "start": "Dec 2026",
     "end": "Dec 2026",
     "dateSource": "git",
-    "kind": "Electric circuits you wire in the browser",
-    "tagline": "Wire home circuits on the screen and see what happens",
-    "summary": "Obwodnik is a bilingual learning site about home electrics, made by someone who finished a technical school for electricians. Every one of its 35 parts is a 3D model to turn, with each terminal named and photographs of the real device beside it. You take the parts from a palette, join them with wires in the Polish cable colours and switch the power on: the simulation works out voltages, currents, breakers, residual-current devices, relays, timers and motors, and explains in words what is wrong. The same circuit can be read as a picture of the devices or as a diagram. Eighteen guided tasks check your wiring and give hints, and around them stand eight chapters, an atlas of symbols, six calculators with their working, a glossary and a page of sources. The bench works with a mouse, touch or only a keyboard, circuits are saved in the browser and shared by a link, and the site installs as a PWA that opens offline.",
-    "metaDescription": "Obwodnik: turn 35 electrical parts in 3D, see what goes into each terminal, then wire home circuits in the browser and read what is wrong. 18 tasks.",
+    "kind": "Home electrics to plan, wire and measure",
+    "tagline": "Plan the wiring of a flat, switch the power on and see what happens",
+    "summary": "Obwodnik is a bilingual learning site about home electrics, made by someone who finished a technical school for electricians. You draw a flat, place sockets and lamps, divide them into circuits, and the site draws the consumer unit in 3D, the single-line diagram and the papers, then lets you look for a hidden fault. On the bench you join 38 parts with wires in the Polish cable colours, and a simulation works out voltages, currents, breakers, residual-current devices, relays, timers and motors and explains in words what is wrong. There are 69 tasks on eleven paths, a virtual meter with a report, practice sheets for the ELE.02 exam, thirteen chapters, six guides, an atlas with a 3D model and both symbols of every part, and calculators with their working. Technical remarks by an electrician are worked into the site. It works with a mouse, touch or only a keyboard, keeps everything in the browser and opens offline.",
+    "metaDescription": "Obwodnik: plan the wiring of a flat, join 38 parts on a bench, measure faults and practise 69 tasks and the ELE.02 exam in the browser.",
     "shows": [
-      "35 parts in 3D with named terminals",
+      "A flat planned from walls to consumer unit",
       "A circuit simulation written from scratch",
-      "18 guided tasks with hints",
-      "The same circuit as a picture and a diagram",
-      "PWA that opens offline"
+      "69 tasks on eleven paths",
+      "Virtual meter and ELE.02 practice",
+      "38 parts in 3D with named terminals"
     ],
     "stack": [
       "Astro",
