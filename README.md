@@ -123,7 +123,7 @@ npm run generate:projects
 ### 6. Regenerate Responsive Images (optional)
 
 ```bash
-node scripts/share-pictures.mjs   # draw the picture shown when a project page is shared
+node scripts/share-pictures.mjs   # list the pictures of shared links; the header says how to draw them
 node scripts/convert-heic.js     # convert HEIC source photos to a web format
 node scripts/convert-to-webp.js  # produce responsive WebP variants
 ```

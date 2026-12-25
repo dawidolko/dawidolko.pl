@@ -320,7 +320,7 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <meta property="og:image" content="${ogImage}" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="${esc(`${p.title} project by Dawid Olko`)}" />
+    <meta property="og:image:alt" content="${esc(`${p.title} above a band with the name of the project and dawidolko.pl`)}" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:site_name" content="Dawid Olko Portfolio" />
     <meta name="twitter:card" content="summary_large_image" />
