@@ -4,8 +4,18 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+## 3.2 (2026-12-25)
+
+The site gets one design system, a Skribly entry in the menu and pictures of the applications as they look today.
+
 - The picture shown when a project page is shared is clear: the name on a solid ground and the screenshot beside it, drawn by `scripts/share-pictures.mjs`.
 - New screenshots of CVForge, EzScout, EzPace, NeoBank and ReelCut.
+- One design system for every page: the same buttons, sections and spacing, with samples on the styleguide page.
+- Blog, CV, My station and Skribly open from the menu with an animation of their own.
+- The gallery is light and has a real photo viewer.
+- Project cards grow smoothly under the pointer, and a card opens with its picture and demo.
+- New project pages: Obwodnik and Kamionka. New texts, screenshots and demos of CVForge, ReelCut, BitRecruit, DevPulse, Rent App, Kebab, BodyKit and FrameVision.
+- The support button hides while the accessibility panel is open, so the two no longer stand on each other.
 
 ## 3.1 (2026-12-07)
 
