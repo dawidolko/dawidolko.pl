@@ -1130,28 +1130,33 @@
   "movievault": {
     "gallery": [
       {
-        "file": "shot-1.webp",
-        "width": 1280,
-        "height": 800
+        "file": "desktop-1.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-2.webp",
-        "width": 1280,
-        "height": 800
+        "file": "desktop-2.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-3.webp",
-        "width": 1280,
-        "height": 800
+        "file": "desktop-3.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-4.webp",
-        "width": 1280,
-        "height": 800
+        "file": "desktop-4.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
       }
     ],
     "demo": false,
-    "still": "/src/assets/img/work/movievault/shot-1.webp",
+    "still": "/src/assets/img/work/movievault/desktop-1.webp",
     "videoPoster": "/src/assets/img/video/ooIoa_PGRzk.webp"
   },
   "smartrecommender": {
@@ -1433,28 +1438,33 @@
   "employee-directory": {
     "gallery": [
       {
-        "file": "shot-1.webp",
-        "width": 1280,
-        "height": 697
+        "file": "desktop-1.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-2.webp",
-        "width": 1280,
-        "height": 710
+        "file": "desktop-2.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-3.webp",
-        "width": 1280,
-        "height": 593
+        "file": "desktop-3.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-4.webp",
-        "width": 1280,
-        "height": 637
+        "file": "desktop-4.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
       }
     ],
     "demo": false,
-    "still": "/src/assets/img/work/employee-directory/shot-1.webp",
+    "still": "/src/assets/img/work/employee-directory/desktop-1.webp",
     "videoPoster": "/src/assets/img/video/IrXowM1RJ0U.webp"
   },
   "layout-simple": {
@@ -1493,33 +1503,33 @@
   "weather-app": {
     "gallery": [
       {
-        "file": "shot-1.webp",
-        "width": 1280,
-        "height": 702
+        "file": "desktop-1.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-2.webp",
-        "width": 1280,
-        "height": 695
+        "file": "desktop-2.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-3.webp",
-        "width": 1280,
-        "height": 690
+        "file": "desktop-3.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-4.webp",
-        "width": 1280,
-        "height": 703
+        "file": "desktop-4.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-5.webp",
-        "width": 1280,
-        "height": 697
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
       }
     ],
     "demo": false,
-    "still": "/src/assets/img/work/weather-app/shot-1.webp",
+    "still": "/src/assets/img/work/weather-app/desktop-1.webp",
     "videoPoster": ""
   },
   "wifidirect-file-transfer": {

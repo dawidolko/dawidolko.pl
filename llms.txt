@@ -70,7 +70,7 @@
 - [BitRecruit](https://dawidolko.pl/projects/bitrecruit/): IT job board front end, Feb 2026 – Mar 2026. IT Career Platform.
 - [CinemaReserve](https://dawidolko.pl/projects/cinemareserve/): Full-stack cinema booking application, Jan 2026 – Feb 2026. Full-Stack Cinema Seat Reservation Platform.
 - [DevPulse](https://dawidolko.pl/projects/devpulse/): Developer blog as a React single-page app, Jan 2026 – Feb 2026. Modern Developer Tech Blog with React & TypeScript.
-- [MovieVault](https://dawidolko.pl/projects/movievault/): Full-stack movie review platform, Jan 2026 – Feb 2026. Full-Stack Movie Review Platform.
+- [MovieVault](https://dawidolko.pl/projects/movievault/): Full-stack movie review platform, Jan 2026 – Feb 2026. Every movie gets two scores.
 - [SmartRecommender](https://dawidolko.pl/projects/smartrecommender/): Full-stack e-commerce recommendation platform, Dec 2024 – Feb 2026. Full-Stack Product Recommendation Platform.
 - [HirudoZdrowie](https://dawidolko.pl/projects/hirudozdrowie/): Clinic information website, Jan 2026 – Feb 2026. A clinic site that answers before it sells.
 - [WorkStation](https://dawidolko.pl/projects/workstation/): Interactive hardware setup showcase, Apr 2025 – Jan 2026. Interactive Gaming & Work Setup Showcase with Vue 3 + TypeScript.

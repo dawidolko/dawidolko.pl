@@ -6,14 +6,14 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>Weather App - Full-stack Laravel and React weather app</title>
-    <meta name="description" content="Weather App shows the current weather for Polish cities and keeps every reading it fetches. Read what it does and how it was built." />
+    <meta name="description" content="Weather App shows the weather of any city now and hour by hour for a week: temperature, rain, wind, sunrise and sunset. See how it was built." />
     <meta name="author" content="Dawid Olko" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://dawidolko.pl/projects/weather-app/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://dawidolko.pl/projects/weather-app/" />
     <meta property="og:title" content="Weather App - Full-stack Laravel and React weather app" />
-    <meta property="og:description" content="Weather App shows the current weather for Polish cities and keeps every reading it fetches. Read what it does and how it was built." />
+    <meta property="og:description" content="Weather App shows the weather of any city now and hour by hour for a week: temperature, rain, wind, sunrise and sunset. See how it was built." />
     <meta property="og:image" content="https://dawidolko.pl/src/assets/img/og/weather-app.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -22,7 +22,7 @@
     <meta property="og:site_name" content="Dawid Olko Portfolio" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Weather App - Full-stack Laravel and React weather app" />
-    <meta name="twitter:description" content="Weather App shows the current weather for Polish cities and keeps every reading it fetches. Read what it does and how it was built." />
+    <meta name="twitter:description" content="Weather App shows the weather of any city now and hour by hour for a week: temperature, rain, wind, sunrise and sunset. See how it was built." />
     <meta name="twitter:image" content="https://dawidolko.pl/src/assets/img/og/weather-app.jpg" />
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
@@ -30,7 +30,7 @@
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","@id":"https://dawidolko.pl/projects/weather-app/#project","name":"Weather App","headline":"Weather that remembers","description":"Weather App shows the current weather for Polish cities and keeps every reading it fetches. Read what it does and how it was built.","url":"https://dawidolko.pl/projects/weather-app/","image":"https://dawidolko.pl/src/assets/img/og/weather-app.jpg","author":{"@type":"Person","name":"Dawid Olko","url":"https://dawidolko.pl/"},"dateCreated":"2025-01","dateModified":"2025-01","keywords":"Laravel, PHP, React, Vite, Sass, MySQL","inLanguage":"en","sameAs":["https://weather.dawidolko.pl","https://github.com/dawidolko/Weather-App-Laravel-React"]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","@id":"https://dawidolko.pl/projects/weather-app/#project","name":"Weather App","headline":"Weather that remembers","description":"Weather App shows the weather of any city now and hour by hour for a week: temperature, rain, wind, sunrise and sunset. See how it was built.","url":"https://dawidolko.pl/projects/weather-app/","image":"https://dawidolko.pl/src/assets/img/og/weather-app.jpg","author":{"@type":"Person","name":"Dawid Olko","url":"https://dawidolko.pl/"},"dateCreated":"2025-01","dateModified":"2025-01","keywords":"Laravel, PHP, React, Vite, Sass, MySQL","inLanguage":"en","sameAs":["https://weather.dawidolko.pl","https://github.com/dawidolko/Weather-App-Laravel-React"]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dawidolko.pl/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://dawidolko.pl/projects"},{"@type":"ListItem","position":3,"name":"Weather App","item":"https://dawidolko.pl/projects/weather-app/"}]}</script>
     <script src="/a11y/a11y-panel.js" data-accent="#9b00c2" defer></script>
     <link rel="manifest" href="/site.webmanifest" />
@@ -111,16 +111,17 @@
     <main id="main-content" class="project__inner" tabindex="-1">
       <section class="project__section" aria-labelledby="about-heading">
         <h2 class="project__heading" id="about-heading">About the project</h2>
-        <p class="project__text">Weather App shows the current weather for Polish cities and keeps every reading it fetches. A logged-in user builds their own list of cities; the backend asks OpenWeatherMap for the conditions, writes the answer into the database and serves the history back, so each city has a chart of where the temperature has actually been, not just where it is right now.</p>
+        <p class="project__text">Weather App shows the weather of any city now and hour by hour for a week: temperature, rain, wind, sunrise and sunset. It opens with the city of your time zone, and a saved city keeps its readings, so you can look back at where the temperature has actually been.</p>
+        <p class="project__text">A Laravel API asks Open-Meteo or OpenWeather, keeps the answers and counts every request; a React front end draws them.</p>
       </section>
       <section class="project__section" aria-labelledby="shows-heading">
         <h2 class="project__heading" id="shows-heading">What it demonstrates</h2>
         <ul class="project__shows">
+          <li>A week, hour by hour, as a chart and as a table</li>
           <li>Readings are kept, not discarded</li>
           <li>Your own list of cities</li>
-          <li>Search any city in the world</li>
-          <li>A five-day forecast beside the current reading</li>
-          <li>Token authentication</li>
+          <li>Celsius or Fahrenheit, light or dark</li>
+          <li>A daily budget for the weather service</li>
         </ul>
       </section>
       <section class="project__section" aria-labelledby="stack-heading">
@@ -138,28 +139,28 @@
         <h2 class="project__heading" id="gallery-heading">Screenshots</h2>
         <ul class="gallery">
           <li>
-            <a class="gallery__link" href="/src/assets/img/work/weather-app/shot-1.webp" data-index="0">
-              <img src="/src/assets/img/work/weather-app/shot-1.webp" alt="Weather App, screenshot 1" width="1280" height="702" loading="lazy" decoding="async" />
+            <a class="gallery__link" href="/src/assets/img/work/weather-app/desktop-1.webp" data-index="0">
+              <img src="/src/assets/img/work/weather-app/desktop-1.webp" alt="Weather App, desktop view 1" width="1600" height="1000" loading="lazy" decoding="async" />
             </a>
           </li>
           <li>
-            <a class="gallery__link" href="/src/assets/img/work/weather-app/shot-2.webp" data-index="1">
-              <img src="/src/assets/img/work/weather-app/shot-2.webp" alt="Weather App, screenshot 2" width="1280" height="695" loading="lazy" decoding="async" />
+            <a class="gallery__link" href="/src/assets/img/work/weather-app/desktop-2.webp" data-index="1">
+              <img src="/src/assets/img/work/weather-app/desktop-2.webp" alt="Weather App, desktop view 2" width="1600" height="1000" loading="lazy" decoding="async" />
             </a>
           </li>
           <li>
-            <a class="gallery__link" href="/src/assets/img/work/weather-app/shot-3.webp" data-index="2">
-              <img src="/src/assets/img/work/weather-app/shot-3.webp" alt="Weather App, screenshot 3" width="1280" height="690" loading="lazy" decoding="async" />
+            <a class="gallery__link" href="/src/assets/img/work/weather-app/desktop-3.webp" data-index="2">
+              <img src="/src/assets/img/work/weather-app/desktop-3.webp" alt="Weather App, desktop view 3" width="1600" height="1000" loading="lazy" decoding="async" />
             </a>
           </li>
           <li>
-            <a class="gallery__link" href="/src/assets/img/work/weather-app/shot-4.webp" data-index="3">
-              <img src="/src/assets/img/work/weather-app/shot-4.webp" alt="Weather App, screenshot 4" width="1280" height="703" loading="lazy" decoding="async" />
+            <a class="gallery__link" href="/src/assets/img/work/weather-app/desktop-4.webp" data-index="3">
+              <img src="/src/assets/img/work/weather-app/desktop-4.webp" alt="Weather App, desktop view 4" width="1600" height="1000" loading="lazy" decoding="async" />
             </a>
           </li>
           <li>
-            <a class="gallery__link" href="/src/assets/img/work/weather-app/shot-5.webp" data-index="4">
-              <img src="/src/assets/img/work/weather-app/shot-5.webp" alt="Weather App, screenshot 5" width="1280" height="697" loading="lazy" decoding="async" />
+            <a class="gallery__link" href="/src/assets/img/work/weather-app/mobile.webp" data-index="4">
+              <img src="/src/assets/img/work/weather-app/mobile.webp" alt="Weather App, phone view" width="780" height="1688" loading="lazy" decoding="async" />
             </a>
           </li>
         </ul>

@@ -1579,14 +1579,14 @@
     "end": "Feb 2026",
     "dateSource": "linkedin",
     "kind": "Full-stack movie review platform",
-    "tagline": "Full-Stack Movie Review Platform",
-    "summary": "MovieVault is a full-stack movie review platform inspired by IMDb and Filmweb. Users can browse a catalogue of movies, write and rate reviews, curate a personal watchlist, and explore detailed platform statistics. Critic reviews are weighted differently from regular user reviews, giving the rating system an editorial dimension.",
+    "tagline": "Every movie gets two scores",
+    "summary": "MovieVault gives every movie two scores, one from the critics and one from the viewers, and shows where they part. The demo holds 34 movies out of copyright, from A Trip to the Moon to the first modern zombies, with real posters and stills. You can search by title, director and actor, narrow by genre, decade and length, keep a watchlist and add a review of your own.",
     "shows": [
-      "Movie Catalogue",
-      "Filtering & Sorting",
-      "JWT Authentication",
-      "Reviews & Ratings",
-      "Review Likes"
+      "Critics and viewers, side by side",
+      "Search by title, director and actor",
+      "The spread of scores on every movie page",
+      "Watchlist and reviews",
+      "Statistics of the whole collection"
     ],
     "stack": [
       "Java",
@@ -1599,7 +1599,7 @@
     "live": "https://movievault.dawidolko.pl",
     "video": "https://youtu.be/ooIoa_PGRzk",
     "private": false,
-    "metaDescription": "MovieVault is a full-stack movie review platform inspired by IMDb and Filmweb: ratings, watchlists, statistics and weighted critic reviews."
+    "metaDescription": "MovieVault gives every movie two scores, from critics and from viewers: search, watchlist, reviews and statistics. Built with Spring Boot and React."
   },
   {
     "repo": "SmartRecommender-Project-Django-React",
@@ -1919,12 +1919,12 @@
     "dateSource": "linkedin",
     "kind": "Laravel data browser",
     "tagline": "300 000 employees, one query at a time",
-    "summary": "Employee Directory puts a readable interface on the MySQL Employees sample database, the one with six tables, three hundred thousand people and forty years of salary history. It lists them with pagination, narrows the list by department, gender, salary range and employment status, and opens a single person's record with their titles, departments and pay over time.",
+    "summary": "Employee Directory puts a readable interface on the MySQL Employees sample database, the one with six tables, three hundred thousand people and forty years of salary history. The list shows each career as a bar beside the name and narrows by department, position, pay and status. A person has a page with every position and raise, and the departments are compared by headcount and by the spread of pay.",
     "shows": [
       "Filters that compose",
       "Exports match the screen",
       "One person, their whole history",
-      "Paginated by design",
+      "Departments compared by headcount and pay",
       "A per-employee PDF"
     ],
     "stack": [
@@ -2003,13 +2003,13 @@
     "dateSource": "linkedin",
     "kind": "Full-stack Laravel and React weather app",
     "tagline": "Weather that remembers",
-    "summary": "Weather App shows the current weather for Polish cities and keeps every reading it fetches. A logged-in user builds their own list of cities; the backend asks OpenWeatherMap for the conditions, writes the answer into the database and serves the history back, so each city has a chart of where the temperature has actually been, not just where it is right now.",
+    "summary": "Weather App shows the weather of any city now and hour by hour for a week: temperature, rain, wind, sunrise and sunset. It opens with the city of your time zone, and a saved city keeps its readings, so you can look back at where the temperature has actually been. A Laravel API asks Open-Meteo or OpenWeather, keeps the answers and counts every request; a React front end draws them.",
     "shows": [
+      "A week, hour by hour, as a chart and as a table",
       "Readings are kept, not discarded",
       "Your own list of cities",
-      "Search any city in the world",
-      "A five-day forecast beside the current reading",
-      "Token authentication"
+      "Celsius or Fahrenheit, light or dark",
+      "A daily budget for the weather service"
     ],
     "stack": [
       "Laravel",
