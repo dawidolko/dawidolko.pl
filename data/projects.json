@@ -1540,7 +1540,7 @@
       "MySQL",
       "Tailwind CSS"
     ],
-    "live": "",
+    "live": "https://cinema.dawidolko.pl",
     "video": "https://youtu.be/7ygXIAm0sFc",
     "private": false
   },
@@ -2102,7 +2102,7 @@
       "Blade",
       "Docker"
     ],
-    "live": "",
+    "live": "https://languagecourses.dawidolko.pl",
     "video": "https://youtu.be/Rjnw00AN1Xw",
     "private": false,
     "metaDescription": "Language Courses is a Laravel enrolment platform: browse courses, see lessons and teachers, pick a date and check out into real enrolments."
@@ -2159,7 +2159,7 @@
       "Stripe",
       "Hoa Ruler"
     ],
-    "live": "",
+    "live": "https://rentalvod.dawidolko.pl",
     "video": "https://www.youtube.com/watch?v=uPIp8MLDDec",
     "private": false,
     "metaDescription": "RentalVOD rents films: browse the catalogue, fill a basket and get a loan with a return date, plus premium titles, loyalty points and referrals."
