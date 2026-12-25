@@ -1,4 +1,37 @@
 {
+  "janta-meble": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/janta-meble/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "grocerylens": {
+    "gallery": [],
+    "demo": false,
+    "still": "",
+    "videoPoster": ""
+  },
   "fleetscope": {
     "gallery": [
       {
@@ -383,6 +416,306 @@
     "still": "/src/assets/img/work/skribly/poster.webp",
     "videoPoster": ""
   },
+  "skribly-agent": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/skribly-agent/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "agent-skills": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/agent-skills/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "skribly-tracker": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 756
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 800
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/skribly-tracker/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "skribly-id": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 725
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 725
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/skribly-id/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "skribly-hub": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 693
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/skribly-hub/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "skribly-api": {
+    "gallery": [],
+    "demo": false,
+    "still": "",
+    "videoPoster": ""
+  },
+  "skribly-mcp": {
+    "gallery": [],
+    "demo": false,
+    "still": "",
+    "videoPoster": ""
+  },
+  "skribly-core": {
+    "gallery": [],
+    "demo": false,
+    "still": "",
+    "videoPoster": ""
+  },
+  "skribly-ui": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/skribly-ui/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "skribly-docs": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/skribly-docs/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "skribly-website": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/skribly-website/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "skribly-newsletter": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/skribly-newsletter/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "skribly-feedback": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/skribly-feedback/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "skribly-bot": {
+    "gallery": [],
+    "demo": false,
+    "still": "",
+    "videoPoster": ""
+  },
+  "skribly-extension": {
+    "gallery": [],
+    "demo": false,
+    "still": "",
+    "videoPoster": ""
+  },
+  "recruitscout": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/recruitscout/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "lex": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/lex/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "venue": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/venue/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "som": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/som/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "archive": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/archive/desktop-1.webp",
+    "videoPoster": ""
+  },
   "cv": {
     "gallery": [
       {
@@ -435,6 +768,12 @@
     ],
     "demo": true,
     "still": "/src/assets/img/work/zbudujkompa/poster.webp",
+    "videoPoster": ""
+  },
+  "cs-discord-bot": {
+    "gallery": [],
+    "demo": false,
+    "still": "",
     "videoPoster": ""
   },
   "mp-industries": {
@@ -1281,33 +1620,6 @@
     "still": "/src/assets/img/work/rentalvod/poster.webp",
     "videoPoster": "/src/assets/img/video/uPIp8MLDDec.webp"
   },
-  "widgetmart": {
-    "gallery": [
-      {
-        "file": "desktop-1.webp",
-        "width": 1280,
-        "height": 720
-      },
-      {
-        "file": "desktop-2.webp",
-        "width": 1280,
-        "height": 720
-      },
-      {
-        "file": "desktop-3.webp",
-        "width": 1280,
-        "height": 720
-      },
-      {
-        "file": "mobile.webp",
-        "width": 620,
-        "height": 1342
-      }
-    ],
-    "demo": true,
-    "still": "/src/assets/img/work/widgetmart/poster.webp",
-    "videoPoster": ""
-  },
   "atm-simulator": {
     "gallery": [
       {
@@ -1339,33 +1651,6 @@
     "demo": false,
     "still": "/src/assets/img/work/atm-simulator/shot-1.webp",
     "videoPoster": "/src/assets/img/video/PrwN3nVvUKE.webp"
-  },
-  "curiosities-magazine": {
-    "gallery": [
-      {
-        "file": "desktop-1.webp",
-        "width": 1280,
-        "height": 720
-      },
-      {
-        "file": "desktop-2.webp",
-        "width": 1280,
-        "height": 720
-      },
-      {
-        "file": "desktop-3.webp",
-        "width": 1280,
-        "height": 720
-      },
-      {
-        "file": "mobile.webp",
-        "width": 620,
-        "height": 1342
-      }
-    ],
-    "demo": true,
-    "still": "/src/assets/img/work/curiosities-magazine/poster.webp",
-    "videoPoster": ""
   },
   "fitnessgym": {
     "gallery": [
@@ -1574,6 +1859,28 @@
     "gallery": [],
     "demo": false,
     "still": "",
+    "videoPoster": ""
+  },
+  "programming-course-sites": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/programming-course-sites/desktop-1.webp",
     "videoPoster": ""
   }
 }

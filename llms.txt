@@ -15,6 +15,8 @@
 
 ## Projects
 
+- [Janta Meble](https://dawidolko.pl/projects/janta-meble/): Website and 3D planner of a carpentry workshop, Dec 2026 – present. Plan a room in 3D and send it to the workshop.
+- [GroceryLens](https://dawidolko.pl/projects/grocerylens/): Grocery recognition from a phone photo, Dec 2026 – present. From PyTorch to a small ONNX model in Docker.
 - [Fleetscope](https://dawidolko.pl/projects/fleetscope/): Bilingual vehicle registration statistics, Nov 2026 – Dec 2026. What the roads really drive: official registration data from Poland's CEPiK register and Eurostat.
 - [Revline](https://dawidolko.pl/projects/revline/): Bilingual motoring news and recalls feed, Nov 2026 – Dec 2026. Motoring news and safety recalls for the cars you care about.
 - [Voltfare](https://dawidolko.pl/projects/voltfare/): Bilingual EV charging cost calculator, Nov 2026 – Dec 2026. What charging an electric car really costs.
@@ -32,8 +34,29 @@
 - [Student Assistant LLM](https://dawidolko.pl/projects/student-assistant-llm/): LLM application, Nov 2026. Polish student assistant on Bielik with RAG over university documents.
 - [Marketing Creator LLM](https://dawidolko.pl/projects/marketing-creator-llm/): LLM application, Nov 2026. Marketing copy from a local LLM, from typed facts or a product photo.
 - [Skribly](https://dawidolko.pl/projects/skribly/): Developer tools for AI coding agents, Oct 2026 – present. From a task to an approved commit.
+- [Skribly Agent](https://dawidolko.pl/projects/skribly-agent/): Desktop app for AI coding agents, Oct 2026 – present. Several agents side by side, each with its own task.
+- [agent-skills](https://dawidolko.pl/projects/agent-skills/): Portable skills for AI coding agents, Oct 2026 – present. Teach any coding agent how to do the work well.
+- [Skribly Tracker](https://dawidolko.pl/projects/skribly-tracker/): Issue tracker for people and agents, Oct 2026 – present. Tasks that people and coding agents share.
+- [Skribly ID](https://dawidolko.pl/projects/skribly-id/): One sign-in for every Skribly app, Nov 2026 – present. One account, organisations and passkeys.
+- [Skribly Hub](https://dawidolko.pl/projects/skribly-hub/): Console of the Skribly platform, Nov 2026 – present. The state of every product on one page.
+- [Skribly API](https://dawidolko.pl/projects/skribly-api/): One address for the REST APIs, Nov 2026 – present. One place for a script or an agent to start.
+- [Skribly MCP](https://dawidolko.pl/projects/skribly-mcp/): One MCP server for coding agents, Nov 2026 – present. Every Skribly app, reachable by an agent.
+- [Skribly Core](https://dawidolko.pl/projects/skribly-core/): Shared contracts of the Skribly apps, Nov 2026 – present. The rules every app shares, written once.
+- [Skribly UI](https://dawidolko.pl/projects/skribly-ui/): Design system and React components, Nov 2026 – present. One look for every app and site.
+- [Skribly Docs](https://dawidolko.pl/projects/skribly-docs/): Documentation in English and Polish, Nov 2026 – present. Learn the tools step by step.
+- [skribly.pl](https://dawidolko.pl/projects/skribly-website/): Home page of the Skribly ecosystem, Nov 2026 – present. One task, followed through every tool.
+- [Skribly Newsletter](https://dawidolko.pl/projects/skribly-newsletter/): Daily AI digest for developers, Nov 2026 – present. The AI news worth your time, with sources.
+- [Skribly Feedback](https://dawidolko.pl/projects/skribly-feedback/): Public roadmap and voting on ideas, Nov 2026 – present. Say what should come next.
+- [Skribly Bot](https://dawidolko.pl/projects/skribly-bot/): Discord bot of the Skribly server, Nov 2026 – present. A whole server described in one file.
+- [Skribly Extension](https://dawidolko.pl/projects/skribly-extension/): Browser extension for WCAG 2.2 checks, Nov 2026 – present. Accessibility checks that stay in your browser.
+- [RecruitScout](https://dawidolko.pl/projects/recruitscout/): Job ads ranked, CVs without invented facts, Dec 2026 – present. Finds the ad, explains the match, prepares the CV.
+- [Lex](https://dawidolko.pl/projects/lex/): Polish labour law, with the provisions cited, Nov 2026 – present. Every answer shows the article it rests on.
+- [Venue](https://dawidolko.pl/projects/venue/): Back office of a wedding and event hall, Nov 2026 – present. From the guest list to the kitchen sheet.
+- [SOM](https://dawidolko.pl/projects/som/): Child-protection standards of a school, Nov 2026 – present. A working system instead of a document.
+- [Archive](https://dawidolko.pl/projects/archive/): Handwritten registers turned into data, Nov 2026 – present. The scan beside its reading, line by line.
 - [CV](https://dawidolko.pl/projects/cv/): Static résumé website, Sep 2026 – present. The page is the source, the PDF is the export.
 - [ZbudujKompa](https://dawidolko.pl/projects/zbudujkompa/): Bilingual reference website for PC builders, Jul 2026 – Dec 2026. Build your PC without guessing.
+- [CS Bot DC](https://dawidolko.pl/projects/cs-discord-bot/): Discord bot of a Counter-Strike community, Aug 2026 – Oct 2026. The server builds itself.
 - [MP Industries](https://dawidolko.pl/projects/mp-industries/): Laravel company website, Jun 2025 – present. Four businesses, one website.
 - [CVForge](https://dawidolko.pl/projects/cvforge/): CV builder that runs in the browser, Aug 2026 – Dec 2026. Write on the sheet, print what you see.
 - [ReelCut](https://dawidolko.pl/projects/reelcut/): Video editor that runs in the browser, Aug 2026 – Dec 2026. Cut the film by its words.
@@ -68,9 +91,7 @@
 - [Language Courses](https://dawidolko.pl/projects/language-courses/): Laravel course enrolment platform, May 2024 – Jun 2024. Enrolment, not just a catalogue.
 - [TechByte](https://dawidolko.pl/projects/techbyte/): Laravel computer store on Oracle, Mar 2024 – May 2024. A shop that runs on Oracle.
 - [RentalVOD](https://dawidolko.pl/projects/rentalvod/): Laravel film rental platform, Apr 2024 – May 2024. Rules the admin can rewrite.
-- [WidgetMart](https://dawidolko.pl/projects/widgetmart/): Shop front without a framework, Jan 2024 – Feb 2024. Nine pages, one browser.
 - [ATM Simulator](https://dawidolko.pl/projects/atm-simulator/): Java desktop simulator, Dec 2023 – Jan 2024. A cash machine with a real ledger.
-- [Curiosities Magazine](https://dawidolko.pl/projects/curiosities-magazine/): Website template without JavaScript, Nov 2023 – Dec 2023. Sixteen pages, no JavaScript.
 - [FitnessGym](https://dawidolko.pl/projects/fitnessgym/): React marketing site with a shop, Mar 2023 – Apr 2023. A gym site with a shop attached.
 - [F1 Zone](https://dawidolko.pl/projects/f1-zone/): Poster shop in plain JavaScript, Feb 2023 – Mar 2023. A poster shop without a framework.
 - [Windows Desktop Portfolio](https://dawidolko.pl/projects/windows-desktop-portfolio/): Portfolio shaped like a Windows desktop, Apr 2024. A portfolio that boots.
@@ -81,3 +102,4 @@
 - [GitHub Achievements](https://dawidolko.pl/projects/github-achievements/): Reference site for GitHub badges, Jul 2023 – Apr 2024. Every badge, with the numbers behind it.
 - [Portfolio](https://dawidolko.pl/projects/portfolio/): Personal site in React, Feb 2026 – present. My projects, CV and photo journal in one place.
 - [WordPress Cinema](https://dawidolko.pl/projects/wordpress-cinema/): WordPress site run in Docker, Feb 2025. A cinema in two containers.
+- [Programming course sites](https://dawidolko.pl/projects/programming-course-sites/): Notes and lab tasks from seven university courses, Apr 2023 – May 2024. C, C++, C#, Java, Python and the web, in one place each.

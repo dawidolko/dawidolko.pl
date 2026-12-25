@@ -1,5 +1,60 @@
 [
   {
+    "repo": "",
+    "slug": "janta-meble",
+    "title": "Janta Meble",
+    "start": "Dec 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Website and 3D planner of a carpentry workshop",
+    "tagline": "Plan a room in 3D and send it to the workshop",
+    "summary": "Janta Meble is the website of a family carpentry workshop in Gdańsk, working since 1968. Photographs of finished work lead every page, and a visitor can filter the projects by room, plan a room in 3D and send the plan to the workshop with a request for a quote. Desks have a site of their own with a desk designer. One application serves both sites and the workshop's own panel, where the texts, projects and photographs are edited.",
+    "shows": [
+      "A 3D room planner in the browser",
+      "A desk designer on a second site",
+      "Everything editable by the workshop",
+      "English and Polish"
+    ],
+    "stack": [
+      "Laravel",
+      "PHP",
+      "Three.js",
+      "Tailwind CSS",
+      "MySQL"
+    ],
+    "live": "https://jantameble.pl/en",
+    "video": "",
+    "private": true,
+    "metaDescription": "The website of a carpentry workshop in Gdańsk: finished work by room, a 3D room planner in the browser and a desk designer, all edited by the workshop."
+  },
+  {
+    "repo": "GroceryLens-Classifier-ONNX",
+    "slug": "grocerylens",
+    "title": "GroceryLens",
+    "start": "Dec 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Grocery recognition from a phone photo",
+    "tagline": "From PyTorch to a small ONNX model in Docker",
+    "summary": "GroceryLens recognises fruit, vegetables and packaged products in a photo taken with a phone in a shop. It is a university project on image processing: transfer learning in PyTorch on the Grocery Store Dataset with 81 classes, export to ONNX, quantisation to INT8 and a FastAPI service whose Docker image holds only ONNX Runtime. A photo that matches no known product is answered with unknown. The API and the container are ready; training and the results are in progress.",
+    "shows": [
+      "Transfer learning on 81 classes",
+      "Export to ONNX and INT8",
+      "An API that can say unknown",
+      "A Docker image without PyTorch"
+    ],
+    "stack": [
+      "Python",
+      "PyTorch",
+      "ONNX Runtime",
+      "FastAPI",
+      "Docker"
+    ],
+    "live": "",
+    "video": "",
+    "private": false
+  },
+  {
     "repo": "Fleetscope-Platform-SvelteKit",
     "slug": "fleetscope",
     "title": "Fleetscope",
@@ -537,6 +592,544 @@
     "credit": "Piotr Smoła, Michał Pilecki, Konrad Pluta, Mateusz Olko"
   },
   {
+    "repo": "",
+    "slug": "skribly-agent",
+    "title": "Skribly Agent",
+    "start": "Oct 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Desktop app for AI coding agents",
+    "tagline": "Several agents side by side, each with its own task",
+    "summary": "Skribly Agent is a desktop app built around AI coding agents. You run several agents next to each other in tabs and split panes, give each one a task and its own Git worktree, and review what they change before anything is committed. Tasks come from Skribly Tracker, GitHub, GitLab, Jira, Linear, Redmine or local files. Everything runs on your own computer, with no account and no telemetry, and the source is open under the MIT licence. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "Agents in tabs and split panes with live state",
+      "A separate Git worktree for each agent",
+      "Review of changes before a commit",
+      "A command-line tool and an MCP server",
+      "Interface in 12 languages"
+    ],
+    "stack": [
+      "Electron",
+      "React",
+      "TypeScript",
+      "Vite"
+    ],
+    "live": "https://agent.skribly.pl/",
+    "video": "",
+    "private": true,
+    "links": [
+      {
+        "label": "Source code",
+        "url": "https://github.com/skribly/agent"
+      }
+    ]
+  },
+  {
+    "repo": "",
+    "slug": "agent-skills",
+    "title": "agent-skills",
+    "start": "Oct 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Portable skills for AI coding agents",
+    "tagline": "Teach any coding agent how to do the work well",
+    "summary": "agent-skills is a library of skills that tell a coding agent how to do a piece of work well, from picking up a task to the final commit. Version 0.5.0 holds 60 skills for planning, branching, building, testing, review, audits and commits, and one installer sets them up for 15 coding agents, among them Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot. The library works on its own and has no runtime dependencies. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "60 skills from a ticket to a commit",
+      "One installer for 15 coding agents",
+      "No runtime dependencies",
+      "A command that checks the setup"
+    ],
+    "stack": [
+      "Node.js",
+      "JavaScript",
+      "Markdown"
+    ],
+    "live": "https://skills.skribly.pl/",
+    "video": "",
+    "private": true,
+    "links": [
+      {
+        "label": "Source code",
+        "url": "https://github.com/skribly/agent-skills"
+      }
+    ]
+  },
+  {
+    "repo": "",
+    "slug": "skribly-tracker",
+    "title": "Skribly Tracker",
+    "start": "Oct 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Issue tracker for people and agents",
+    "tagline": "Tasks that people and coding agents share",
+    "summary": "Skribly Tracker keeps the projects and issues that people and agents work on. It has boards, a list with filters and saved queries, a Gantt chart, relations between issues, versions, custom fields, time logs, and a REST API with personal tokens and MCP tools made for coding agents. The first edition was built on Laravel; the edition online today was rewritten on Node.js, TypeScript and PostgreSQL. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "Boards, lists and a Gantt chart",
+      "REST API with personal tokens",
+      "MCP tools that ask before they write",
+      "Time logs and reports",
+      "Row-level security in PostgreSQL"
+    ],
+    "stack": [
+      "Next.js",
+      "Hono",
+      "TypeScript",
+      "Drizzle",
+      "PostgreSQL"
+    ],
+    "live": "https://tracker.skribly.pl/",
+    "video": "",
+    "private": true,
+    "metaDescription": "Skribly Tracker is an issue tracker for people and coding agents: boards, a Gantt chart, time logs, a REST API with personal tokens and MCP tools."
+  },
+  {
+    "repo": "",
+    "slug": "skribly-id",
+    "title": "Skribly ID",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "One sign-in for every Skribly app",
+    "tagline": "One account, organisations and passkeys",
+    "summary": "Skribly ID lets a person sign in once and use every Skribly app, with organisations, workspaces and roles. It is an OpenID Connect provider with sign-in and consent screens in English and Polish, passkeys, sessions that can be ended, installation and personal tokens that can be revoked, and an audit log. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "OpenID Connect provider",
+      "Passkeys and limited sign-in attempts",
+      "Organisations, workspaces and roles",
+      "Tokens that can be revoked",
+      "An audit log"
+    ],
+    "stack": [
+      "Next.js",
+      "Hono",
+      "TypeScript",
+      "PostgreSQL"
+    ],
+    "live": "https://id.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "repo": "",
+    "slug": "skribly-hub",
+    "title": "Skribly Hub",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Console of the Skribly platform",
+    "tagline": "The state of every product on one page",
+    "summary": "Skribly Hub is a console for the people who build Skribly. It lists products and repositories with their version, state and decisions, shows the checks of each repository, and holds the pages of an organisation with invitations, tokens and sessions. Sign-in runs through Skribly ID, and the interface is in English and Polish with a day and a night mode. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "Products and repositories in one list",
+      "Checks and state of each repository",
+      "Sign-in through Skribly ID",
+      "A read-only JSON API"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "Hono",
+      "TypeScript",
+      "PostgreSQL"
+    ],
+    "live": "https://hub.skribly.pl/",
+    "video": "",
+    "private": true,
+    "metaDescription": "Skribly Hub is the console of the Skribly platform: every product and repository with its version, state and checks, plus members, roles and tokens."
+  },
+  {
+    "repo": "",
+    "slug": "skribly-api",
+    "title": "Skribly API",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "One address for the REST APIs",
+    "tagline": "One place for a script or an agent to start",
+    "summary": "Skribly API is the single address of the Skribly REST APIs, so an agent or a script has one place to start. It is routing and one static file rather than a running service: each path goes to the app that answers it, and a manifest, written from the shared product register, lists the apps behind it. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "Routes to the app that answers",
+      "A manifest written from the register",
+      "Nothing to keep running"
+    ],
+    "stack": [
+      "nginx",
+      "Node.js",
+      "OpenAPI"
+    ],
+    "live": "https://api.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "repo": "",
+    "slug": "skribly-mcp",
+    "title": "Skribly MCP",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "One MCP server for coding agents",
+    "tagline": "Every Skribly app, reachable by an agent",
+    "summary": "Skribly MCP gives coding agents such as Claude Code, Codex, Cursor and Gemini CLI one way to reach every Skribly app, installed once per person. The local server answers with read-only tools about the repositories and the roadmap, an installer sets up seven agents, a doctor command checks the setup, and sign-in to the gateway runs through Skribly ID. It is in development. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "Read-only tools without an account",
+      "An installer for seven coding agents",
+      "Gateway sign-in through Skribly ID"
+    ],
+    "stack": [
+      "Hono",
+      "TypeScript",
+      "MCP SDK",
+      "Node.js"
+    ],
+    "live": "",
+    "video": "",
+    "private": true
+  },
+  {
+    "repo": "",
+    "slug": "skribly-core",
+    "title": "Skribly Core",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Shared contracts of the Skribly apps",
+    "tagline": "The rules every app shares, written once",
+    "summary": "Skribly Core is the common base of the Skribly apps. It holds the contracts of the Tracker API with typed access to it, identity and scopes, events, notifications, audit entries and errors in one format, a server kit, and the settings for TypeScript, linting and formatting. It also keeps the register of every Skribly product, which the public sites read. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "API contracts as typed schemas",
+      "Events, audit and errors in one format",
+      "A register the sites are built from",
+      "Shared TypeScript and lint settings"
+    ],
+    "stack": [
+      "TypeScript",
+      "Zod",
+      "Hono",
+      "Node.js"
+    ],
+    "live": "",
+    "video": "",
+    "private": true,
+    "metaDescription": "Skribly Core holds what the Skribly apps share: typed API contracts, identity and scopes, events, audit entries, errors and one register of products."
+  },
+  {
+    "repo": "",
+    "slug": "skribly-ui",
+    "title": "Skribly UI",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Design system and React components",
+    "tagline": "One look for every app and site",
+    "summary": "Skribly UI gives every Skribly app and site the same colours, type and components. It has design tokens for a light, a dark and a high-contrast theme, plain CSS classes, 275 React components with tests, and an Astro site kit with the header, search and the accessibility panel. Its own site shows each part live with notes on use and accessibility; WCAG 2.2 AA is the target. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "275 React components with tests",
+      "Tokens for three themes",
+      "An Astro site kit",
+      "WCAG 2.2 AA as the target"
+    ],
+    "stack": [
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "Style Dictionary",
+      "Astro"
+    ],
+    "live": "https://ui.skribly.pl/",
+    "video": "",
+    "private": true,
+    "metaDescription": "Skribly UI is a design system: tokens for a light, a dark and a high-contrast theme, 275 tested React components and an Astro site kit, shown live."
+  },
+  {
+    "repo": "",
+    "slug": "skribly-docs",
+    "title": "Skribly Docs",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Documentation in English and Polish",
+    "tagline": "Learn the tools step by step",
+    "summary": "Skribly Docs is the public documentation of the Skribly tools. It has guides for Skribly Agent, agent-skills and Skribly Tracker, the reference of the Tracker REST API generated from its OpenAPI file, and pages about the shared libraries, with search and an index of every page. Every page is written in English and in Polish. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "Guides in English and Polish",
+      "API reference generated from OpenAPI",
+      "Search and an index of every page"
+    ],
+    "stack": [
+      "Astro",
+      "Starlight",
+      "MDX",
+      "TypeScript"
+    ],
+    "live": "https://docs.skribly.pl/",
+    "video": "",
+    "private": true,
+    "metaDescription": "Skribly Docs explains the Skribly tools step by step in English and Polish, with guides, search and an API reference generated from OpenAPI."
+  },
+  {
+    "repo": "",
+    "slug": "skribly-website",
+    "title": "skribly.pl",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Home page of the Skribly ecosystem",
+    "tagline": "One task, followed through every tool",
+    "summary": "skribly.pl is the public website of Skribly. It explains what the tools are for and how they fit together, follows one task through the Tracker, the Agent and agent-skills, and keeps the changelog and the blog. It is published as static files in English and Polish, with a light, a dark and a high-contrast theme, search and an accessibility panel. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "Static pages in two languages",
+      "Three themes and an accessibility panel",
+      "Changelog, blog and search"
+    ],
+    "stack": [
+      "Astro",
+      "TypeScript",
+      "Node.js"
+    ],
+    "live": "https://skribly.pl/",
+    "video": "",
+    "private": true,
+    "metaDescription": "skribly.pl is the home page of Skribly: what each tool is for, one task followed through all of them, a changelog and a blog in two languages."
+  },
+  {
+    "repo": "",
+    "slug": "skribly-newsletter",
+    "title": "Skribly Newsletter",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Daily AI digest for developers",
+    "tagline": "The AI news worth your time, with sources",
+    "summary": "Skribly Newsletter is a free newsletter: a daily AI digest written automatically, and a weekly issue that a person checks before it goes out. Every item links to its primary source, every issue is in English and in Polish, and the archive has topics, search and RSS feeds. Sign-up works by e-mail with a confirmation link. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "Every item links to its source",
+      "A weekly issue checked by a person",
+      "Archive with topics, search and RSS",
+      "Sign-up with a confirmation link"
+    ],
+    "stack": [
+      "Astro",
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL"
+    ],
+    "live": "https://newsletter.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "repo": "",
+    "slug": "skribly-feedback",
+    "title": "Skribly Feedback",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Public roadmap and voting on ideas",
+    "tagline": "Say what should come next",
+    "summary": "Skribly Feedback shows the public roadmap of Skribly and lets people propose ideas, vote on them and leave moderated comments, backed by issues in Skribly Tracker. Updates come as RSS and JSON feeds, and sign-in runs through Skribly ID. The application is built and not online yet. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "A roadmap read from the tracker",
+      "Ideas, votes and moderated comments",
+      "RSS and JSON feeds"
+    ],
+    "stack": [
+      "Next.js",
+      "React",
+      "Hono",
+      "Drizzle",
+      "PostgreSQL"
+    ],
+    "live": "",
+    "video": "",
+    "private": true
+  },
+  {
+    "repo": "",
+    "slug": "skribly-bot",
+    "title": "Skribly Bot",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Discord bot of the Skribly server",
+    "tagline": "A whole server described in one file",
+    "summary": "Skribly Bot keeps the Skribly Discord server described in code: its channels and roles live in one file and are applied with one command. It welcomes members with a verify button, runs a role menu, support tickets, voice rooms and moderation, announces releases and answers commands about the tools. It is in development. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "Channels and roles as code",
+      "Tickets, voice rooms and moderation",
+      "Release announcements"
+    ],
+    "stack": [
+      "discord.js",
+      "TypeScript",
+      "Drizzle",
+      "PostgreSQL"
+    ],
+    "live": "",
+    "video": "",
+    "private": true
+  },
+  {
+    "repo": "",
+    "slug": "skribly-extension",
+    "title": "Skribly Extension",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Browser extension for WCAG 2.2 checks",
+    "tagline": "Accessibility checks that stay in your browser",
+    "summary": "Skribly Extension checks the open tab against WCAG 2.2 A and AA with axe-core and shared rules, highlights the reported elements on the page and exports the report as JSON, Markdown or a printed PDF. There is no tracking and no network request during a check. It runs in Chrome, Edge and Firefox from one codebase and is not in the browser stores yet. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "shows": [
+      "Checks run locally, without a request",
+      "Reported elements marked on the page",
+      "Reports as JSON, Markdown or PDF",
+      "Chrome, Edge and Firefox from one codebase"
+    ],
+    "stack": [
+      "TypeScript",
+      "axe-core",
+      "Vite",
+      "Zod"
+    ],
+    "live": "",
+    "video": "",
+    "private": true
+  },
+  {
+    "repo": "",
+    "slug": "recruitscout",
+    "title": "RecruitScout",
+    "start": "Dec 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Job ads ranked, CVs without invented facts",
+    "tagline": "Finds the ad, explains the match, prepares the CV",
+    "summary": "RecruitScout collects job ads from sources that allow it and ranks them for each person from 0 to 100, with the reasons, the missing skills and the pay after tax. It tailors a CV from LaTeX templates using only the facts the person confirmed, and keeps applications on a board with a calendar of interviews. An application is sent only after the person confirms it. It is a private, non-commercial project in active development.",
+    "shows": [
+      "A match score that explains itself",
+      "CVs built only from confirmed facts",
+      "LaTeX templates rendered to PDF",
+      "A board of applications and interviews",
+      "An open demo on made-up ads"
+    ],
+    "stack": [
+      "Next.js",
+      "Hono",
+      "TypeScript",
+      "PostgreSQL",
+      "LaTeX"
+    ],
+    "live": "https://recruitscout.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "repo": "",
+    "slug": "lex",
+    "title": "Lex",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Polish labour law, with the provisions cited",
+    "tagline": "Every answer shows the article it rests on",
+    "summary": "Lex answers questions about Polish labour law in two modes, one for employees and one for experts, and shows the provisions each answer rests on. It reads the consolidated texts of the acts published by the Sejm, checks every answer against its evidence and gives no answer when the evidence is missing. Calculators count the appeal deadline, the notice period, annual leave and severance pay, each with its legal basis. It is in development: a private, non-commercial project of the team, built and tested on made-up or public data only. Nothing is sold or offered.",
+    "shows": [
+      "Answers with the article quoted",
+      "No answer without evidence",
+      "Calculators with their legal basis",
+      "Acts to read article by article"
+    ],
+    "stack": [
+      "React",
+      "Vite",
+      "TypeScript",
+      "Drizzle",
+      "PostgreSQL"
+    ],
+    "live": "https://lex.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "repo": "",
+    "slug": "venue",
+    "title": "Venue",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Back office of a wedding and event hall",
+    "tagline": "From the guest list to the kitchen sheet",
+    "summary": "Venue is the back office of a wedding and event hall: packages, the guest list with the diet of every seat, seating on the real floor layout and the sheets for the kitchen and the waiters, with a portal where the couple follows their celebration. On its site you can seat a sample wedding and see the screens of the app. It is in development: a private, non-commercial project of the team, built and tested on made-up or public data only. Nothing is sold or offered.",
+    "shows": [
+      "Seating by dragging, clicks or keyboard",
+      "Rules checked after every move",
+      "Portions by dish, diet and allergen",
+      "A page for the couple, opened by a link"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Hono",
+      "PostgreSQL"
+    ],
+    "live": "https://venue.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "repo": "",
+    "slug": "som",
+    "title": "SOM",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Child-protection standards of a school",
+    "tagline": "A working system instead of a document",
+    "summary": "SOM keeps the child-protection standards of a school, club or kindergarten as a working system rather than a document: the standards and their version for children, staff statements, recruitment checks and review reminders. On its site you can tick off a sample staff and read what the act says. It is in development: a private, non-commercial project of the team, built and tested on made-up or public data only. Nothing is sold or offered.",
+    "shows": [
+      "Who signed the current version",
+      "Who has to sign after a change",
+      "Review dates counted from the act"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Hono",
+      "PostgreSQL"
+    ],
+    "live": "https://som.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
+    "repo": "",
+    "slug": "archive",
+    "title": "Archive",
+    "start": "Nov 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Handwritten registers turned into data",
+    "tagline": "The scan beside its reading, line by line",
+    "summary": "Archive turns handwritten registers into data: the handwriting is recognised by models that run locally, and a person verifies every entry. On its site you can search a death record of 1817, with the scan beside its reading, the old spelling beside the modern one and every line marked on both sides. It is in development: a private, non-commercial project of the team, built and tested on made-up or public data only. Nothing is sold or offered.",
+    "shows": [
+      "Scan and reading side by side",
+      "Search that leads to the place on the scan",
+      "Models that run locally",
+      "A person verifies every entry"
+    ],
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Hono",
+      "PostgreSQL"
+    ],
+    "live": "https://archive.skribly.pl/",
+    "video": "",
+    "private": true
+  },
+  {
     "repo": "cv.dawidolko.pl",
     "slug": "cv",
     "title": "CV",
@@ -588,6 +1181,33 @@
     "live": "https://zbudujkompa.dawidolko.pl/pl",
     "video": "",
     "private": false
+  },
+  {
+    "repo": "",
+    "slug": "cs-discord-bot",
+    "title": "CS Bot DC",
+    "start": "Aug 2026",
+    "end": "Oct 2026",
+    "dateSource": "github",
+    "kind": "Discord bot of a Counter-Strike community",
+    "tagline": "The server builds itself",
+    "summary": "CS Bot DC runs the Discord server of a Counter-Strike community. A newcomer gives a Faceit nickname, the bot checks the account through the Faceit API, assigns a rank from the ELO and opens the rest of the server. One command builds the categories, channels, roles, rules and panels, and running it again fills the gaps instead of making copies. It also announces matches, keeps an ELO ranking, and handles tickets, warnings and temporary voice rooms.",
+    "shows": [
+      "Faceit accounts checked at the door",
+      "A server built by one command",
+      "A live ELO ranking",
+      "Tickets, warnings and voice rooms"
+    ],
+    "stack": [
+      "Node.js",
+      "discord.js",
+      "Faceit API",
+      "pm2"
+    ],
+    "live": "",
+    "video": "",
+    "private": true,
+    "metaDescription": "CS Bot DC runs the Discord server of a Counter-Strike community: Faceit accounts checked at the door, ranks from the ELO, tickets and match results."
   },
   {
     "repo": "",
@@ -1545,34 +2165,6 @@
     "metaDescription": "RentalVOD rents films: browse the catalogue, fill a basket and get a loan with a return date, plus premium titles, loyalty points and referrals."
   },
   {
-    "repo": "WidgetMart-Project-HTML-CSS-JS",
-    "slug": "widgetmart",
-    "title": "WidgetMart",
-    "start": "Jan 2024",
-    "end": "Feb 2024",
-    "dateSource": "linkedin",
-    "kind": "Shop front without a framework",
-    "tagline": "Nine pages, one browser",
-    "summary": "WidgetMart is a full shop front built without a framework or a backend: home, products, product detail, gallery, cart, services, about, FAQ, contact and privacy. The cart persists between visits, a live weather panel pulls from OpenWeatherMap, a note manager keeps its own list, the theme switch remembers your choice and the cookie banner remembers that you dismissed it.",
-    "shows": [
-      "A cart in localStorage",
-      "Live weather with a search history",
-      "A note manager as a real class",
-      "Light and dark theme, remembered",
-      "A cookie banner that stays dismissed"
-    ],
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "OpenWeatherMap",
-      "WebP"
-    ],
-    "live": "https://projekt2.dawidolko.pl",
-    "video": "",
-    "private": false
-  },
-  {
     "repo": "ATM-System-Java-Swing",
     "slug": "atm-simulator",
     "title": "ATM Simulator",
@@ -1597,34 +2189,6 @@
     ],
     "live": "",
     "video": "https://www.youtube.com/watch?v=PrwN3nVvUKE",
-    "private": false
-  },
-  {
-    "repo": "CuriositiesMagazine-Project-HTML-CSS",
-    "slug": "curiosities-magazine",
-    "title": "Curiosities Magazine",
-    "start": "Nov 2023",
-    "end": "Dec 2023",
-    "dateSource": "linkedin",
-    "kind": "Website template without JavaScript",
-    "tagline": "Sixteen pages, no JavaScript",
-    "summary": "Curiosities Magazine is a website template for a magazine that also sells: home, articles, three product pages with their own checkout screens, gallery, services, about, FAQ, contact and privacy, sixteen pages in all. Every layout, every hover state and every breakpoint is CSS: no scripted behaviour anywhere, which was the constraint it was built under.",
-    "shows": [
-      "No behavioural JavaScript",
-      "Sixteen pages, one visual language",
-      "A full purchase path",
-      "Forms with HTML validation",
-      "Responsive without a framework"
-    ],
-    "stack": [
-      "HTML5",
-      "CSS3",
-      "No JavaScript",
-      "JSON-LD",
-      "W3C"
-    ],
-    "live": "https://projekt1.dawidolko.pl",
-    "video": "",
     "private": false
   },
   {
@@ -1909,5 +2473,58 @@
     "live": "",
     "video": "",
     "private": false
+  },
+  {
+    "repo": "",
+    "slug": "programming-course-sites",
+    "title": "Programming course sites",
+    "start": "Apr 2023",
+    "end": "May 2024",
+    "dateSource": "github",
+    "kind": "Notes and lab tasks from seven university courses",
+    "tagline": "C, C++, C#, Java, Python and the web, in one place each",
+    "summary": "Seven static sites with the notes and laboratory tasks from my computer science courses: programming in C, C++, C#, Java and Python, internet technologies and web applications. Each course has its own address, with the material grouped by class and the code shown on the page. Solved tasks and exam sheets can be read without cloning a repository.",
+    "shows": [
+      "Seven courses, one layout",
+      "Tasks grouped by class",
+      "Readable without cloning a repository"
+    ],
+    "stack": [
+      "Jekyll",
+      "HTML5",
+      "CSS3",
+      "nginx"
+    ],
+    "live": "https://c.dawidolko.pl/",
+    "video": "",
+    "private": true,
+    "links": [
+      {
+        "label": "C++",
+        "url": "https://cpp.dawidolko.pl/"
+      },
+      {
+        "label": "C#",
+        "url": "https://cs.dawidolko.pl/"
+      },
+      {
+        "label": "Java",
+        "url": "https://java.dawidolko.pl/"
+      },
+      {
+        "label": "Python",
+        "url": "https://py.dawidolko.pl/"
+      },
+      {
+        "label": "Internet technologies",
+        "url": "https://techint.dawidolko.pl/"
+      },
+      {
+        "label": "Web applications",
+        "url": "https://webapps.dawidolko.pl/"
+      }
+    ],
+    "metaTitle": "Programming course sites: C, C++, C#, Java | Dawid Olko",
+    "liveLabel": "C"
   }
 ]
