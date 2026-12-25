@@ -1596,7 +1596,7 @@
       "MariaDB",
       "Docker"
     ],
-    "live": "",
+    "live": "https://movievault.dawidolko.pl",
     "video": "https://youtu.be/ooIoa_PGRzk",
     "private": false,
     "metaDescription": "MovieVault is a full-stack movie review platform inspired by IMDb and Filmweb: ratings, watchlists, statistics and weighted critic reviews."
@@ -1934,7 +1934,7 @@
       "Blade",
       "dompdf"
     ],
-    "live": "",
+    "live": "https://employees.dawidolko.pl",
     "video": "https://youtu.be/IrXowM1RJ0U?si=BhE7ExEXMQ9pChby",
     "private": false
   },
@@ -1989,7 +1989,7 @@
       "Vite",
       "MySQL"
     ],
-    "live": "",
+    "live": "https://shop.dawidolko.pl",
     "video": "",
     "private": false,
     "metaDescription": "Shop App is a full-stack shop: a Vue 3 storefront over a Laravel 11 API secured with Sanctum, with a basket kept per user in the database."
@@ -2019,7 +2019,7 @@
       "Sass",
       "MySQL"
     ],
-    "live": "",
+    "live": "https://weather.dawidolko.pl",
     "video": "",
     "private": false
   },

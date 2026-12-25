@@ -61,7 +61,7 @@ const revealObserver = new IntersectionObserver(
 document.querySelectorAll(".move, .moves").forEach((element) => revealObserver.observe(element));
 
 //**********COPY EMAIL**********
-const emailLinks = document.querySelectorAll('a[href^="mailto:"]');
+const emailLinks = document.querySelectorAll('a[href^="mailto:"]:not([data-mail-open])');
 const contactMessage = document.querySelector(".info__message");
 const aboutMessage = document.querySelector(".about__message");
 

@@ -54,7 +54,7 @@
     <link rel="preload" as="image" imagesrcset="src/assets/img/hero/contact-0847-640.webp 640w, src/assets/img/hero/contact-0847-960.webp 960w, src/assets/img/hero/contact-0847-1600.webp 1600w, src/assets/img/hero/contact-0847-2400.webp 2400w, src/assets/img/hero/contact-0847-3200.webp 3200w"
       imagesizes="(max-width: 809px) 120vw, max(100vw, 152vh)" fetchpriority="high" />
     <link rel="preload" as="font" type="font/woff2" href="src/assets/fonts/web/opensans-latin.woff2" crossorigin />
-    <link rel="preload" as="style" href="/src/css/system.css?v=9" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=10" />
     <link rel="stylesheet" href="src/css/fonts.css?v=8" />
     <link rel="preload" href="src/css/contact.css?v=9" as="style" />
     <link rel="stylesheet" href="src/css/contact.css?v=9" />
@@ -84,7 +84,7 @@
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=5" />
-    <link rel="stylesheet" href="/src/css/system.css?v=9" />
+    <link rel="stylesheet" href="/src/css/system.css?v=10" />
     <script src="/skribly/skribly-gate.js?v=3" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -151,15 +151,21 @@
     <main id="main-content" tabindex="-1">
       <section class="contact" id="contact">
         <div class="container d-contact">
-          <div>
+          <div class="d-contact__intro">
+            <img class="d-contact__photo" src="/src/assets/img/Home/portrait-400.webp" alt="Portrait of Dawid Olko" width="400" height="400" decoding="async" />
             <h2 class="contact__heading">Get in touch</h2>
-            <p class="d-contact__lead">Feel free to contact me!</p>
+            <p class="d-contact__lead">Feel free to contact me! Write about a project, a bug you found in one of my apps, or the notes from my studies.</p>
+            <div class="d-contact__go">
+              <a class="d-btn" href="mailto:contact@dawidolko.pl" data-mail-open>Write an email</a>
+              <a class="d-btn d-btn--quiet" href="/src/assets/download/Dawid_Olko_CV.pdf" download>Download CV</a>
+            </div>
           </div>
           <div class="d-contact__card">
             <a class="d-contact__mail" href="mailto:contact@dawidolko.pl">contact@dawidolko.pl</a>
             <p class="info__message" role="status">Email has been copied</p>
             <dl class="d-contact__facts">
               <div><dt>Name</dt><dd>Dawid Olko</dd></div>
+              <div><dt>What I do</dt><dd>Fullstack / AI Developer</dd></div>
               <div><dt>Location</dt><dd>Rzeszów, Poland</dd></div>
             </dl>
             <ul class="d-social">
@@ -171,6 +177,12 @@
               <li><a href="https://www.tiktok.com/@dawid_olko" target="_blank" rel="noopener noreferrer"><i aria-hidden="true" class="fa-brands fa-tiktok"></i>TikTok<span class="visually-hidden"> (opens in a new tab)</span></a></li>
             </ul>
           </div>
+          <ul class="d-topics">
+            <li><h3><a href="https://github.com/dawidolko?tab=repositories" target="_blank" rel="noopener noreferrer">Found a bug?<span class="visually-hidden"> (opens in a new tab)</span></a></h3><p>Open an issue in the repository of the project. The code and the README are there too.</p></li>
+            <li><h3><a href="/studies">Study notes</a></h3><p>Materials from my Computer Science degree, free to read and use.</p></li>
+            <li><h3><a href="https://newsletter.skribly.pl/" target="_blank" rel="noopener noreferrer">News about Skribly<span class="visually-hidden"> (opens in a new tab)</span></a></h3><p>The newsletter of the tools I build with four friends.</p></li>
+            <li><h3><a href="/faq">Quick answers</a></h3><p>What I work on, which technologies I use and where to see the code.</p></li>
+          </ul>
         </div>
       </section>
     </main>
@@ -218,6 +230,6 @@
       src="src/js/vendor/typed.umd.js"
       defer></script>
     <script src="src/js/contentContact.js" defer></script>
-    <script src="src/js/index.js?v=3" defer></script>
+    <script src="src/js/index.js?v=4" defer></script>
   </body>
 </html>
