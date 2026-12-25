@@ -10,6 +10,7 @@
   --d-ground: #0e0d10;
   --d-ground-2: #151318;
   --d-raised: #1c1920;
+  --d-band: #231a2e;
   --d-line: #302b37;
   --d-text: #f4f1f7;
   --d-soft: #c0b9c9;
@@ -33,6 +34,8 @@
   --s-6: 4.8rem;
   --s-section: clamp(6.4rem, 4rem + 5vw, 11.2rem);
   --s-gutter: clamp(2rem, 5vw, 4rem);
+  /* The rise of a slanted edge over the width of the page, so its angle is about the same on every screen. */
+  --slant: clamp(2.8rem, 6vw, 9.6rem);
   --w-page: 120rem;
   --w-text: 68ch;
   /* Corners: a control, a card. */
@@ -178,10 +181,7 @@ a.nav__box:hover, a.nav__box:focus-visible, a.nav__box[aria-current="page"], .na
 
 /* ---------- home: Skribly ---------- */
 /* The band keeps its colour and its moving map, and takes the measures of every other section: the same edges, the same
-   space above and below, a heading of the same size. It used to open from a small slanted shape while it scrolled in. */
-.skg-band { padding: var(--s-section) var(--s-gutter); }
-.skg-band::before { clip-path: none; animation: none; }
-.skg-tiles { clip-path: none; }
+   space above and below, a heading of the same size. Its slanted edges are those of the slanted sections below. */
 .skg-band__in { gap: var(--s-6) clamp(3.2rem, 6vw, 8rem); max-width: var(--w-page); }
 .skg-band__title { margin-bottom: var(--s-3); font-size: var(--t-h2); font-weight: 700; line-height: 1.12; letter-spacing: -0.025em; }
 .skg-band__text { max-width: var(--w-text); margin-bottom: var(--s-4); font-size: var(--t-body); line-height: 1.7; }
@@ -329,7 +329,7 @@ html.a11yp-motion :is(.portfolio__body .portfolio__box, .more__card) { translate
 /* ---------- studies ---------- */
 .studies main { background: var(--d-ground); }
 .studies .container1 { display: block; max-width: calc(var(--w-page) + 2 * var(--s-gutter)); height: auto; margin: 0 auto; padding: var(--s-section) var(--s-gutter) var(--s-3); background: none; transform: none; }
-.studies .container1::before, .studies .container1::after { content: none; }
+.studies .container1::after { content: none; }
 .studies .container1 { min-height: 0; text-align: left; }
 .studies .contact-map { display: block; width: 100%; height: clamp(26rem, 40vw, 38rem); margin: 0; border: 1px solid var(--d-line); border-radius: var(--r-card); background: var(--d-raised); }
 .studies .blank { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 32rem), 1fr)); gap: var(--s-3); align-items: stretch; max-width: calc(var(--w-page) + 2 * var(--s-gutter)); height: auto; min-height: 0; margin: 0 auto; padding: 0 var(--s-gutter) var(--s-3); background: none; }
@@ -467,3 +467,24 @@ a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-v
   .header--home { height: 100svh; min-height: 54rem; }
   .header::after { background: linear-gradient(rgb(14 13 16 / 80%), rgb(14 13 16 / 0%) 12rem), linear-gradient(rgb(14 13 16 / 0%) 36%, rgb(14 13 16 / 66%) 66%, var(--d-ground) 96%); }
 }
+
+/* ---------- slanted sections ---------- */
+/* Every second section stands on a slanted ground, drawn behind it, so a card or a tip that grows is never cut. All the
+   edges run in one direction. The ground of a section inside a container reaches both sides of the window. */
+body, body.studies { overflow-x: clip; background: var(--d-ground); }
+.skg-band, .portfolio, .footer, .studies .container1, .hobbies .hobby-box:nth-child(even), .blog .about__wrapper2:nth-child(even) { position: relative; isolation: isolate; overflow: visible; background: none; }
+:is(.skg-band, .portfolio, .footer, .studies .container1, .hobbies .hobby-box:nth-child(even), .blog .about__wrapper2:nth-child(even))::before {
+  content: ""; position: absolute; inset: 0 calc(50% - 50vw); z-index: -1; display: block; width: auto; height: auto; clip-path: polygon(0 var(--slant), 100% 0, 100% calc(100% - var(--slant)), 0 100%); animation: none; filter: none;
+}
+.hobbies .hobby-box:nth-child(even) { padding-block: calc(var(--s-6) + var(--slant)); }
+.footer { border: 0; padding-top: calc(var(--s-4) + var(--slant)); }
+.footer.footer.footer::before { clip-path: polygon(0 var(--slant), 100% 0, 100% 100%, 0 100%); }
+.studies .container1 { padding-block: calc(var(--s-6) + var(--slant)); }
+.studies .blank { margin-top: var(--s-6); }
+:is(.portfolio, .footer, .studies .container1, .hobbies .hobby-box:nth-child(even), .blog .about__wrapper2:nth-child(even))::before { background: var(--d-band); }
+.skg-band, .portfolio, .blog .about__wrapper2:nth-child(even) { padding-block: calc(var(--s-section) + var(--slant) * 0.7); }
+.skg-tiles { clip-path: polygon(0 var(--slant), 100% 0, 100% calc(100% - var(--slant)), 0 100%); }
+/* The first section climbs over the photo at the top of the page. */
+:is(.skg-band, .portfolio):first-child { z-index: 1; margin-top: calc(var(--slant) * -1); }
+.header:not(.header--home)::before { content: ""; position: absolute; z-index: 0; right: 0; bottom: -1px; left: 0; height: var(--slant); background: var(--d-ground); clip-path: polygon(0 100%, 100% 0, 100% 100%); }
+.header:not(.header--home)::after { background: linear-gradient(rgb(14 13 16 / 86%), rgb(14 13 16 / 0%) 15rem), linear-gradient(rgb(14 13 16 / 0%) 30%, rgb(14 13 16 / 62%)), linear-gradient(75deg, rgb(14 13 16 / 78%), rgb(14 13 16 / 0%) 60%); }

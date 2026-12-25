@@ -16,6 +16,8 @@ properties at the top of `src/css/system.css`, which every page loads last.
 6. **Content is visible without JavaScript.** Movement on scroll is a CSS scroll timeline, added only where the
    browser has it and the visitor has not asked for less motion.
 7. **One dark theme on every page**, the blog included.
+8. **Every second section is slanted.** Its ground (`--d-band`) is drawn by `::before` behind the content, with edges
+   that rise by `--slant` from left to right. Never clip the section itself: a card or a tip that grows would be cut.
 
 ## Where things go
 

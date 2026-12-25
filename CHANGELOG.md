@@ -9,7 +9,8 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 - Every shared page has a new picture: the project or the page itself above a band with the logo, the name and dawidolko.pl.
 - Live demos of Employee Directory, WeatherApp, ShopApp and MovieVault.
 - The contact section has more in it and no empty screen around it: an email button, the CV and four places to go next. It is the same on the contact page.
-- The Skribly section on the home page has the same edges, spacing and heading size as the others.
+- Slanted sections are back, on every page: Skribly, the projects, the notes, the gallery of hobbies, the blog and the footer stand on a ground with slanted edges.
+- The Skribly section on the home page has the same spacing and heading size as the others.
 - The pages of WidgetMart and Curiosities Magazine are gone.
 
 ## 3.2 (2026-12-25)
