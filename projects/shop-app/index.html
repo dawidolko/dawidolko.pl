@@ -6,14 +6,14 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>Shop App: Full-stack Laravel and Vue shop | Dawid Olko</title>
-    <meta name="description" content="Shop App is a full-stack shop: a Vue 3 storefront over a Laravel 11 API secured with Sanctum, with a basket kept per user in the database. See it." />
+    <meta name="description" content="Shop App is a full-stack shop in Vue 3 and Laravel: filters kept in the address, a cart drawer with undo, one-page checkout and order history. See it." />
     <meta name="author" content="Dawid Olko" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://dawidolko.pl/projects/shop-app/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://dawidolko.pl/projects/shop-app/" />
     <meta property="og:title" content="Shop App: Full-stack Laravel and Vue shop | Dawid Olko" />
-    <meta property="og:description" content="Shop App is a full-stack shop: a Vue 3 storefront over a Laravel 11 API secured with Sanctum, with a basket kept per user in the database. See it." />
+    <meta property="og:description" content="Shop App is a full-stack shop in Vue 3 and Laravel: filters kept in the address, a cart drawer with undo, one-page checkout and order history. See it." />
     <meta property="og:image" content="https://dawidolko.pl/src/assets/img/og/shop-app.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -22,7 +22,7 @@
     <meta property="og:site_name" content="Dawid Olko Portfolio" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Shop App: Full-stack Laravel and Vue shop | Dawid Olko" />
-    <meta name="twitter:description" content="Shop App is a full-stack shop: a Vue 3 storefront over a Laravel 11 API secured with Sanctum, with a basket kept per user in the database. See it." />
+    <meta name="twitter:description" content="Shop App is a full-stack shop in Vue 3 and Laravel: filters kept in the address, a cart drawer with undo, one-page checkout and order history. See it." />
     <meta name="twitter:image" content="https://dawidolko.pl/src/assets/img/og/shop-app.jpg" />
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
@@ -30,7 +30,7 @@
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","@id":"https://dawidolko.pl/projects/shop-app/#project","name":"Shop App","headline":"A basket that survives the browser","description":"Shop App is a full-stack shop: a Vue 3 storefront over a Laravel 11 API secured with Sanctum, with a basket kept per user in the database. See it.","url":"https://dawidolko.pl/projects/shop-app/","image":"https://dawidolko.pl/src/assets/img/og/shop-app.jpg","author":{"@type":"Person","name":"Dawid Olko","url":"https://dawidolko.pl/"},"dateCreated":"2025-02","dateModified":"2025-02","keywords":"Laravel, PHP, Vue.js, Pinia, Vite, MySQL","inLanguage":"en","sameAs":["https://shop.dawidolko.pl","https://github.com/dawidolko/Shop-App-Laravel-Vue"]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","@id":"https://dawidolko.pl/projects/shop-app/#project","name":"Shop App","headline":"Every product on one shelf","description":"Shop App is a full-stack shop in Vue 3 and Laravel: filters kept in the address, a cart drawer with undo, one-page checkout and order history. See it.","url":"https://dawidolko.pl/projects/shop-app/","image":"https://dawidolko.pl/src/assets/img/og/shop-app.jpg","author":{"@type":"Person","name":"Dawid Olko","url":"https://dawidolko.pl/"},"dateCreated":"2025-02","dateModified":"2025-02","keywords":"Laravel, PHP, Vue.js, Pinia, Vite, MySQL","inLanguage":"en","sameAs":["https://shop.dawidolko.pl","https://github.com/dawidolko/Shop-App-Laravel-Vue"]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://dawidolko.pl/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://dawidolko.pl/projects"},{"@type":"ListItem","position":3,"name":"Shop App","item":"https://dawidolko.pl/projects/shop-app/"}]}</script>
     <script src="/a11y/a11y-panel.js" data-accent="#9b00c2" defer></script>
     <link rel="manifest" href="/site.webmanifest" />
@@ -100,7 +100,7 @@
         <p class="project__kind">Full-stack Laravel and Vue shop</p>
         <h1 class="project__title">Shop App</h1>
         <p class="project__dates"><time datetime="2025-02">Feb 2025</time></p>
-        <p class="project__tagline">A basket that survives the browser</p>
+        <p class="project__tagline">Every product on one shelf</p>
         <div class="project__actions">
           <a class="project__button" href="https://shop.dawidolko.pl" target="_blank" rel="noopener noreferrer">Live site<span class="visually-hidden"> (opens in a new tab)</span></a>
           <a class="project__button project__button--ghost" href="https://github.com/dawidolko/Shop-App-Laravel-Vue" target="_blank" rel="noopener noreferrer">Source code<span class="visually-hidden"> (opens in a new tab)</span></a>
@@ -111,16 +111,17 @@
     <main id="main-content" class="project__inner" tabindex="-1">
       <section class="project__section" aria-labelledby="about-heading">
         <h2 class="project__heading" id="about-heading">About the project</h2>
-        <p class="project__text">Shop App is a full-stack shop. Vue 3 renders the storefront (catalogue, categories, brands, product pages, basket and checkout) and Laravel 11 serves it over a JSON API secured with Sanctum. The basket is a table in the database, tied to the signed-in user, so it is still there on the next device and the next day.</p>
+        <p class="project__text">Shop App is a full-stack shop where thirty products stand on shelves, each with its price label. The list narrows by department, price, rating and brand, and the address keeps the choice, so a filtered page can be sent to somebody. A cart drawer with undo leads to a one-page checkout and to a history with &quot;Order again&quot;.</p>
+        <p class="project__text">Vue 3 draws the shop and a Laravel API with Sanctum counts every price.</p>
       </section>
       <section class="project__section" aria-labelledby="shows-heading">
         <h2 class="project__heading" id="shows-heading">What it demonstrates</h2>
         <ul class="project__shows">
-          <li>The basket is a table, not browser state</li>
-          <li>Checkout writes the paperwork</li>
-          <li>Browse by category or by brand</li>
-          <li>Search over the catalogue</li>
-          <li>Token authentication</li>
+          <li>Filters kept in the address of the page</li>
+          <li>A cart drawer with undo</li>
+          <li>Prices and delivery counted on the server</li>
+          <li>Order history with one-click reorder</li>
+          <li>Light and dark theme</li>
         </ul>
       </section>
       <section class="project__section" aria-labelledby="stack-heading">
@@ -134,7 +135,36 @@
           <li>MySQL</li>
         </ul>
       </section>
-
+      <section class="project__section" aria-labelledby="gallery-heading">
+        <h2 class="project__heading" id="gallery-heading">Screenshots</h2>
+        <ul class="gallery">
+          <li>
+            <a class="gallery__link" href="/src/assets/img/work/shop-app/desktop-1.webp" data-index="0">
+              <img src="/src/assets/img/work/shop-app/desktop-1.webp" alt="Shop App, desktop view 1" width="1600" height="1000" loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li>
+            <a class="gallery__link" href="/src/assets/img/work/shop-app/desktop-2.webp" data-index="1">
+              <img src="/src/assets/img/work/shop-app/desktop-2.webp" alt="Shop App, desktop view 2" width="1600" height="1000" loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li>
+            <a class="gallery__link" href="/src/assets/img/work/shop-app/desktop-3.webp" data-index="2">
+              <img src="/src/assets/img/work/shop-app/desktop-3.webp" alt="Shop App, desktop view 3" width="1600" height="1000" loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li>
+            <a class="gallery__link" href="/src/assets/img/work/shop-app/desktop-4.webp" data-index="3">
+              <img src="/src/assets/img/work/shop-app/desktop-4.webp" alt="Shop App, desktop view 4" width="1600" height="1000" loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li>
+            <a class="gallery__link" href="/src/assets/img/work/shop-app/mobile.webp" data-index="4">
+              <img src="/src/assets/img/work/shop-app/mobile.webp" alt="Shop App, phone view" width="780" height="1688" loading="lazy" decoding="async" />
+            </a>
+          </li>
+        </ul>
+      </section>
       <nav class="pager" aria-label="Other projects">
         <a class="pager__link" href="/projects/layout-simple/" rel="prev"><span class="pager__label">Previous project</span>Layout Simple</a>
         <a class="pager__link pager__link--next" href="/projects/weather-app/" rel="next"><span class="pager__label">Next project</span>Weather App</a>
@@ -180,6 +210,6 @@
       </div>
     </footer>
     <script src="/src/js/index.js?v=4" defer></script>
-    
+    <script src="/src/js/project.js?v=3" defer></script>
   </body>
 </html>

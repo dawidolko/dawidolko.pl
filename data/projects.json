@@ -1972,14 +1972,14 @@
     "end": "Feb 2025",
     "dateSource": "linkedin",
     "kind": "Full-stack Laravel and Vue shop",
-    "tagline": "A basket that survives the browser",
-    "summary": "Shop App is a full-stack shop. Vue 3 renders the storefront (catalogue, categories, brands, product pages, basket and checkout) and Laravel 11 serves it over a JSON API secured with Sanctum. The basket is a table in the database, tied to the signed-in user, so it is still there on the next device and the next day.",
+    "tagline": "Every product on one shelf",
+    "summary": "Shop App is a full-stack shop where thirty products stand on shelves, each with its price label. The list narrows by department, price, rating and brand, and the address keeps the choice, so a filtered page can be sent to somebody. A cart drawer with undo leads to a one-page checkout and to a history with \"Order again\". Vue 3 draws the shop and a Laravel API with Sanctum counts every price.",
     "shows": [
-      "The basket is a table, not browser state",
-      "Checkout writes the paperwork",
-      "Browse by category or by brand",
-      "Search over the catalogue",
-      "Token authentication"
+      "Filters kept in the address of the page",
+      "A cart drawer with undo",
+      "Prices and delivery counted on the server",
+      "Order history with one-click reorder",
+      "Light and dark theme"
     ],
     "stack": [
       "Laravel",
@@ -1992,7 +1992,7 @@
     "live": "https://shop.dawidolko.pl",
     "video": "",
     "private": false,
-    "metaDescription": "Shop App is a full-stack shop: a Vue 3 storefront over a Laravel 11 API secured with Sanctum, with a basket kept per user in the database."
+    "metaDescription": "Shop App is a full-stack shop in Vue 3 and Laravel: filters kept in the address, a cart drawer with undo, one-page checkout and order history."
   },
   {
     "repo": "Weather-App-Laravel-React",

@@ -84,7 +84,7 @@
 - [Shop](https://dawidolko.pl/projects/shop/): Serverless Vue and Firestore shop, Mar 2025. The same shop, without a backend.
 - [Employee Directory](https://dawidolko.pl/projects/employee-directory/): Laravel data browser, Feb 2025. 300 000 employees, one query at a time.
 - [Layout Simple](https://dawidolko.pl/projects/layout-simple/): Vue landing page built from components, Feb 2025. Content lives in files, not in templates.
-- [Shop App](https://dawidolko.pl/projects/shop-app/): Full-stack Laravel and Vue shop, Feb 2025. A basket that survives the browser.
+- [Shop App](https://dawidolko.pl/projects/shop-app/): Full-stack Laravel and Vue shop, Feb 2025. Every product on one shelf.
 - [Weather App](https://dawidolko.pl/projects/weather-app/): Full-stack Laravel and React weather app, Jan 2025. Weather that remembers.
 - [WiFiDirect File Transfer](https://dawidolko.pl/projects/wifidirect-file-transfer/): Android application, Nov 2024 – Jan 2025. Two phones, no network.
 - [dawidolko.pl](https://dawidolko.pl/projects/dawidolko-pl/): Personal website without a framework, Jan 2023 – present. Multi-page personal website built from scratch.

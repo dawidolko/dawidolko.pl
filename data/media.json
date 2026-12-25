@@ -1495,7 +1495,33 @@
     "videoPoster": ""
   },
   "shop-app": {
-    "gallery": [],
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "desktop-4.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
     "demo": false,
     "still": "/src/assets/img/work/shop-app/poster.webp",
     "videoPoster": ""

@@ -34,7 +34,6 @@ const PICTURES = {
   "language-courses": { url: "https://languagecourses.dawidolko.pl/", locale: "pl-PL", hide: ".lc-demo-notice" },
   rentalvod: { url: "https://rentalvod.dawidolko.pl/movies", locale: "pl-PL", hide: ".rv-demo-notice", scroll: ".product-grid", css: ".product-grid{scroll-margin-top:92px}" },
   shop: { image: "../Shop-Vue-Firestore-Demo/docs/img/main.png" },
-  "shop-app": { image: ["../Shop-App-Laravel-Vue/docs/readme/banner.webp"], ground: "#e9e9ec" },
   "skribly-api": page("skribly-api"),
   "skribly-bot": page("skribly-bot"),
   "skribly-core": page("skribly-core"),
