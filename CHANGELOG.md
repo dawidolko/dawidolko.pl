@@ -4,7 +4,7 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
-- Every project in the longer list shows its logo.
+- Every project in the longer list shows its logo, and nine that had only initials have a drawn mark now.
 - New pictures, preview and text of BitRecruit: the menu, a filtered list with its own address, and saved offers.
 - Every project has a page now, also the ones still in progress, each with the month it started: Janta Meble, GroceryLens, RecruitScout, Lex, Venue, SOM, Archive, the parts of Skribly, CS Bot DC and the programming course sites.
 - Obwodnik, Kamionka and RecruitScout join the main projects.
