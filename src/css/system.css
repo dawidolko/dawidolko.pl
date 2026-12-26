@@ -276,6 +276,7 @@ a.nav__box:hover, a.nav__box:focus-visible, a.nav__box[aria-current="page"], .na
   .portfolio__peek, .portfolio__shot, .portfolio__cue, .portfolio__box .portfolio__img, .portfolio__box .portfolio__title-icon, .more__title a::before, .more__float, .more__shot { transition: none; animation: none; }
 }
 html.a11yp-motion :is(.portfolio__body .portfolio__box, .more__card) { translate: none; transform: none; }
+.more__logo { width: 4.8rem; height: 4.8rem; margin: 0 0 0.4rem; border-radius: 1.1rem; object-fit: contain; }
 .more__title { margin: 0; color: var(--d-text); font-size: 1.9rem; font-weight: 700; line-height: 1.3; }
 .more__tagline { order: 2; margin: 0; color: var(--d-soft); font-size: 1.5rem; line-height: 1.5; }
 .more__date { order: 3; margin: auto 0 0; padding-top: 0.6rem; color: var(--d-faint); font-size: var(--t-small); }

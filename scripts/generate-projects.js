@@ -329,7 +329,7 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <meta name="twitter:image" content="${ogImage}" />
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
-    <link rel="preload" as="style" href="/src/css/system.css?v=11" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=12" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
@@ -342,7 +342,7 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=5" />
-    <link rel="stylesheet" href="/src/css/system.css?v=11" />
+    <link rel="stylesheet" href="/src/css/system.css?v=12" />
     <script src="/skribly/skribly-gate.js?v=3" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -491,6 +491,7 @@ function moreProjects(html) {
     .map((p) => {
       const [button, tip] = tipMarkup(p);
       return `          <li class="more__card"${preview(p.slug).replace(/ data-demo=.*/, "")}>
+            <img class="more__logo" src="/src/assets/img/logos/${p.slug}.webp" alt="" width="48" height="48" loading="lazy" decoding="async" />
             <h3 class="more__title"><a href="/projects/${p.slug}/">${esc(p.title)}</a></h3>
             <p class="more__date">${esc(dateRange(p))}</p>
             <p class="more__tagline">${esc(p.tagline)}</p>
