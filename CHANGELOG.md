@@ -7,7 +7,7 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 - Every project has a page now, also the ones still in progress, each with the month it started: Janta Meble, GroceryLens, RecruitScout, Lex, Venue, SOM, Archive, the parts of Skribly, CS Bot DC and the programming course sites.
 - Obwodnik, Kamionka and RecruitScout join the main projects.
 - Every shared page has a new picture: the project or the page itself above a band with the logo, the name and dawidolko.pl.
-- New texts, pictures and share pictures of Weather App, Employee Directory, MovieVault, Shop App, RentalVOD and Language Courses, which got a new interface.
+- New texts, pictures and share pictures of Weather App, Employee Directory, MovieVault, Shop App, RentalVOD, Language Courses and CinemaReserve, which got a new interface.
 - The cards of Shop App, RentalVOD and Language Courses show the app itself, no longer the thumbnail of an old video.
 - Live demos of Employee Directory, WeatherApp, ShopApp and MovieVault.
 - The contact section has more in it and no empty screen around it: an email button, the CV and four places to go next. It is the same on the contact page.

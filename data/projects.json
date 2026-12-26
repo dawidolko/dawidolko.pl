@@ -1523,14 +1523,14 @@
     "end": "Feb 2026",
     "dateSource": "linkedin",
     "kind": "Full-stack cinema booking application",
-    "tagline": "Full-Stack Cinema Seat Reservation Platform",
-    "summary": "CinemaReserve is a full-stack cinema booking application inspired by real-world systems such as Multikino and Helios. Visitors browse the \"Now Showing\" catalogue, pick a screening, choose seats on an interactive colour-coded seat map, and manage their own reservations. Administrators get a Berry-inspired panel covering movies, screenings, halls, users, reservations and site content.",
+    "tagline": "From the programme to a ticket with a QR code",
+    "summary": "CinemaReserve is a made-up chain of five cinemas that shows films anybody may show: open films made with Blender and classics out of copyright, each with its poster, stills and a clip. A visitor picks a cinema, a day and a showing, chooses seats on a map of the hall, adds something from the bar and gets a ticket with a QR code. The seats are held on the server for eight minutes, so nobody sells the same one twice. A panel plans the programme, draws the halls and shows the income.",
     "shows": [
-      "Home",
-      "Movie Detail",
-      "Seat Selection",
-      "My Reservations",
-      "Auth"
+      "A seat map with seats held for eight minutes",
+      "24 real films with posters, stills and clips",
+      "Offers and club points counted on the server",
+      "A planner that refuses overlapping showings",
+      "Polish and English, light and dark theme"
     ],
     "stack": [
       "Angular",
@@ -1542,7 +1542,8 @@
     ],
     "live": "https://cinema.dawidolko.pl",
     "video": "https://youtu.be/7ygXIAm0sFc",
-    "private": false
+    "private": false,
+    "metaDescription": "CinemaReserve is a full-stack cinema chain in Angular and Node.js: a 14-day programme, seat maps with held seats, tickets with QR codes and a panel."
   },
   {
     "repo": "DevTechBlog-Platform-React",

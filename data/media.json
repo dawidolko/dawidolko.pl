@@ -1071,33 +1071,33 @@
   "cinemareserve": {
     "gallery": [
       {
-        "file": "shot-1.webp",
-        "width": 1280,
-        "height": 800
+        "file": "desktop-1.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-2.webp",
-        "width": 1280,
-        "height": 800
+        "file": "desktop-2.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-3.webp",
-        "width": 1280,
-        "height": 800
+        "file": "desktop-3.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-4.webp",
-        "width": 1280,
-        "height": 800
+        "file": "desktop-4.webp",
+        "width": 1600,
+        "height": 1000
       },
       {
-        "file": "shot-5.webp",
-        "width": 1280,
-        "height": 800
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
       }
     ],
     "demo": false,
-    "still": "/src/assets/img/work/cinemareserve/shot-1.webp",
+    "still": "/src/assets/img/work/cinemareserve/desktop-1.webp",
     "videoPoster": "/src/assets/img/video/7ygXIAm0sFc.webp"
   },
   "devpulse": {

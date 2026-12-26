@@ -25,7 +25,6 @@ const PICTURES = {
   "anfis-vs-classical-machine-learning": { image: ["../Comparison-ANFIS-Classical-Machine-Learning-Models-Python/docs/readme/membership-wine.webp"], ground: "#fff" },
   "airline-passenger-satisfaction": { image: work("airline-passenger-satisfaction", "shot-4"), ground: "#fff" },
   "atm-simulator": { image: ["../ATM-System-Java-Swing/img/photo18.png", "../ATM-System-Java-Swing/img/photo17.png"], ground: "#8d8778" },
-  cinemareserve: { url: "https://cinema.dawidolko.pl/", scroll: "#now-showing", css: "#now-showing{scroll-margin-top:80px;padding-top:24px!important}" },
   "cs-discord-bot": page("cs-discord-bot"),
   datafusion: { image: ["data_stats", "charts"].map((name) => `../DataFusion-App-Python/src/assets/${name}.png`), ground: "#4a5a6e" },
   "github-achievements": { image: ["Starstruck", "PullShark", "GalaxyBrain", "PairExtraordinaire", "Quickdraw"].map((name) => `../Github-Badges-Achievements/assets/badges/${name}.png`), ground: "#22252b" },

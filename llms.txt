@@ -68,7 +68,7 @@
 - [Cyber Security Attacks Classifier](https://dawidolko.pl/projects/cyber-security-attacks-classifier/): Machine learning classifier, Apr 2026 – Jun 2026. End-to-end multiclass classification of network attacks.
 - [Wine Quality Classification](https://dawidolko.pl/projects/wine-quality-classification/): Machine learning study, Apr 2026 – May 2026. Multiclass wine quality classification with leakage-free scikit-learn pipelines.
 - [BitRecruit](https://dawidolko.pl/projects/bitrecruit/): IT job board front end, Feb 2026 – Mar 2026. IT Career Platform.
-- [CinemaReserve](https://dawidolko.pl/projects/cinemareserve/): Full-stack cinema booking application, Jan 2026 – Feb 2026. Full-Stack Cinema Seat Reservation Platform.
+- [CinemaReserve](https://dawidolko.pl/projects/cinemareserve/): Full-stack cinema booking application, Jan 2026 – Feb 2026. From the programme to a ticket with a QR code.
 - [DevPulse](https://dawidolko.pl/projects/devpulse/): Developer blog as a React single-page app, Jan 2026 – Feb 2026. Modern Developer Tech Blog with React & TypeScript.
 - [MovieVault](https://dawidolko.pl/projects/movievault/): Full-stack movie review platform, Jan 2026 – Feb 2026. Every movie gets two scores.
 - [SmartRecommender](https://dawidolko.pl/projects/smartrecommender/): Full-stack e-commerce recommendation platform, Dec 2024 – Feb 2026. Full-Stack Product Recommendation Platform.
