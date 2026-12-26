@@ -1496,13 +1496,13 @@
     "dateSource": "linkedin",
     "kind": "IT job board front end",
     "tagline": "IT Career Platform",
-    "summary": "BitRecruit is a modern IT job board platform built with Next.js, React, Mantine UI and Tailwind CSS. It ships with built-in mock data (48 realistic job offers generated at build time), so the whole application runs client-side with no server required.",
+    "summary": "BitRecruit is an IT job board front end built with Next.js, React, Mantine UI and Tailwind CSS. The menu, the filters and the address of the page always agree, so any filtered list can be shared as a link, and offers can be saved on the device. It ships with 48 sample offers from made-up companies and runs without a server.",
     "shows": [
-      "Filter offers",
-      "Pagination",
-      "Sorting",
-      "Grid / List view",
-      "Salary display"
+      "Filters in the address",
+      "Menu made from the offers",
+      "Saved offers",
+      "Sorting and pages",
+      "Grid and list view"
     ],
     "stack": [
       "Next.js",
