@@ -2086,14 +2086,14 @@
     "end": "Jun 2024",
     "dateSource": "linkedin",
     "kind": "Laravel course enrolment platform",
-    "tagline": "Enrolment, not just a catalogue",
-    "summary": "Language Courses is a course enrolment platform. Visitors browse the catalogue, open a course to see its lessons and teacher, and add it to a basket with the date they want. Checking out turns the basket into enrolments (real rows against the user, each with a lesson date and a status) rather than an order that somebody has to type into a system afterwards.",
+    "tagline": "See the whole course before you enrol",
+    "summary": "Language Courses is a school that shows everything before the enrolment: 27 courses in 15 languages, each with its level, the plan of every lesson, phrases, the teacher and the price. A short placement test in English, German or Spanish explains every answer and points to a course. After the enrolment the student has a timetable that skips Polish holidays, a calendar file and a confirmation to print.",
     "shows": [
-      "A basket that produces enrolments",
-      "A date chosen at the point of buying",
-      "Roles enforced by middleware",
-      "An admin area that covers the whole model",
-      "Accounts with a profile"
+      "A placement test that explains every answer",
+      "The plan of every lesson before the enrolment",
+      "Start dates counted around Polish holidays",
+      "A timetable, a calendar file and a confirmation",
+      "Light and dark theme"
     ],
     "stack": [
       "Laravel",
@@ -2105,7 +2105,7 @@
     "live": "https://languagecourses.dawidolko.pl",
     "video": "https://youtu.be/Rjnw00AN1Xw",
     "private": false,
-    "metaDescription": "Language Courses is a Laravel enrolment platform: browse courses, see lessons and teachers, pick a date and check out into real enrolments."
+    "metaDescription": "Language Courses is a Laravel school with 27 courses in 15 languages, a placement test, full lesson plans, start dates and a student timetable."
   },
   {
     "repo": "TechByte-Project-Laravel",
@@ -2143,14 +2143,14 @@
     "end": "May 2024",
     "dateSource": "linkedin",
     "kind": "Laravel film rental platform",
-    "tagline": "Rules the admin can rewrite",
-    "summary": "RentalVOD rents films. A visitor browses the catalogue, a signed-in user fills a basket, checks out and gets a loan with a return date; a premium upgrade unlocks the extended version of a title. Around that sit loyalty points, referral codes, friendships, opinions and recommendations between users.",
+    "tagline": "Rent an old classic and press play",
+    "summary": "RentalVOD rents films, and the films are real: forty titles, from the classics of the public domain to the open films of Blender, each with its poster, stills, cast and source. A visitor chooses by genre, length or decade, a signed-in user picks the days, pays in a simulated checkout and watches the recording on the site for as long as the rental lasts. Points, friends who recommend and an admin panel in which the recommendation rule can be rewritten stand around it.",
     "shows": [
-      "An editable recommendation rule",
-      "Rentals, not purchases",
-      "Loyalty points and referral codes",
-      "Friends who can recommend",
-      "Opinions with ratings"
+      "Forty real films with their sources named",
+      "A player that opens only for a running rental",
+      "Choosing by genre, length or decade",
+      "Loyalty points and friends who recommend",
+      "A recommendation rule the admin can edit"
     ],
     "stack": [
       "Laravel",
@@ -2162,7 +2162,7 @@
     "live": "https://rentalvod.dawidolko.pl",
     "video": "https://www.youtube.com/watch?v=uPIp8MLDDec",
     "private": false,
-    "metaDescription": "RentalVOD rents films: browse the catalogue, fill a basket and get a loan with a return date, plus premium titles, loyalty points and referrals."
+    "metaDescription": "RentalVOD is a Laravel film rental: forty real films with posters and stills, rentals by the day, a player for rented films and loyalty points."
   },
   {
     "repo": "ATM-System-Java-Swing",

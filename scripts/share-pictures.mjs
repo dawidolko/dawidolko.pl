@@ -31,8 +31,6 @@ const PICTURES = {
   "github-achievements": { image: ["Starstruck", "PullShark", "GalaxyBrain", "PairExtraordinaire", "Quickdraw"].map((name) => `../Github-Badges-Achievements/assets/badges/${name}.png`), ground: "#22252b" },
   grocerylens: { image: ["../GroceryLens-Classifier-ONNX/docs/readme/banner.webp"], ground: "#12301f" },
   "it-help-desk": { image: "../ITHelpDeskSystem-Project-ASPNetCore-Vue/docs/screenshots/statistics.webp" },
-  "language-courses": { url: "https://languagecourses.dawidolko.pl/", locale: "pl-PL", hide: ".lc-demo-notice" },
-  rentalvod: { url: "https://rentalvod.dawidolko.pl/movies", locale: "pl-PL", hide: ".rv-demo-notice", scroll: ".product-grid", css: ".product-grid{scroll-margin-top:92px}" },
   shop: { image: "../Shop-Vue-Firestore-Demo/docs/img/main.png" },
   "skribly-api": page("skribly-api"),
   "skribly-bot": page("skribly-bot"),

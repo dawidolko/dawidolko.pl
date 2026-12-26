@@ -1618,7 +1618,33 @@
     "videoPoster": ""
   },
   "language-courses": {
-    "gallery": [],
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "desktop-4.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
     "demo": false,
     "still": "/src/assets/img/work/language-courses/poster.webp",
     "videoPoster": "/src/assets/img/video/Rjnw00AN1Xw.webp"
@@ -1651,7 +1677,33 @@
     "videoPoster": ""
   },
   "rentalvod": {
-    "gallery": [],
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "desktop-4.webp",
+        "width": 1600,
+        "height": 1000
+      },
+      {
+        "file": "mobile.webp",
+        "width": 780,
+        "height": 1688
+      }
+    ],
     "demo": false,
     "still": "/src/assets/img/work/rentalvod/poster.webp",
     "videoPoster": "/src/assets/img/video/uPIp8MLDDec.webp"

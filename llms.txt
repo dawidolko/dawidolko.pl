@@ -88,9 +88,9 @@
 - [Weather App](https://dawidolko.pl/projects/weather-app/): Full-stack Laravel and React weather app, Jan 2025. Weather that remembers.
 - [WiFiDirect File Transfer](https://dawidolko.pl/projects/wifidirect-file-transfer/): Android application, Nov 2024 – Jan 2025. Two phones, no network.
 - [dawidolko.pl](https://dawidolko.pl/projects/dawidolko-pl/): Personal website without a framework, Jan 2023 – present. Multi-page personal website built from scratch.
-- [Language Courses](https://dawidolko.pl/projects/language-courses/): Laravel course enrolment platform, May 2024 – Jun 2024. Enrolment, not just a catalogue.
+- [Language Courses](https://dawidolko.pl/projects/language-courses/): Laravel course enrolment platform, May 2024 – Jun 2024. See the whole course before you enrol.
 - [TechByte](https://dawidolko.pl/projects/techbyte/): Laravel computer store on Oracle, Mar 2024 – May 2024. A shop that runs on Oracle.
-- [RentalVOD](https://dawidolko.pl/projects/rentalvod/): Laravel film rental platform, Apr 2024 – May 2024. Rules the admin can rewrite.
+- [RentalVOD](https://dawidolko.pl/projects/rentalvod/): Laravel film rental platform, Apr 2024 – May 2024. Rent an old classic and press play.
 - [ATM Simulator](https://dawidolko.pl/projects/atm-simulator/): Java desktop simulator, Dec 2023 – Jan 2024. A cash machine with a real ledger.
 - [FitnessGym](https://dawidolko.pl/projects/fitnessgym/): React marketing site with a shop, Mar 2023 – Apr 2023. A gym site with a shop attached.
 - [F1 Zone](https://dawidolko.pl/projects/f1-zone/): Poster shop in plain JavaScript, Feb 2023 – Mar 2023. A poster shop without a framework.
