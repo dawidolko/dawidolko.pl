@@ -2,6 +2,12 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 3.3.1 (2026-12-27)
+
+Project dates that agree with LinkedIn.
+
+- Nineteen projects carry the same start and end as the LinkedIn profile, for example NeoBank and BitRecruit until December 2026 and the projects still in work as "present".
+
 ## 3.3 (2026-12-26)
 
 Every project has its own page, four more demos can be opened, and slanted sections are back.

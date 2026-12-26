@@ -17,19 +17,19 @@
 
 - [Janta Meble](https://dawidolko.pl/projects/janta-meble/): Website and 3D planner of a carpentry workshop, Dec 2026 – present. Plan a room in 3D and send it to the workshop.
 - [GroceryLens](https://dawidolko.pl/projects/grocerylens/): Grocery recognition from a phone photo, Dec 2026 – present. From PyTorch to a small ONNX model in Docker.
-- [Fleetscope](https://dawidolko.pl/projects/fleetscope/): Bilingual vehicle registration statistics, Nov 2026 – Dec 2026. What the roads really drive: official registration data from Poland's CEPiK register and Eurostat.
-- [Revline](https://dawidolko.pl/projects/revline/): Bilingual motoring news and recalls feed, Nov 2026 – Dec 2026. Motoring news and safety recalls for the cars you care about.
-- [Voltfare](https://dawidolko.pl/projects/voltfare/): Bilingual EV charging cost calculator, Nov 2026 – Dec 2026. What charging an electric car really costs.
-- [RigReady](https://dawidolko.pl/projects/rigready/): Bilingual game deals and requirements checker, Nov 2026 – Dec 2026. Game deals that your PC can actually run.
-- [Ratepulse](https://dawidolko.pl/projects/ratepulse/): Bilingual exchange rate and gold tracker, Nov 2026 – Dec 2026. Currencies and gold, with the story behind the numbers.
-- [Airwise](https://dawidolko.pl/projects/airwise/): Bilingual air quality forecast, Nov 2026 – Dec 2026. When is the air good enough to open the window.
-- [Citymatch](https://dawidolko.pl/projects/citymatch/): Bilingual city ranking tool, Nov 2026 – Dec 2026. Find the city that fits your life.
-- [Rollcall](https://dawidolko.pl/projects/rollcall/): Bilingual parliamentary voting record, Nov 2026 – Dec 2026. Official voting records of the Polish Sejm and Polish MEPs.
-- [Verifirm](https://dawidolko.pl/projects/verifirm/): Bilingual company verification tool, Nov 2026 – Dec 2026. Check a company before you pay it: KRS, VAT white list, VIES and GLEIF.
-- [Skyboard](https://dawidolko.pl/projects/skyboard/): Bilingual airport departures and weather board, Nov 2026 – Dec 2026. Split-flap departures board, live airport METAR weather and runways.
-- [Obwodnik](https://dawidolko.pl/projects/obwodnik/): Home electrics to plan, wire and measure, Dec 2026. Plan the wiring of a flat, switch the power on and see what happens.
-- [Kamionka](https://dawidolko.pl/projects/kamionka/): Farm and quarry game in Flutter, Dec 2026. Dig stone, build a farm and climb the league.
-- [Frontend Skills](https://dawidolko.pl/projects/frontend-skills/): Open-source skills for AI coding agents, Nov 2026. Front-end skills for every AI coding agent.
+- [Fleetscope](https://dawidolko.pl/projects/fleetscope/): Bilingual vehicle registration statistics, Nov 2026 – present. What the roads really drive: official registration data from Poland's CEPiK register and Eurostat.
+- [Revline](https://dawidolko.pl/projects/revline/): Bilingual motoring news and recalls feed, Nov 2026 – present. Motoring news and safety recalls for the cars you care about.
+- [Voltfare](https://dawidolko.pl/projects/voltfare/): Bilingual EV charging cost calculator, Nov 2026 – present. What charging an electric car really costs.
+- [RigReady](https://dawidolko.pl/projects/rigready/): Bilingual game deals and requirements checker, Nov 2026 – present. Game deals that your PC can actually run.
+- [Ratepulse](https://dawidolko.pl/projects/ratepulse/): Bilingual exchange rate and gold tracker, Nov 2026 – present. Currencies and gold, with the story behind the numbers.
+- [Airwise](https://dawidolko.pl/projects/airwise/): Bilingual air quality forecast, Nov 2026 – present. When is the air good enough to open the window.
+- [Citymatch](https://dawidolko.pl/projects/citymatch/): Bilingual city ranking tool, Nov 2026 – present. Find the city that fits your life.
+- [Rollcall](https://dawidolko.pl/projects/rollcall/): Bilingual parliamentary voting record, Nov 2026 – present. Official voting records of the Polish Sejm and Polish MEPs.
+- [Verifirm](https://dawidolko.pl/projects/verifirm/): Bilingual company verification tool, Nov 2026 – present. Check a company before you pay it: KRS, VAT white list, VIES and GLEIF.
+- [Skyboard](https://dawidolko.pl/projects/skyboard/): Bilingual airport departures and weather board, Nov 2026 – present. Split-flap departures board, live airport METAR weather and runways.
+- [Obwodnik](https://dawidolko.pl/projects/obwodnik/): Home electrics to plan, wire and measure, Dec 2026 – present. Plan the wiring of a flat, switch the power on and see what happens.
+- [Kamionka](https://dawidolko.pl/projects/kamionka/): Farm and quarry game in Flutter, Dec 2026 – present. Dig stone, build a farm and climb the league.
+- [Frontend Skills](https://dawidolko.pl/projects/frontend-skills/): Open-source skills for AI coding agents, Nov 2026 – present. Front-end skills for every AI coding agent.
 - [Comment Moderator LLM](https://dawidolko.pl/projects/comment-moderator-llm/): LLM application, Nov 2026. Forum comment moderation with a local LLM and RAG over the forum rules.
 - [Student Assistant LLM](https://dawidolko.pl/projects/student-assistant-llm/): LLM application, Nov 2026. Polish student assistant on Bielik with RAG over university documents.
 - [Marketing Creator LLM](https://dawidolko.pl/projects/marketing-creator-llm/): LLM application, Nov 2026. Marketing copy from a local LLM, from typed facts or a product photo.
@@ -55,19 +55,19 @@
 - [SOM](https://dawidolko.pl/projects/som/): Child-protection standards of a school, Nov 2026 – present. A working system instead of a document.
 - [Archive](https://dawidolko.pl/projects/archive/): Handwritten registers turned into data, Nov 2026 – present. The scan beside its reading, line by line.
 - [CV](https://dawidolko.pl/projects/cv/): Static résumé website, Sep 2026 – present. The page is the source, the PDF is the export.
-- [ZbudujKompa](https://dawidolko.pl/projects/zbudujkompa/): Bilingual reference website for PC builders, Jul 2026 – Dec 2026. Build your PC without guessing.
+- [ZbudujKompa](https://dawidolko.pl/projects/zbudujkompa/): Bilingual reference website for PC builders, Jul 2026 – present. Build your PC without guessing.
 - [CS Bot DC](https://dawidolko.pl/projects/cs-discord-bot/): Discord bot of a Counter-Strike community, Aug 2026 – Oct 2026. The server builds itself.
 - [MP Industries](https://dawidolko.pl/projects/mp-industries/): Laravel company website, Jun 2025 – present. Four businesses, one website.
 - [CVForge](https://dawidolko.pl/projects/cvforge/): CV builder that runs in the browser, Aug 2026 – Dec 2026. Write on the sheet, print what you see.
 - [ReelCut](https://dawidolko.pl/projects/reelcut/): Video editor that runs in the browser, Aug 2026 – Dec 2026. Cut the film by its words.
-- [NeoBank](https://dawidolko.pl/projects/neobank/): Full-stack retail banking system, Jul 2026 – Aug 2026. Fullstack Retail Banking Platform.
+- [NeoBank](https://dawidolko.pl/projects/neobank/): Full-stack retail banking system, Jul 2026 – Dec 2026. Fullstack Retail Banking Platform.
 - [BodyKit](https://dawidolko.pl/projects/bodykit/): Front-end web shop with static export, Jun 2026 – Jul 2026. A front-end shop for car body kits and styling parts.
 - [EzPace](https://dawidolko.pl/projects/ezpace/): Running coach product site, Jun 2026 – Jul 2026. A plan counted back from the race date, not bolted onto it.
 - [EzScout](https://dawidolko.pl/projects/ezscout/): Football scouting product site, Jun 2026 – Jul 2026. A report that says whether he is worth buying.
 - [Airline Passenger Satisfaction](https://dawidolko.pl/projects/airline-passenger-satisfaction/): Machine learning classifier, May 2026 – Jun 2026. Multiclass flight-class prediction with a PyTorch MLP built from scratch.
 - [Cyber Security Attacks Classifier](https://dawidolko.pl/projects/cyber-security-attacks-classifier/): Machine learning classifier, Apr 2026 – Jun 2026. End-to-end multiclass classification of network attacks.
 - [Wine Quality Classification](https://dawidolko.pl/projects/wine-quality-classification/): Machine learning study, Apr 2026 – May 2026. Multiclass wine quality classification with leakage-free scikit-learn pipelines.
-- [BitRecruit](https://dawidolko.pl/projects/bitrecruit/): IT job board front end, Feb 2026 – Mar 2026. IT Career Platform.
+- [BitRecruit](https://dawidolko.pl/projects/bitrecruit/): IT job board front end, Feb 2026 – Dec 2026. IT Career Platform.
 - [CinemaReserve](https://dawidolko.pl/projects/cinemareserve/): Full-stack cinema booking application, Jan 2026 – Feb 2026. From the programme to a ticket with a QR code.
 - [DevPulse](https://dawidolko.pl/projects/devpulse/): Developer blog as a React single-page app, Jan 2026 – Feb 2026. Modern Developer Tech Blog with React & TypeScript.
 - [MovieVault](https://dawidolko.pl/projects/movievault/): Full-stack movie review platform, Jan 2026 – Feb 2026. Every movie gets two scores.
@@ -78,8 +78,8 @@
 - [IT Help Desk](https://dawidolko.pl/projects/it-help-desk/): Full-stack ticketing system, Oct 2025 – Nov 2025. Modern IT Help Desk Ticketing System.
 - [TaskApp](https://dawidolko.pl/projects/taskapp/): JavaFX desktop application, Mar 2025 – Jun 2025. Four roles, four applications.
 - [DataFusion](https://dawidolko.pl/projects/datafusion/): Python desktop application for data preparation, Mar 2025 – May 2025. A CSV workbench that runs on the desktop.
-- [FrameVision](https://dawidolko.pl/projects/framevision/): Photography studio you can look through, May 2025 – Dec 2026. Turn the rings and the picture answers.
-- [Rent App](https://dawidolko.pl/projects/rent-app/): Flat finder on an interactive building, Apr 2025 – Dec 2026. Lift a floor off and choose a flat.
+- [FrameVision](https://dawidolko.pl/projects/framevision/): Photography studio you can look through, May 2025. Turn the rings and the picture answers.
+- [Rent App](https://dawidolko.pl/projects/rent-app/): Flat finder on an interactive building, Apr 2025. Lift a floor off and choose a flat.
 - [Kebab](https://dawidolko.pl/projects/kebab/): React restaurant ordering page, Mar 2025. The cart is in one place.
 - [Shop](https://dawidolko.pl/projects/shop/): Serverless Vue and Firestore shop, Mar 2025. The same shop, without a backend.
 - [Employee Directory](https://dawidolko.pl/projects/employee-directory/): Laravel data browser, Feb 2025. 300 000 employees, one query at a time.
@@ -99,7 +99,7 @@
 - [Deepin Desktop Portfolio](https://dawidolko.pl/projects/deepin-desktop-portfolio/): Portfolio shaped like a Deepin desktop, Jun 2023 – Apr 2024. A desktop with a blog inside it.
 - [macOS Desktop Portfolio](https://dawidolko.pl/projects/macos-desktop-portfolio/): Portfolio shaped like a macOS desktop, Jun 2023 – Apr 2024. The dock, the launchpad and the animations.
 - [Website Templates](https://dawidolko.pl/projects/website-templates/): Collection of HTML templates, Jul 2023 – Apr 2024. 170 templates, all of them openable.
-- [GitHub Achievements](https://dawidolko.pl/projects/github-achievements/): Reference site for GitHub badges, Jul 2023 – Apr 2024. Every badge, with the numbers behind it.
+- [GitHub Achievements](https://dawidolko.pl/projects/github-achievements/): Reference site for GitHub badges, Jul 2023 – present. Every badge, with the numbers behind it.
 - [Portfolio](https://dawidolko.pl/projects/portfolio/): Personal site in React, Feb 2026 – present. My projects, CV and photo journal in one place.
 - [WordPress Cinema](https://dawidolko.pl/projects/wordpress-cinema/): WordPress site run in Docker, Feb 2025. A cinema in two containers.
 - [Programming course sites](https://dawidolko.pl/projects/programming-course-sites/): Notes and lab tasks from seven university courses, Apr 2023 – May 2024. C, C++, C#, Java, Python and the web, in one place each.
