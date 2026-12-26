@@ -2,7 +2,9 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
-## Unreleased
+## 3.3 (2026-12-26)
+
+Every project has its own page, four more demos can be opened, and slanted sections are back.
 
 - Every project in the longer list shows its logo, and nine that had only initials have a drawn mark now.
 - New pictures, preview and text of BitRecruit: the menu, a filtered list with its own address, and saved offers.
