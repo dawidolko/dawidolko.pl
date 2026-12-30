@@ -2,6 +2,13 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 3.4 (2026-12-30)
+
+A new logo.
+
+- The letters DO are drawn as one line with a violet dot in the O. The mark replaces the old round badge in the bar, in the browser tab, on the home screen of a phone and on every shared link.
+- The name beside it is part of the logo and reads at any size.
+
 ## 3.3.1 (2026-12-27)
 
 Project dates that agree with LinkedIn.
