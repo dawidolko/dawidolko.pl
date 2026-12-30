@@ -2,6 +2,16 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 3.5 (2026-12-30)
+
+The logo opens the site and carries you from page to page.
+
+- On the first page of a visit the DO line draws itself, the violet dot lands and the page opens out of it. It takes about a second, shows once per tab, and any key, click or scroll skips it.
+- Every change of page is a short form of the same: the page closes into the violet dot and the next one opens out of it. The next page is fetched when the pointer reaches its link, so nothing waits longer.
+- A link to another site of the family, for example the blog, the CV or skribly.pl, closes the page into the same mark.
+- The page is painted beneath the mark, so the first view does not come later. With reduced motion, or with "Stop animations" in the accessibility panel, there is no animation.
+- The texts of ten projects say what the projects can do today, among them GroceryLens, CVForge, ReelCut and Obwodnik.
+
 ## 3.4 (2026-12-30)
 
 A new logo.

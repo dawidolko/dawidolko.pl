@@ -19,7 +19,7 @@ module.exports = {
    */
   mode: 'development',
 
-  entry: { ...pageScripts, pwa: './pwa.js', sw: './sw.js' },
+  entry: { ...pageScripts, pwa: './pwa.js', intro: './intro/do-intro.js', sw: './sw.js' },
 
   output: {
     path: path.resolve(__dirname, 'dist'),

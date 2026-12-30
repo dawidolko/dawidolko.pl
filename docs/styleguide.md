@@ -24,5 +24,7 @@ properties at the top of `src/css/system.css`, which every page loads last.
 - `system.css`: tokens, navigation, page head, buttons, headings, cards, contact, footer, and the page layouts built on them.
 - `<page>.css`: what only that page has. When a rule there and in `system.css` disagree, `system.css` is right.
 - `skribly/`: the amber Skribly entry, band and transition. Amber is Skribly's colour and appears nowhere else.
+- `intro/do-intro.js`: the mark that opens the first page of a visit and plays between pages. The
+  portfolio serves the same file from `public/intro/`; change both together and raise the `?v=` where it is loaded.
 - Project cards, the "More projects" list and the desktops come from `data/projects.json` through
   `npm run generate:projects`. Do not edit them in the HTML.

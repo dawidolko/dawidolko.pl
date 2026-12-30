@@ -36,7 +36,7 @@
     "dateSource": "github",
     "kind": "Grocery recognition from a phone photo",
     "tagline": "From PyTorch to a small ONNX model in Docker",
-    "summary": "GroceryLens recognises fruit, vegetables and packaged products in a photo taken with a phone in a shop. It is a university project on image processing: transfer learning in PyTorch on the Grocery Store Dataset with 81 classes, export to ONNX, quantisation to INT8 and a FastAPI service whose Docker image holds only ONNX Runtime. A photo that matches no known product is answered with unknown. The API and the container are ready; training and the results are in progress.",
+    "summary": "GroceryLens recognises fruit, vegetables and packaged products in a photo taken with a phone in a shop. It is a university project on image processing: transfer learning in PyTorch on the Grocery Store Dataset with 81 classes, export to ONNX, quantisation to INT8 and a FastAPI service whose Docker image holds only ONNX Runtime. A photo that matches no known product is answered with unknown. On the official test photographs, taken in other shops than the training ones, the model reaches 85.2% accuracy. The INT8 version is 11.4 MB instead of 44.9 MB with no loss of accuracy.",
     "shows": [
       "Transfer learning on 81 classes",
       "Export to ONNX and INT8",
@@ -176,7 +176,7 @@
     "dateSource": "linkedin",
     "kind": "Bilingual exchange rate and gold tracker",
     "tagline": "Currencies and gold, with the story behind the numbers",
-    "summary": "Ratepulse shows exchange rates and the price of gold the way people use them: how far a currency has moved, where today sits in its recent range and what a holiday budget buys now compared with a year ago. Złoty rates come from the National Bank of Poland (NBP) tables A, B and C, rates for other base currencies from the European Central Bank euro reference rates, with history from 2002 and 1999 respectively and gold in PLN and EUR since 2013. Rate watch levels stay in the browser; the site is fully static in Polish and English with no accounts and no tracking.",
+    "summary": "Ratepulse shows exchange rates and the price of gold the way people use them: how far a currency has moved, where today sits in its recent range and what a holiday budget buys now compared with a year ago. Złoty rates come from the National Bank of Poland (NBP) tables A, B and C, rates for other base currencies from the European Central Bank euro reference rates, with history from 2002 and 1999 respectively and gold in PLN and EUR since 2013. Currencies are found by code, name or country, and the board sorts by change or by the place in the range. Rate watch levels stay in the browser; the site is fully static in Polish and English with no accounts and no tracking.",
     "metaDescription": "Ratepulse: NBP and ECB exchange rates, currency history since 2002, gold prices and a trip calculator in Polish and English.",
     "shows": [
       "NBP tables A, B and C and ECB cross rates",
@@ -233,7 +233,7 @@
     "dateSource": "linkedin",
     "kind": "Bilingual city ranking tool",
     "tagline": "Find the city that fits your life",
-    "summary": "Citymatch helps with a big decision: where to live. You set weights for pay, housing, air, age, climate, size, jobs and commute and it ranks cities by how well they fit, with the ranking computed in the browser. Polish cities come from Statistics Poland (GUS BDL), the National Bank of Poland and the GIOŚ air monitoring service, and about 885 European cities from Eurostat's Urban Audit, so Wrocław can be compared with Leipzig or Porto on one scale. A monthly workflow refreshes the data; the site is prerendered in Polish and English with no backend and no tracking.",
+    "summary": "Citymatch helps with a big decision: where to live. You set weights for pay, housing, air, age, climate, size, jobs and commute and it ranks cities by how well they fit, with the ranking computed in the browser. Polish cities come from Statistics Poland (GUS BDL), the National Bank of Poland and the GIOŚ air monitoring service, and about 885 European cities from Eurostat's Urban Audit, so Wrocław can be compared with Leipzig or Porto on one scale. Every score opens an explanation with the points, your weight and the year of the figure. A monthly workflow refreshes the data; the site is prerendered in Polish and English with no backend and no tracking.",
     "metaDescription": "Citymatch: rank Polish and European cities on pay, flat prices, air, climate and jobs with your own weights, from GUS, NBP, GIOŚ and Eurostat.",
     "shows": [
       "Sliders for eight weights with a live ranking",
@@ -319,7 +319,7 @@
     "dateSource": "linkedin",
     "kind": "Bilingual airport departures and weather board",
     "tagline": "Split-flap departures board, live airport METAR weather and runways",
-    "summary": "Skyboard is a bilingual React 19 and TanStack Query web application built around a split-flap departures board aesthetic, paired with a Hono Cloudflare Worker for AeroDataBox schedules and OpenSky aircraft positions. It ships with a live snapshot of 360 European and Polish airports (including all 15 scheduled Polish airports with active runways from OurAirports) and 359 live METAR weather observations from aviationweather.gov, a keyboard-accessible airport map and table, flight callsign pinning and an Airwise air-quality link.",
+    "summary": "Skyboard is a bilingual React 19 and TanStack Query web application built around a split-flap departures board aesthetic, paired with a Hono Cloudflare Worker for AeroDataBox schedules and OpenSky aircraft positions. It ships with a live snapshot of 360 European and Polish airports (including all 15 scheduled Polish airports with active runways from OurAirports) and 359 live METAR weather observations from aviationweather.gov, a keyboard-accessible airport map, a table that filters by country and flight category, a search with suggestions on every page, flight callsign pinning and an Airwise air-quality link.",
     "metaDescription": "Skyboard: split-flap airport departures board with live METAR weather, active runways and AeroDataBox/OpenSky integration in Polish and English.",
     "shows": [
       "360 European airports and 15 Polish airports",
@@ -348,7 +348,7 @@
     "dateSource": "linkedin",
     "kind": "Home electrics to plan, wire and measure",
     "tagline": "Plan the wiring of a flat, switch the power on and see what happens",
-    "summary": "Obwodnik is a bilingual learning site about home electrics, made by someone who finished a technical school for electricians. You draw a flat, place sockets and lamps, divide them into circuits, and the site draws the consumer unit in 3D, the single-line diagram and the papers, then lets you look for a hidden fault. On the bench you join 38 parts with wires in the Polish cable colours, and a simulation works out voltages, currents, breakers, residual-current devices, relays, timers and motors and explains in words what is wrong. There are 69 tasks on eleven paths, a virtual meter with a report, practice sheets for the ELE.02 exam, thirteen chapters, six guides, an atlas with a 3D model and both symbols of every part, and calculators with their working. Technical remarks by an electrician are worked into the site. It works with a mouse, touch or only a keyboard, keeps everything in the browser and opens offline.",
+    "summary": "Obwodnik is a bilingual learning site about home electrics, made by someone who finished a technical school for electricians. You draw a flat, place sockets and lamps, divide them into circuits, and the site draws the consumer unit in 3D, the single-line diagram and the papers, then lets you look for a hidden fault. On the bench you join 39 parts with wires in the Polish cable colours, and a simulation works out voltages, currents, breakers, residual-current devices, relays, timers and motors and explains in words what is wrong. There are 72 tasks on eleven paths, a virtual meter with a report, practice sheets for the ELE.02 exam, thirteen chapters, six guides, an atlas with a 3D model and both symbols of every part, and calculators with their working. Technical remarks by an electrician are worked into the site. It works with a mouse, touch or only a keyboard, keeps everything in the browser and opens offline.",
     "metaDescription": "Obwodnik: plan the wiring of a flat, join 38 parts on a bench, measure faults and practise 69 tasks and the ELE.02 exam in the browser.",
     "shows": [
       "A flat planned from walls to consumer unit",
@@ -633,7 +633,7 @@
     "dateSource": "github",
     "kind": "Portable skills for AI coding agents",
     "tagline": "Teach any coding agent how to do the work well",
-    "summary": "agent-skills is a library of skills that tell a coding agent how to do a piece of work well, from picking up a task to the final commit. Version 0.5.0 holds 60 skills for planning, branching, building, testing, review, audits and commits, and one installer sets them up for 15 coding agents, among them Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot. The library works on its own and has no runtime dependencies. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "summary": "agent-skills is a library of skills that tell a coding agent how to do a piece of work well, from picking up a task to the final commit. Version 0.6.0 holds 60 skills for planning, branching, building, testing, review, audits and commits, and one installer sets them up for 15 coding agents, among them Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot. The library works on its own and has no runtime dependencies. It belongs to Skribly, a private, non-commercial project of five co-authors.",
     "shows": [
       "60 skills from a ticket to a commit",
       "One installer for 15 coding agents",
@@ -1247,7 +1247,7 @@
     "dateSource": "git",
     "kind": "CV builder that runs in the browser",
     "tagline": "Write on the sheet, print what you see",
-    "summary": "CVForge is a CV editor that works on the A4 sheet itself: click a line to rewrite it, drag sections and single points, crop a photo into the template. A check with 86 written rules marks the places to correct and says why, for a CV made here or for a PDF and DOCX file you already have. Everything stays in the browser.",
+    "summary": "CVForge is a CV editor that works on the A4 sheet itself: click a line to rewrite it, drag sections and single points, crop a photo into the template. A check with 86 written rules marks the places to correct and says why, for a CV made here or for a PDF and DOCX file you already have, and a CV you load keeps its look. A photo can be cropped, corrected and compared as three variants side by side. Everything stays in the browser.",
     "shows": [
       "Editing on the printed sheet, with undo and keyboard moves",
       "25 templates sharing one document model",
@@ -1275,7 +1275,7 @@
     "dateSource": "git",
     "kind": "Video editor that runs in the browser",
     "tagline": "Cut the film by its words",
-    "summary": "ReelCut is a video editor that runs inside a browser tab. Delete a word in the transcript and the picture and sound go with it, or press once to tidy the speech, level the sound, frame it for a phone and add captions. Everything lands on a real timeline with tracks, keyframes and transitions, and the footage never leaves the device.",
+    "summary": "ReelCut is a video editor that runs inside a browser tab. Delete a word in the transcript and the picture and sound go with it, or press once to tidy the speech, level the sound, frame it for a phone and add captions. It checks the picture and sound of your own recording and proposes corrections, with filters and voice settings beside them. Everything lands on a real timeline with tracks, keyframes and transitions, and the footage never leaves the device.",
     "shows": [
       "Editing by text: hesitations, repeats and pauses marked in Polish and English",
       "One press from a raw recording to a vertical clip",
@@ -1385,9 +1385,10 @@
     "dateSource": "linkedin",
     "kind": "Football scouting product site",
     "tagline": "A report that says whether he is worth buying",
-    "summary": "EzScout is a product site for a football scouting service: packages, process, results and an enquiry form. The premise is deliberately narrow: data collected by hand, minute by minute, and conclusions written by the person who did the watching. Every section on the page exists to support that one claim.",
+    "summary": "EzScout is a product site for a football scouting service: packages, process, results and an enquiry form. The premise is deliberately narrow: data collected by hand, minute by minute, and conclusions written by the person who did the watching. On the match photograph every numbered point opens a short note: what the scout sees, why it matters and what goes into the report.",
     "shows": [
       "Four packages",
+      "A match photograph with notes that open",
       "A sample report with the numbers it rests on",
       "Honest results section",
       "CSS-only FAQ",
@@ -2428,7 +2429,7 @@
     "dateSource": "user",
     "kind": "Personal site in React",
     "tagline": "My projects, CV and photo journal in one place",
-    "summary": "Portfolio is my personal site: a React application with a dark green theme. It opens with who I am and four picked projects, then shows Skribly, the largest thing I build. Behind the menu there are 66 projects with pictures and links to the code, a photo journal with a lightbox, the current CV and a page about me with a GitHub activity calendar. Every address is prerendered HTML that React then hydrates, and the site installs as a PWA that opens offline.",
+    "summary": "Portfolio is my personal site: a React application in the violet and near black of dawidolko.pl. It opens with who I am and four picked projects, then shows Skribly, the largest thing I build. Behind the menu there are 66 projects with pictures and links to the code, a photo journal with a lightbox, the current CV and a page about me with a GitHub activity calendar. Every address is prerendered HTML that React then hydrates, and the site installs as a PWA that opens offline.",
     "shows": [
       "Prerendered React, hydrated in the browser",
       "66 projects, each with its own page",

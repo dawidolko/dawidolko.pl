@@ -32,6 +32,7 @@ converts source photos to responsive WebP.
 - **SEO foundation**: `robots.txt`, `sitemap.xml`, canonical URLs, Open Graph metadata and Google Search Console verification
 - **Accessible markup**: landmark regions, skip links, labelled controls and descriptive alternative text
 - **Self-documenting**: a live [style guide](https://dawidolko.pl/styleguide.html) with its rules in [docs/styleguide.md](docs/styleguide.md), and JSDoc for JavaScript
+- **Logo as the loader**: the DO mark opens the site and carries the visitor from page to page (`intro/do-intro.js`), painted over a finished page and skipped with reduced motion
 - **No runtime framework**: ships plain HTML, compiled CSS and a small JS bundle
 
 ## Screenshots
