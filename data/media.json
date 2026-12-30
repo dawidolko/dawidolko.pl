@@ -202,6 +202,40 @@
     "still": "/src/assets/img/work/skyboard/desktop-1.webp",
     "videoPoster": ""
   },
+  "fivefold": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/fivefold/desktop-1.webp",
+    "videoPoster": ""
+  },
+  "slowlight": {
+    "gallery": [
+      {
+        "file": "desktop-1.webp",
+        "width": 1280,
+        "height": 820
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 820
+      }
+    ],
+    "demo": false,
+    "still": "/src/assets/img/work/slowlight/desktop-1.webp",
+    "videoPoster": ""
+  },
   "obwodnik": {
     "gallery": [
       {

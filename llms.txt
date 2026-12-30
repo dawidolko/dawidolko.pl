@@ -27,9 +27,11 @@
 - [Rollcall](https://dawidolko.pl/projects/rollcall/): Bilingual parliamentary voting record, Nov 2026 – present. Official voting records of the Polish Sejm and Polish MEPs.
 - [Verifirm](https://dawidolko.pl/projects/verifirm/): Bilingual company verification tool, Nov 2026 – present. Check a company before you pay it: KRS, VAT white list, VIES and GLEIF.
 - [Skyboard](https://dawidolko.pl/projects/skyboard/): Bilingual airport departures and weather board, Nov 2026 – present. Split-flap departures board, live airport METAR weather and runways.
+- [Fivefold](https://dawidolko.pl/projects/fivefold/): UI recipes for React, Vue, Svelte, Solid and Angular, Dec 2026 – present. Write the behaviour once, fold it into five frameworks.
+- [Slowlight](https://dawidolko.pl/projects/slowlight/): Live wallpapers for Windows, macOS and Linux, Dec 2026 – present. Animated wallpapers that follow the hour of the day.
 - [Obwodnik](https://dawidolko.pl/projects/obwodnik/): Home electrics to plan, wire and measure, Dec 2026 – present. Plan the wiring of a flat, switch the power on and see what happens.
 - [Kamionka](https://dawidolko.pl/projects/kamionka/): Farm and quarry game in Flutter, Dec 2026 – present. Dig stone, build a farm and climb the league.
-- [Frontend Skills](https://dawidolko.pl/projects/frontend-skills/): Open-source skills for AI coding agents, Nov 2026 – present. Front-end skills for every AI coding agent.
+- [Frontend Skills](https://dawidolko.pl/projects/frontend-skills/): Open-source skills for AI coding agents, Nov 2026 – present. A design from one sentence, skills to build it and an audit.
 - [Comment Moderator LLM](https://dawidolko.pl/projects/comment-moderator-llm/): LLM application, Nov 2026. Forum comment moderation with a local LLM and RAG over the forum rules.
 - [Student Assistant LLM](https://dawidolko.pl/projects/student-assistant-llm/): LLM application, Nov 2026. Polish student assistant on Bielik with RAG over university documents.
 - [Marketing Creator LLM](https://dawidolko.pl/projects/marketing-creator-llm/): LLM application, Nov 2026. Marketing copy from a local LLM, from typed facts or a product photo.

@@ -340,6 +340,72 @@
     "private": false
   },
   {
+    "repo": "fivefold",
+    "slug": "fivefold",
+    "title": "Fivefold",
+    "start": "Dec 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "UI recipes for React, Vue, Svelte, Solid and Angular",
+    "tagline": "Write the behaviour once, fold it into five frameworks",
+    "summary": "Fivefold is a free, open-source collection of the hard parts of an interface: drag and drop, comboboxes, dialogs, forms, virtual lists and more, 13 recipes in all. The behaviour of each lives in one TypeScript file without a framework, and an adapter of a few lines connects it to React, Vue, Svelte, Solid or Angular. One command copies the files into a project, so nothing is added to its dependencies. The same 92 checks run in a real browser on all five versions, with a mouse, touch and a keyboard. The site also has a translator that turns a React or Vue component into the other frameworks in the browser, a phrasebook and eight guides for moving between them.",
+    "metaDescription": "Fivefold: open-source UI recipes that share one core in React, Vue, Svelte, Solid and Angular, with a component translator and a phrasebook.",
+    "shows": [
+      "One core, five thin adapters",
+      "92 browser checks on every version",
+      "A component translator without AI",
+      "Recipes copied with one command",
+      "Keyboard and screen reader support"
+    ],
+    "stack": [
+      "TypeScript",
+      "React",
+      "Vue",
+      "Svelte",
+      "SolidJS",
+      "Angular",
+      "Astro"
+    ],
+    "live": "https://fivefold.dawidolko.pl/",
+    "links": [
+      {
+        "label": "Translator",
+        "url": "https://fivefold.dawidolko.pl/translate/"
+      }
+    ],
+    "video": "",
+    "private": false,
+    "metaTitle": "Fivefold: UI recipes for five frameworks | Dawid Olko"
+  },
+  {
+    "repo": "Slowlight",
+    "slug": "slowlight",
+    "title": "Slowlight",
+    "start": "Dec 2026",
+    "end": "present",
+    "dateSource": "github",
+    "kind": "Live wallpapers for Windows, macOS and Linux",
+    "tagline": "Animated wallpapers that follow the hour of the day",
+    "summary": "Slowlight is a free, open-source program that puts a slowly moving scene behind the desktop icons on Windows, macOS and Linux: dunes, a shoreline from above, rain on a window, the northern lights. Each scene is a small program for the graphics card, not a video, and its light follows the real hour of the day. It draws at most 24 frames a second, sleeps between them, stops behind windows and on the lock screen, and draws one frame a minute on battery. It has no network access, no account and no statistics. The website runs every scene in the browser at any hour of the day, filters them by mood, colour and light, writes the command that puts one on the desktop, and has an editor for scenes of your own.",
+    "metaDescription": "Slowlight: free, open-source live wallpapers for Windows, macOS and Linux that follow the hour of the day and stop when nobody sees them.",
+    "shows": [
+      "Shaders instead of videos",
+      "Stops behind windows and on the lock screen",
+      "The light of the real hour",
+      "One small program for three systems",
+      "A preview of every wallpaper in the browser"
+    ],
+    "stack": [
+      "Rust",
+      "wgpu",
+      "WGSL",
+      "Astro"
+    ],
+    "live": "https://slowlight.dawidolko.pl/",
+    "video": "",
+    "private": false
+  },
+  {
     "repo": "Obwodnik",
     "slug": "obwodnik",
     "title": "Obwodnik",
@@ -348,14 +414,14 @@
     "dateSource": "linkedin",
     "kind": "Home electrics to plan, wire and measure",
     "tagline": "Plan the wiring of a flat, switch the power on and see what happens",
-    "summary": "Obwodnik is a bilingual learning site about home electrics, made by someone who finished a technical school for electricians. You draw a flat, place sockets and lamps, divide them into circuits, and the site draws the consumer unit in 3D, the single-line diagram and the papers, then lets you look for a hidden fault. On the bench you join 39 parts with wires in the Polish cable colours, and a simulation works out voltages, currents, breakers, residual-current devices, relays, timers and motors and explains in words what is wrong. There are 72 tasks on eleven paths, a virtual meter with a report, practice sheets for the ELE.02 exam, thirteen chapters, six guides, an atlas with a 3D model and both symbols of every part, and calculators with their working. Technical remarks by an electrician are worked into the site. It works with a mouse, touch or only a keyboard, keeps everything in the browser and opens offline.",
-    "metaDescription": "Obwodnik: plan the wiring of a flat, join 38 parts on a bench, measure faults and practise 69 tasks and the ELE.02 exam in the browser.",
+    "summary": "Obwodnik is a bilingual learning site about home electrics, made by someone who finished a technical school for electricians. You draw a flat, place sockets and lamps, divide them into circuits, and the site draws the consumer unit in 3D, the single-line diagram and the papers, then lets you look for a hidden fault. On the bench you join 39 parts with wires in the Polish cable colours, and a simulation works out voltages, currents, breakers, residual-current devices, relays, timers and motors and explains in words what is wrong. A course of 102 short steps starts from zero. There are 72 tasks on eleven paths, a virtual meter with a report, practice sheets for the ELE.02 exam, thirteen chapters, six guides, an atlas with a 3D model and both symbols of every part, and calculators with their working. Technical remarks by an electrician are worked into the site. It works with a mouse, touch or only a keyboard, keeps everything in the browser and opens offline.",
+    "metaDescription": "Obwodnik: plan the wiring of a flat, join 39 parts on a bench, measure faults and practise 72 tasks and the ELE.02 exam in the browser.",
     "shows": [
       "A flat planned from walls to consumer unit",
       "A circuit simulation written from scratch",
-      "69 tasks on eleven paths",
+      "72 tasks on eleven paths",
       "Virtual meter and ELE.02 practice",
-      "38 parts in 3D with named terminals"
+      "39 parts in 3D with named terminals"
     ],
     "stack": [
       "Astro",
@@ -402,14 +468,14 @@
     "end": "present",
     "dateSource": "linkedin",
     "kind": "Open-source skills for AI coding agents",
-    "tagline": "Front-end skills for every AI coding agent",
-    "summary": "Frontend Skills is a free, open-source set of skills for AI coding agents that write front-end code. One command, npx github:dawidolko/frontend-skills init, learns the project's stack and its own conventions, then installs only the skills that fit, in the format each agent reads: 17 agents are supported, among them Claude Code, Codex, Cursor, Copilot and Gemini CLI. The audit command checks HTML, CSS, JavaScript and framework templates against 275 rules, each with a stable id, a severity and a public source such as WCAG, MDN or web.dev, and reports the file, the line, why it matters and the fix, with an exit code for CI. explain shows one rule in full. The command is a Node.js CLI with no runtime dependencies, the dictionary holds 50 skills, and 1087 tests check it. The site at skills.dawidolko.pl is in English and Polish.",
-    "metaDescription": "Frontend Skills: free, open-source front-end skills for 17 AI coding agents, fitted to your stack, with an audit of 275 sourced rules.",
+    "tagline": "A design from one sentence, skills to build it and an audit",
+    "summary": "Frontend Skills is a free, open-source toolkit for AI coding agents that write front-end code. One sentence such as \"clinic booking, calm, for older people\" becomes a design system: colours for light and dark, type, spacing, tokens, components for HTML, React or Vue and a preview page. No model is asked; the words choose from a library of 60 colour systems, 51 type pairings and 24 styles, and every pair of text and background is measured. One command, npx github:dawidolko/frontend-skills init, learns the project's stack and conventions and installs only the skills that fit, from 79, for 17 agents, among them Claude Code, Codex, Cursor, Copilot and Gemini CLI. The audit command checks the code against 379 rules, each with a public source such as WCAG, MDN or web.dev, and audit --fix repairs what needs no decision. It also runs as an MCP server and as a GitHub Action. The command has no runtime dependencies. The site at skills.dawidolko.pl is in English and Polish, and its Studio makes a design in the browser.",
+    "metaDescription": "Frontend Skills: free, open-source toolkit for AI coding agents. A design system from one sentence, 79 skills and an audit of 379 sourced rules.",
     "shows": [
-      "One command for every agent",
-      "275 sourced rules with fixes",
-      "Learns your project's conventions",
-      "An audit with an exit code for CI",
+      "A design system from one sentence",
+      "79 skills for 17 coding agents",
+      "379 sourced rules, with automatic fixes",
+      "An MCP server and a GitHub Action",
       "No runtime dependencies"
     ],
     "stack": [
@@ -420,6 +486,10 @@
     ],
     "live": "https://skills.dawidolko.pl",
     "links": [
+      {
+        "label": "Studio",
+        "url": "https://skills.dawidolko.pl/studio/"
+      },
       {
         "label": "Rule dictionary",
         "url": "https://skills.dawidolko.pl/rules/"
@@ -522,8 +592,8 @@
     "dateSource": "user",
     "kind": "Developer tools for AI coding agents",
     "tagline": "From a task to an approved commit",
-    "summary": "Skribly is a private project I build with four friends: an open ecosystem of developer tools, integrations and apps for people who work with AI coding agents, built on shared foundations. It is non-commercial: nothing is sold, it has no clients and offers no services. Skribly Agent 1.2.0, released on 5 December 2026, is a desktop app for macOS, Windows and Linux that runs coding agents such as Claude Code, Codex and Cursor Agent side by side, each in its own Git worktree, and shows which one is working, which waits for a decision and which has finished; it needs no account, sends no telemetry and is open source under the MIT licence, with installers at agent.skribly.pl. agent-skills 0.5.0 gives 15 coding agents 60 tested skills, from a ticket to a tested, reviewed commit, installed with one command; it is open source too, with its catalogue at skills.skribly.pl. Skribly Tracker, the issue tracker for people and agents, rebuilt on Node.js, TypeScript and PostgreSQL with a REST API of 80 operations, is live since 12 December 2026 at tracker.skribly.pl. Skribly Core 0.3.0 holds the shared contracts, Skribly UI 0.3.0 is the design system with 275 accessible React components shown at ui.skribly.pl, and Skribly Docs explains all of it at docs.skribly.pl in English and Polish. Skribly Newsletter is a daily AI digest for developers at newsletter.skribly.pl. Live since the same day: one sign-in for the apps (Skribly ID), the console of the platform (Skribly Hub) and the public API host (Skribly API). In development: a public roadmap with votes (Skribly Feedback) and the templates new apps and sites start from. The team's projects are listed at projects.skribly.pl, the state of the public sites at status.skribly.pl, security, privacy and accessibility notes at trust.skribly.pl and the live tools at tools.skribly.pl; the Discord server is at dc.skribly.pl. Co-created with Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko; Skribly Agent and agent-skills are public at github.com/skribly, and the other repositories open when each part is ready.",
-    "metaDescription": "Skribly is a private, non-commercial project of five developers: open-source Skribly Agent 1.2.0, agent-skills 0.5.0 and shared tools for AI coding agents.",
+    "summary": "Skribly is a private project I build with four friends: an open ecosystem of developer tools, integrations and apps for people who work with AI coding agents, built on shared foundations. It is non-commercial: nothing is sold, it has no clients and offers no services. Skribly Agent 1.3.0, released on 27 December 2026, is a desktop app for macOS, Windows and Linux that runs coding agents such as Claude Code, Codex and Cursor Agent side by side, each in its own Git worktree, and shows which one is working, which waits for a decision and which has finished; it needs no account, sends no telemetry and is open source under the MIT licence, with installers at agent.skribly.pl. agent-skills 0.5.0 gives 15 coding agents 60 tested skills, from a ticket to a tested, reviewed commit, installed with one command; it is open source too, with its catalogue at skills.skribly.pl. Skribly Tracker, the issue tracker for people and agents, rebuilt on Node.js, TypeScript and PostgreSQL with a REST API of 80 operations, is live since 12 December 2026 at tracker.skribly.pl. Skribly Core 0.3.0 holds the shared contracts, Skribly UI 0.3.1 is the design system with 275 accessible React components shown at ui.skribly.pl, and Skribly Docs explains all of it at docs.skribly.pl in English and Polish. Skribly Newsletter is a daily AI digest for developers at newsletter.skribly.pl. Live since the same day: one sign-in for the apps (Skribly ID), the console of the platform (Skribly Hub) and the public API host (Skribly API). Skribly Feedback, a public roadmap with votes, is live at feedback.skribly.pl since 27 December 2026. In development: the templates new apps and sites start from. The team's projects are listed at projects.skribly.pl, the state of the public sites at status.skribly.pl, security, privacy and accessibility notes at trust.skribly.pl and the live tools at tools.skribly.pl; the Discord server is at dc.skribly.pl. Co-created with Piotr Smoła, Michał Pilecki, Konrad Pluta and Mateusz Olko; Skribly Agent and agent-skills are public at github.com/skribly, and the other repositories open when each part is ready.",
+    "metaDescription": "Skribly is a private, non-commercial project of five developers: open-source Skribly Agent 1.3.0, agent-skills 0.5.0 and shared tools for AI coding agents.",
     "shows": [
       "Coding agents side by side in one desktop app",
       "60 skills for 15 coding agents",
@@ -1034,7 +1104,7 @@
     "dateSource": "github",
     "kind": "Polish labour law, with the provisions cited",
     "tagline": "Every answer shows the article it rests on",
-    "summary": "Lex answers questions about Polish labour law in two modes, one for employees and one for experts, and shows the provisions each answer rests on. It reads the consolidated texts of the acts published by the Sejm, checks every answer against its evidence and gives no answer when the evidence is missing. Calculators count the appeal deadline, the notice period, annual leave and severance pay, each with its legal basis. It is in development: a private, non-commercial project of the team, built and tested on made-up or public data only. Nothing is sold or offered.",
+    "summary": "Lex answers questions about Polish labour law in two modes, one for employees and one for experts, and shows the provisions each answer rests on. It reads the consolidated texts of the acts published by the Sejm, checks every answer against its evidence and gives no answer when the evidence is missing. Every conversation keeps its sources in a panel beside it, opened at the quoted article. Calculators count the appeal deadline, the notice period, annual leave and severance pay, each with its legal basis. It is in development: a private, non-commercial project of the team, built and tested on made-up or public data only. Nothing is sold or offered.",
     "shows": [
       "Answers with the article quoted",
       "No answer without evidence",

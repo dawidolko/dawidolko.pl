@@ -2,6 +2,14 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 3.6 (2026-12-31)
+
+Two new projects, and a third that grew up.
+
+- Fivefold, interface recipes for five frameworks, and Slowlight, live wallpapers for three systems, have their pages with pictures.
+- Frontend Skills is described as it is since 1.0: a design system from one sentence, 79 skills and an audit of 379 rules.
+- The page of Skribly names the current versions and the public roadmap.
+
 ## 3.5 (2026-12-30)
 
 The logo opens the site and carries you from page to page.
