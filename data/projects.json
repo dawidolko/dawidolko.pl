@@ -394,13 +394,13 @@
     "dateSource": "github",
     "kind": "Live wallpapers for Windows, macOS and Linux",
     "tagline": "Animated wallpapers that follow the hour of the day",
-    "summary": "Slowlight is a free, open-source program that puts a slowly moving scene behind the desktop icons on Windows, macOS and Linux: dunes, a shoreline from above, rain on a window, the northern lights. Each scene is a small program for the graphics card, not a video, and its light follows the real hour of the day. It draws at most 24 frames a second, sleeps between them, stops behind windows and on the lock screen, and draws one frame a minute on battery. It has no network access, no account and no statistics. The website runs every scene in the browser at any hour of the day, filters them by mood, colour and light, writes the command that puts one on the desktop, and has an editor for scenes of your own.",
+    "summary": "Slowlight is a free, open-source program that puts a slowly moving scene behind the desktop icons on Windows, macOS and Linux: dunes, a shoreline from above, rain on a window, the northern lights. Each scene is a small program for the graphics card, not a video, and its light follows the real hour of the day. It draws at most 24 frames a second, sleeps between them, stops behind windows and on the lock screen, and draws one frame a minute on battery. A window with a gallery of 30 wallpapers and an icon beside the clock choose, pause and change them, so nobody needs a terminal. It has no network access, no account and no statistics. The website runs every scene in the browser at any hour of the day, filters them by mood, colour and light, writes the command that puts one on the desktop, and has an editor for scenes of your own.",
     "metaDescription": "Slowlight: free, open-source live wallpapers for Windows, macOS and Linux that follow the hour of the day and stop when nobody sees them.",
     "shows": [
       "Shaders instead of videos",
       "Stops behind windows and on the lock screen",
       "The light of the real hour",
-      "One small program for three systems",
+      "A window and a tray icon on three systems",
       "A preview of every wallpaper in the browser"
     ],
     "stack": [
