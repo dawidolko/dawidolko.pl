@@ -2,6 +2,10 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 3.6.5 (2026-12-31)
+
+- ZbudujKompa is shown in its graphite and violet look, with the 3D assembly in one frame.
+
 ## 3.6.4 (2026-12-31)
 
 - ZbudujKompa has new pictures, a phone view and a recording of its new look, and is described with its 3D assembly.
