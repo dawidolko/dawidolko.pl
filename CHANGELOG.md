@@ -2,6 +2,10 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 3.6.4 (2026-12-31)
+
+- ZbudujKompa has new pictures, a phone view and a recording of its new look, and is described with its 3D assembly.
+
 ## 3.6.3 (2026-12-31)
 
 - New pictures, a phone view and a short recording for Voltfare, Rollcall, Citymatch, Ratepulse, Skyboard, Skribly Lex, Venue, Archive, SOM, Feedback, agent-skills and the Skribly sites; new pictures of Skribly Tracker 0.10.

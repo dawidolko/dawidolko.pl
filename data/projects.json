@@ -1243,8 +1243,9 @@
     "dateSource": "linkedin",
     "kind": "Bilingual reference website for PC builders",
     "tagline": "Build your PC without guessing",
-    "summary": "ZbudujKompa is a reference site for anyone assembling a computer, published in Polish and English. It covers CPU platforms and sockets, cooling classes, a catalogue of real components, complete reference builds and step-by-step assembly guides, including installing Windows and Linux, which most build guides skip entirely. Each recommendation ships with the reasoning behind it rather than just the verdict.",
+    "summary": "ZbudujKompa is a reference site for anyone assembling a computer, published in Polish and English. It covers CPU platforms and sockets, cooling classes, a catalogue of real components, complete reference builds and step-by-step assembly guides, including installing Windows and Linux, which most build guides skip entirely. Each recommendation ships with the reasoning behind it rather than just the verdict. A 3D scene in the browser puts a whole PC together in fifteen steps, has a practice mode, and shows the build chosen in the configurator.",
     "shows": [
+      "3D assembly",
       "Configurator",
       "Components",
       "Platforms",
@@ -1255,7 +1256,8 @@
       "Next.js",
       "React",
       "TypeScript",
-      "Tailwind CSS"
+      "Tailwind CSS",
+      "three.js"
     ],
     "live": "https://zbudujkompa.dawidolko.pl/pl",
     "video": "",
