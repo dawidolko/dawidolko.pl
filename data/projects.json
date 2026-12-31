@@ -596,7 +596,7 @@
     "metaDescription": "Skribly is a private, non-commercial project of five developers: open-source Skribly Agent 1.3.0, agent-skills 0.5.0 and shared tools for AI coding agents.",
     "shows": [
       "Coding agents side by side in one desktop app",
-      "60 skills for 15 coding agents",
+      "65 skills for 15 coding agents",
       "Open source under the MIT licence",
       "Task tracking people and agents can share",
       "Shared contracts and one design system",
@@ -703,9 +703,9 @@
     "dateSource": "github",
     "kind": "Portable skills for AI coding agents",
     "tagline": "Teach any coding agent how to do the work well",
-    "summary": "agent-skills is a library of skills that tell a coding agent how to do a piece of work well, from picking up a task to the final commit. Version 0.6.0 holds 60 skills for planning, branching, building, testing, review, audits and commits, and one installer sets them up for 15 coding agents, among them Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot. The library works on its own and has no runtime dependencies. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "summary": "agent-skills is a library of skills that tell a coding agent how to do a piece of work well, from picking up a task to the final commit. Version 0.7.0 holds 65 skills for planning, branching, building, testing, review, audits and commits, and one installer sets them up for 15 coding agents, among them Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot. The library works on its own and has no runtime dependencies. It belongs to Skribly, a private, non-commercial project of five co-authors.",
     "shows": [
-      "60 skills from a ticket to a commit",
+      "65 skills from a ticket to a commit",
       "One installer for 15 coding agents",
       "No runtime dependencies",
       "A command that checks the setup"

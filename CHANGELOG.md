@@ -2,6 +2,12 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 3.6.1 (2026-12-31)
+
+- The home page shows eight selected projects: Fivefold, Slowlight, CVForge and ReelCut join the four that were there.
+- Fivefold and Slowlight have full cards with a picture on the projects page.
+- agent-skills is described as it is since 0.7.0: 65 skills.
+
 ## 3.6 (2026-12-31)
 
 Two new projects, and a third that grew up.
