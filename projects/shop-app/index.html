@@ -27,7 +27,7 @@
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
     <script src="/intro/do-intro.js?v=1"></script>
-    <link rel="preload" as="style" href="/src/css/system.css?v=13" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=14" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
@@ -40,7 +40,7 @@
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=5" />
-    <link rel="stylesheet" href="/src/css/system.css?v=13" />
+    <link rel="stylesheet" href="/src/css/system.css?v=14" />
     <script src="/skribly/skribly-gate.js?v=3" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -93,6 +93,7 @@
             <li aria-current="page">Shop App</li>
           </ol>
         </nav>
+        <div class="project__intro">
         <p class="project__kind">Full-stack Laravel and Vue shop</p>
         <h1 class="project__title">Shop App</h1>
         <p class="project__dates"><time datetime="2025-02">Feb 2025</time></p>
@@ -101,10 +102,13 @@
           <a class="project__button" href="https://shop.dawidolko.pl" target="_blank" rel="noopener noreferrer">Live site<span class="visually-hidden"> (opens in a new tab)</span></a>
           <a class="project__button project__button--ghost" href="https://github.com/dawidolko/Shop-App-Laravel-Vue" target="_blank" rel="noopener noreferrer">Source code<span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
+        </div>
+        <figure class="project__shot"><img src="/src/assets/img/work/shop-app/desktop-1.webp" alt="Shop App, desktop view 1" width="1600" height="1000" fetchpriority="high" /></figure>
       </div>
     </header>
 
     <main id="main-content" class="project__inner" tabindex="-1">
+      <div class="project__pair">
       <section class="project__section" aria-labelledby="about-heading">
         <h2 class="project__heading" id="about-heading">About the project</h2>
         <p class="project__text">Shop App is a full-stack shop where thirty products stand on shelves, each with its price label. The list narrows by department, price, rating and brand, and the address keeps the choice, so a filtered page can be sent to somebody. A cart drawer with undo leads to a one-page checkout and to a history with &quot;Order again&quot;.</p>
@@ -120,6 +124,7 @@
           <li>Light and dark theme</li>
         </ul>
       </section>
+      </div>
       <section class="project__section" aria-labelledby="stack-heading">
         <h2 class="project__heading" id="stack-heading">Stack</h2>
         <ul class="project__stack">

@@ -207,15 +207,25 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
       },
       {
         "file": "desktop-2.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "mobile.webp",
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
+    "demo": true,
     "still": "/src/assets/img/work/fivefold/poster.webp",
     "videoPoster": ""
   },
@@ -224,15 +234,20 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
       },
       {
         "file": "desktop-2.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "mobile.webp",
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
+    "demo": true,
     "still": "/src/assets/img/work/slowlight/poster.webp",
     "videoPoster": ""
   },

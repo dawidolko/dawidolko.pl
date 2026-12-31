@@ -2,6 +2,12 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 3.6.2 (2026-12-31)
+
+- The page of a project shows its picture beside the name, and what it demonstrates beside the description. On a wide screen the right half used to be empty.
+- Fivefold, Slowlight, Frontend Skills and WorkStation have new pictures of what they look like today, Fivefold and Slowlight also a short recording and a phone view.
+- Fivefold is described with its phrasebook, 27 exercises and playground, Frontend Skills with 87 skills and 395 rules.
+
 ## 3.6.1 (2026-12-31)
 
 - The home page shows eight selected projects: Fivefold, Slowlight, CVForge and ReelCut join the four that were there.

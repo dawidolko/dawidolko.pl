@@ -348,14 +348,14 @@
     "dateSource": "github",
     "kind": "UI recipes for React, Vue, Svelte, Solid and Angular",
     "tagline": "Write the behaviour once, fold it into five frameworks",
-    "summary": "Fivefold is a free, open-source collection of the hard parts of an interface: drag and drop, comboboxes, dialogs, forms, virtual lists and more, 13 recipes in all. The behaviour of each lives in one TypeScript file without a framework, and an adapter of a few lines connects it to React, Vue, Svelte, Solid or Angular. One command copies the files into a project, so nothing is added to its dependencies. The same 92 checks run in a real browser on all five versions, with a mouse, touch and a keyboard. The site also has a translator that turns a React or Vue component into the other frameworks in the browser, a phrasebook and eight guides for moving between them.",
-    "metaDescription": "Fivefold: open-source UI recipes that share one core in React, Vue, Svelte, Solid and Angular, with a component translator and a phrasebook.",
+    "summary": "Fivefold is a free, open-source collection of the hard parts of an interface: drag and drop, comboboxes, dialogs, forms, virtual lists and more, 13 recipes in all. The behaviour of each lives in one TypeScript file without a framework, and an adapter of a few lines connects it to React, Vue, Svelte, Solid or Angular. One command copies the files into a project, so nothing is added to its dependencies. The same 92 checks run in a real browser on all five versions, with a mouse, touch and a keyboard. The site also has a translator that turns a React or Vue component into the other frameworks in the browser, a phrasebook that shows the same 13 things in two frameworks side by side, 27 exercises that run your answer at once, a playground, and a page that compares one recipe in all five.",
+    "metaDescription": "Fivefold: open-source UI recipes with one core for React, Vue, Svelte, Solid and Angular, a translator, a phrasebook and exercises.",
     "shows": [
       "One core, five thin adapters",
       "92 browser checks on every version",
       "A component translator without AI",
-      "Recipes copied with one command",
-      "Keyboard and screen reader support"
+      "27 exercises and a playground",
+      "Recipes copied with one command"
     ],
     "stack": [
       "TypeScript",
@@ -371,6 +371,14 @@
       {
         "label": "Translator",
         "url": "https://fivefold.dawidolko.pl/translate/"
+      },
+      {
+        "label": "Phrasebook",
+        "url": "https://fivefold.dawidolko.pl/phrasebook/"
+      },
+      {
+        "label": "Practice",
+        "url": "https://fivefold.dawidolko.pl/practice/"
       }
     ],
     "video": "",
@@ -469,12 +477,12 @@
     "dateSource": "linkedin",
     "kind": "Open-source skills for AI coding agents",
     "tagline": "A design from one sentence, skills to build it and an audit",
-    "summary": "Frontend Skills is a free, open-source toolkit for AI coding agents that write front-end code. One sentence such as \"clinic booking, calm, for older people\" becomes a design system: colours for light and dark, type, spacing, tokens, components for HTML, React or Vue and a preview page. No model is asked; the words choose from a library of 60 colour systems, 51 type pairings and 24 styles, and every pair of text and background is measured. One command, npx github:dawidolko/frontend-skills init, learns the project's stack and conventions and installs only the skills that fit, from 79, for 17 agents, among them Claude Code, Codex, Cursor, Copilot and Gemini CLI. The audit command checks the code against 379 rules, each with a public source such as WCAG, MDN or web.dev, and audit --fix repairs what needs no decision. It also runs as an MCP server and as a GitHub Action. The command has no runtime dependencies. The site at skills.dawidolko.pl is in English and Polish, and its Studio makes a design in the browser.",
-    "metaDescription": "Frontend Skills: free, open-source toolkit for AI coding agents. A design system from one sentence, 79 skills and an audit of 379 sourced rules.",
+    "summary": "Frontend Skills is a free, open-source toolkit for AI coding agents that write front-end code. One sentence such as \"clinic booking, calm, for older people\" becomes a design system: colours for light and dark, type, spacing, tokens, components for HTML, React or Vue and a preview page. No model is asked; the words choose from a library of 60 colour systems, 51 type pairings and 24 styles, and every pair of text and background is measured. One command, npx github:dawidolko/frontend-skills init, learns the project's stack and conventions and installs only the skills that fit, from 87, for 17 agents, among them Claude Code, Codex, Cursor, Copilot and Gemini CLI. The audit command checks the code against 395 rules, each with a public source such as WCAG, MDN or web.dev, and audit --fix repairs what needs no decision. It also runs as an MCP server and as a GitHub Action. The command has no runtime dependencies. The site at skills.dawidolko.pl is in English and Polish, and its Studio makes a design in the browser.",
+    "metaDescription": "Frontend Skills: free, open-source toolkit for AI coding agents. A design system from one sentence, 87 skills and an audit of 395 sourced rules.",
     "shows": [
       "A design system from one sentence",
-      "79 skills for 17 coding agents",
-      "379 sourced rules, with automatic fixes",
+      "87 skills for 17 coding agents",
+      "395 sourced rules, with automatic fixes",
       "An MCP server and a GitHub Action",
       "No runtime dependencies"
     ],

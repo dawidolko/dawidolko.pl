@@ -188,6 +188,17 @@ const sectionBetween = (html, open, close) => html.slice(html.indexOf(open), htm
 const externalLink = (href, cls, label) =>
   `<a class="${cls}" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${label}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
 
+/*
+ * The first screenshot stands beside the name of the project, so a wide screen is not half empty. It is the first
+ * thing a visitor sees, hence the priority; a phone view gets a class that keeps it from filling the whole height.
+ */
+function renderShot(p, media) {
+  const shot = media.gallery[0];
+  if (!shot) return "";
+  const tall = shot.height > shot.width ? " project__shot--tall" : "";
+  return `        <figure class="project__shot${tall}"><img src="${shot.url}" alt="${esc(`${p.title}, ${describeShot(shot.file)}`)}" width="${shot.width}" height="${shot.height}" fetchpriority="high" /></figure>\n`;
+}
+
 function renderMedia(p, media, posters) {
   const blocks = [];
   if (media.gallery.length) {
@@ -330,7 +341,7 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
     <script src="/intro/do-intro.js?v=1"></script>
-    <link rel="preload" as="style" href="/src/css/system.css?v=13" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=14" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
@@ -343,7 +354,7 @@ function renderPage(p, index, shell, media, posters, ogImage) {
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=5" />
-    <link rel="stylesheet" href="/src/css/system.css?v=13" />
+    <link rel="stylesheet" href="/src/css/system.css?v=14" />
     <script src="/skribly/skribly-gate.js?v=3" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -361,14 +372,17 @@ function renderPage(p, index, shell, media, posters, ogImage) {
             <li aria-current="page">${esc(p.title)}</li>
           </ol>
         </nav>
+        <div class="project__intro">
         <p class="project__kind">${esc(p.kind)}</p>
         <h1 class="project__title">${esc(p.title)}</h1>
         <p class="project__dates">${dateHtml(p)}</p>
         <p class="project__tagline">${esc(p.tagline)}</p>
-${p.creditUrl ? `        <p class="project__credit"><a href="${esc(p.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(p.credit)}</a></p>\n` : ""}${links.length ? `        <div class="project__actions">\n          ${links.join("\n          ")}\n        </div>\n` : ""}      </div>
+${p.creditUrl ? `        <p class="project__credit"><a href="${esc(p.creditUrl)}" target="_blank" rel="noopener noreferrer">${esc(p.credit)}</a></p>\n` : ""}${links.length ? `        <div class="project__actions">\n          ${links.join("\n          ")}\n        </div>\n` : ""}        </div>
+${renderShot(p, media)}      </div>
     </header>
 
     <main id="main-content" class="project__inner" tabindex="-1">
+      <div class="project__pair">
       <section class="project__section" aria-labelledby="about-heading">
         <h2 class="project__heading" id="about-heading">About the project</h2>
 ${paragraphs(p.summary)}
@@ -379,6 +393,7 @@ ${paragraphs(p.summary)}
 ${p.shows.map((item) => `          <li>${esc(item)}</li>`).join("\n")}
         </ul>
       </section>
+      </div>
       <section class="project__section" aria-labelledby="stack-heading">
         <h2 class="project__heading" id="stack-heading">Stack</h2>
         <ul class="project__stack">

@@ -27,7 +27,7 @@
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
     <script src="/intro/do-intro.js?v=1"></script>
-    <link rel="preload" as="style" href="/src/css/system.css?v=13" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=14" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
@@ -40,7 +40,7 @@
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=5" />
-    <link rel="stylesheet" href="/src/css/system.css?v=13" />
+    <link rel="stylesheet" href="/src/css/system.css?v=14" />
     <script src="/skribly/skribly-gate.js?v=3" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -93,6 +93,7 @@
             <li aria-current="page">Deepin Desktop Portfolio</li>
           </ol>
         </nav>
+        <div class="project__intro">
         <p class="project__kind">Portfolio shaped like a Deepin desktop</p>
         <h1 class="project__title">Deepin Desktop Portfolio</h1>
         <p class="project__dates"><time datetime="2023-06">Jun 2023</time> – <time datetime="2024-04">Apr 2024</time></p>
@@ -102,10 +103,13 @@
           <a class="project__button" href="https://linux.dawidolko.pl" target="_blank" rel="noopener noreferrer">Live site<span class="visually-hidden"> (opens in a new tab)</span></a>
           <a class="project__button project__button--ghost" href="https://github.com/dawidolko/Linux-Simulaing-System-GUI" target="_blank" rel="noopener noreferrer">Source code<span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
+        </div>
+        <figure class="project__shot"><img src="/src/assets/img/work/deepin-desktop-portfolio/desktop-1.webp" alt="Deepin Desktop Portfolio, desktop view 1" width="1280" height="720" fetchpriority="high" /></figure>
       </div>
     </header>
 
     <main id="main-content" class="project__inner" tabindex="-1">
+      <div class="project__pair">
       <section class="project__section" aria-labelledby="about-heading">
         <h2 class="project__heading" id="about-heading">About the project</h2>
         <p class="project__text">A portfolio and blog wearing the Deepin Linux desktop. Windows open, move, resize and layer as they do on the real system, and the applications are not decorative: a toy terminal, a music player, a recursive file system and a blog whose articles are markdown files rendered in a window.</p>
@@ -120,6 +124,7 @@
           <li>Pre-rendered to static files</li>
         </ul>
       </section>
+      </div>
       <section class="project__section" aria-labelledby="stack-heading">
         <h2 class="project__heading" id="stack-heading">Stack</h2>
         <ul class="project__stack">

@@ -432,6 +432,9 @@ html.a11yp-motion :is(.portfolio__body .portfolio__box, .more__card) { translate
 .project__kind { margin-top: var(--s-2); color: var(--d-soft); font-size: 1.6rem; letter-spacing: 0; }
 .project__dates { color: var(--d-faint); }
 .project__tagline { max-width: 46ch; color: var(--d-text); font-size: var(--t-lead); }
+.project__shot { margin: var(--s-4) 0 0; }
+.project__shot img { display: block; width: 100%; height: auto; border: 1px solid var(--d-line); border-radius: var(--r-control); }
+.project__shot--tall img { width: auto; max-width: 100%; max-height: 56rem; margin-inline: auto; }
 .project__section { padding-top: clamp(4.8rem, 3rem + 3vw, 7.2rem); }
 .project__heading { margin-bottom: var(--s-2); color: var(--d-text); font-size: clamp(2.4rem, 2rem + 1vw, 3.2rem); font-weight: 700; letter-spacing: -0.015em; line-height: 1.2; }
 .project__text { max-width: var(--w-text); color: var(--d-soft); font-size: var(--t-body); }
@@ -445,6 +448,13 @@ html.a11yp-motion :is(.portfolio__body .portfolio__box, .more__card) { translate
 .pager { padding: var(--s-section) 0; }
 .pager__link { padding: 2rem; }
 @media (min-width: 700px) { .project__shows { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1000px) {
+  .project__head .project__inner:has(.project__shot) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); column-gap: var(--s-6); align-items: center; }
+  .project__head .crumbs { grid-column: 1 / -1; }
+  .project__shot { margin-top: var(--s-2); }
+  .project__pair { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); column-gap: var(--s-6); align-items: start; }
+  .project__pair .project__shows { grid-template-columns: 1fr; }
+}
 
 /* ---------- footer ---------- */
 .footer { margin: 0; padding: var(--s-4) 0; border-top: 1px solid var(--d-line); background: var(--d-ground-2); }

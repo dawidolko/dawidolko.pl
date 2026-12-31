@@ -27,7 +27,7 @@
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
     <script src="/intro/do-intro.js?v=1"></script>
-    <link rel="preload" as="style" href="/src/css/system.css?v=13" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=14" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
@@ -40,7 +40,7 @@
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=5" />
-    <link rel="stylesheet" href="/src/css/system.css?v=13" />
+    <link rel="stylesheet" href="/src/css/system.css?v=14" />
     <script src="/skribly/skribly-gate.js?v=3" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -93,6 +93,7 @@
             <li aria-current="page">Skribly Docs</li>
           </ol>
         </nav>
+        <div class="project__intro">
         <p class="project__kind">Documentation in English and Polish</p>
         <h1 class="project__title">Skribly Docs</h1>
         <p class="project__dates"><time datetime="2026-11">Nov 2026</time> – present</p>
@@ -100,10 +101,13 @@
         <div class="project__actions">
           <a class="project__button" href="https://docs.skribly.pl/" target="_blank" rel="noopener noreferrer">Live site<span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
+        </div>
+        <figure class="project__shot"><img src="/src/assets/img/work/skribly-docs/desktop-1.webp" alt="Skribly Docs, desktop view 1" width="1280" height="820" fetchpriority="high" /></figure>
       </div>
     </header>
 
     <main id="main-content" class="project__inner" tabindex="-1">
+      <div class="project__pair">
       <section class="project__section" aria-labelledby="about-heading">
         <h2 class="project__heading" id="about-heading">About the project</h2>
         <p class="project__text">Skribly Docs is the public documentation of the Skribly tools. It has guides for Skribly Agent, agent-skills and Skribly Tracker, the reference of the Tracker REST API generated from its OpenAPI file, and pages about the shared libraries, with search and an index of every page. Every page is written in English and in Polish.</p>
@@ -117,6 +121,7 @@
           <li>Search and an index of every page</li>
         </ul>
       </section>
+      </div>
       <section class="project__section" aria-labelledby="stack-heading">
         <h2 class="project__heading" id="stack-heading">Stack</h2>
         <ul class="project__stack">

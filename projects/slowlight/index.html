@@ -27,7 +27,7 @@
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
     <script src="/intro/do-intro.js?v=1"></script>
-    <link rel="preload" as="style" href="/src/css/system.css?v=13" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=14" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
@@ -40,7 +40,7 @@
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=5" />
-    <link rel="stylesheet" href="/src/css/system.css?v=13" />
+    <link rel="stylesheet" href="/src/css/system.css?v=14" />
     <script src="/skribly/skribly-gate.js?v=3" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -93,6 +93,7 @@
             <li aria-current="page">Slowlight</li>
           </ol>
         </nav>
+        <div class="project__intro">
         <p class="project__kind">Live wallpapers for Windows, macOS and Linux</p>
         <h1 class="project__title">Slowlight</h1>
         <p class="project__dates"><time datetime="2026-12">Dec 2026</time> – present</p>
@@ -101,10 +102,13 @@
           <a class="project__button" href="https://slowlight.dawidolko.pl/" target="_blank" rel="noopener noreferrer">Live site<span class="visually-hidden"> (opens in a new tab)</span></a>
           <a class="project__button project__button--ghost" href="https://github.com/dawidolko/Slowlight" target="_blank" rel="noopener noreferrer">Source code<span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
+        </div>
+        <figure class="project__shot"><img src="/src/assets/img/work/slowlight/desktop-1.webp" alt="Slowlight, desktop view 1" width="1280" height="720" fetchpriority="high" /></figure>
       </div>
     </header>
 
     <main id="main-content" class="project__inner" tabindex="-1">
+      <div class="project__pair">
       <section class="project__section" aria-labelledby="about-heading">
         <h2 class="project__heading" id="about-heading">About the project</h2>
         <p class="project__text">Slowlight is a free, open-source program that puts a slowly moving scene behind the desktop icons on Windows, macOS and Linux: dunes, a shoreline from above, rain on a window, the northern lights. Each scene is a small program for the graphics card, not a video, and its light follows the real hour of the day.</p>
@@ -121,6 +125,7 @@
           <li>A preview of every wallpaper in the browser</li>
         </ul>
       </section>
+      </div>
       <section class="project__section" aria-labelledby="stack-heading">
         <h2 class="project__heading" id="stack-heading">Stack</h2>
         <ul class="project__stack">
@@ -135,15 +140,27 @@
         <ul class="gallery">
           <li>
             <a class="gallery__link" href="/src/assets/img/work/slowlight/desktop-1.webp" data-index="0">
-              <img src="/src/assets/img/work/slowlight/desktop-1.webp" alt="Slowlight, desktop view 1" width="1280" height="820" loading="lazy" decoding="async" />
+              <img src="/src/assets/img/work/slowlight/desktop-1.webp" alt="Slowlight, desktop view 1" width="1280" height="720" loading="lazy" decoding="async" />
             </a>
           </li>
           <li>
             <a class="gallery__link" href="/src/assets/img/work/slowlight/desktop-2.webp" data-index="1">
-              <img src="/src/assets/img/work/slowlight/desktop-2.webp" alt="Slowlight, desktop view 2" width="1280" height="820" loading="lazy" decoding="async" />
+              <img src="/src/assets/img/work/slowlight/desktop-2.webp" alt="Slowlight, desktop view 2" width="1280" height="720" loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li>
+            <a class="gallery__link" href="/src/assets/img/work/slowlight/mobile.webp" data-index="2">
+              <img src="/src/assets/img/work/slowlight/mobile.webp" alt="Slowlight, phone view" width="620" height="1342" loading="lazy" decoding="async" />
             </a>
           </li>
         </ul>
+      </section>
+      <section class="project__section" aria-labelledby="demo-heading">
+        <h2 class="project__heading" id="demo-heading">Demo</h2>
+        <figure class="demo" data-demo="/src/assets/img/work/slowlight/demo.webp">
+          <img class="demo__media" src="/src/assets/img/work/slowlight/poster.webp" alt="Slowlight, scrolling demo" width="800" height="450" loading="lazy" decoding="async" />
+          <button class="demo__toggle project__button" type="button">Play demo</button>
+        </figure>
       </section>
       <nav class="pager" aria-label="Other projects">
         <a class="pager__link" href="/projects/fivefold/" rel="prev"><span class="pager__label">Previous project</span>Fivefold</a>

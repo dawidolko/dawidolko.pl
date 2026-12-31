@@ -27,7 +27,7 @@
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
     <script src="/intro/do-intro.js?v=1"></script>
-    <link rel="preload" as="style" href="/src/css/system.css?v=13" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=14" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
@@ -40,7 +40,7 @@
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=5" />
-    <link rel="stylesheet" href="/src/css/system.css?v=13" />
+    <link rel="stylesheet" href="/src/css/system.css?v=14" />
     <script src="/skribly/skribly-gate.js?v=3" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -93,6 +93,7 @@
             <li aria-current="page">Skribly Tracker</li>
           </ol>
         </nav>
+        <div class="project__intro">
         <p class="project__kind">Issue tracker for people and agents</p>
         <h1 class="project__title">Skribly Tracker</h1>
         <p class="project__dates"><time datetime="2026-10">Oct 2026</time> – present</p>
@@ -100,10 +101,13 @@
         <div class="project__actions">
           <a class="project__button" href="https://tracker.skribly.pl/" target="_blank" rel="noopener noreferrer">Live site<span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
+        </div>
+        <figure class="project__shot"><img src="/src/assets/img/work/skribly-tracker/desktop-1.webp" alt="Skribly Tracker, desktop view 1" width="1280" height="756" fetchpriority="high" /></figure>
       </div>
     </header>
 
     <main id="main-content" class="project__inner" tabindex="-1">
+      <div class="project__pair">
       <section class="project__section" aria-labelledby="about-heading">
         <h2 class="project__heading" id="about-heading">About the project</h2>
         <p class="project__text">Skribly Tracker keeps the projects and issues that people and agents work on. It has boards, a list with filters and saved queries, a Gantt chart, relations between issues, versions, custom fields, time logs, and a REST API with personal tokens and MCP tools made for coding agents.</p>
@@ -119,6 +123,7 @@
           <li>Row-level security in PostgreSQL</li>
         </ul>
       </section>
+      </div>
       <section class="project__section" aria-labelledby="stack-heading">
         <h2 class="project__heading" id="stack-heading">Stack</h2>
         <ul class="project__stack">

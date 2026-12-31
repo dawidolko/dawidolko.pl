@@ -27,7 +27,7 @@
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
     <script src="/intro/do-intro.js?v=1"></script>
-    <link rel="preload" as="style" href="/src/css/system.css?v=13" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=14" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
@@ -40,7 +40,7 @@
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=5" />
-    <link rel="stylesheet" href="/src/css/system.css?v=13" />
+    <link rel="stylesheet" href="/src/css/system.css?v=14" />
     <script src="/skribly/skribly-gate.js?v=3" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -93,14 +93,17 @@
             <li aria-current="page">CS Bot DC</li>
           </ol>
         </nav>
+        <div class="project__intro">
         <p class="project__kind">Discord bot of a Counter-Strike community</p>
         <h1 class="project__title">CS Bot DC</h1>
         <p class="project__dates"><time datetime="2026-08">Aug 2026</time> – <time datetime="2026-10">Oct 2026</time></p>
         <p class="project__tagline">The server builds itself</p>
+        </div>
       </div>
     </header>
 
     <main id="main-content" class="project__inner" tabindex="-1">
+      <div class="project__pair">
       <section class="project__section" aria-labelledby="about-heading">
         <h2 class="project__heading" id="about-heading">About the project</h2>
         <p class="project__text">CS Bot DC runs the Discord server of a Counter-Strike community. A newcomer gives a Faceit nickname, the bot checks the account through the Faceit API, assigns a rank from the ELO and opens the rest of the server. One command builds the categories, channels, roles, rules and panels, and running it again fills the gaps instead of making copies.</p>
@@ -115,6 +118,7 @@
           <li>Tickets, warnings and voice rooms</li>
         </ul>
       </section>
+      </div>
       <section class="project__section" aria-labelledby="stack-heading">
         <h2 class="project__heading" id="stack-heading">Stack</h2>
         <ul class="project__stack">

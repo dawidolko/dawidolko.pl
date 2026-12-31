@@ -27,7 +27,7 @@
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
     <script src="/intro/do-intro.js?v=1"></script>
-    <link rel="preload" as="style" href="/src/css/system.css?v=13" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=14" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
@@ -40,7 +40,7 @@
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=5" />
-    <link rel="stylesheet" href="/src/css/system.css?v=13" />
+    <link rel="stylesheet" href="/src/css/system.css?v=14" />
     <script src="/skribly/skribly-gate.js?v=3" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -93,14 +93,18 @@
             <li aria-current="page">Skribly Feedback</li>
           </ol>
         </nav>
+        <div class="project__intro">
         <p class="project__kind">Public roadmap and voting on ideas</p>
         <h1 class="project__title">Skribly Feedback</h1>
         <p class="project__dates"><time datetime="2026-11">Nov 2026</time> – present</p>
         <p class="project__tagline">Say what should come next</p>
+        </div>
+        <figure class="project__shot"><img src="/src/assets/img/work/skribly-feedback/desktop-1.webp" alt="Skribly Feedback, desktop view 1" width="1280" height="820" fetchpriority="high" /></figure>
       </div>
     </header>
 
     <main id="main-content" class="project__inner" tabindex="-1">
+      <div class="project__pair">
       <section class="project__section" aria-labelledby="about-heading">
         <h2 class="project__heading" id="about-heading">About the project</h2>
         <p class="project__text">Skribly Feedback shows the public roadmap of Skribly and lets people propose ideas, vote on them and leave moderated comments, backed by issues in Skribly Tracker. Updates come as RSS and JSON feeds, and sign-in runs through Skribly ID. The application is built and not online yet. It belongs to Skribly, a private, non-commercial project of five co-authors.</p>
@@ -113,6 +117,7 @@
           <li>RSS and JSON feeds</li>
         </ul>
       </section>
+      </div>
       <section class="project__section" aria-labelledby="stack-heading">
         <h2 class="project__heading" id="stack-heading">Stack</h2>
         <ul class="project__stack">

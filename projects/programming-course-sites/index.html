@@ -27,7 +27,7 @@
     <link rel="icon" type="image/x-icon" href="/src/assets/img/favicon.ico" />
     <link rel="preload" as="font" type="font/woff2" href="/src/assets/fonts/web/opensans-latin.woff2" crossorigin />
     <script src="/intro/do-intro.js?v=1"></script>
-    <link rel="preload" as="style" href="/src/css/system.css?v=13" />
+    <link rel="preload" as="style" href="/src/css/system.css?v=14" />
     <link rel="stylesheet" href="/src/css/fonts.css?v=8" />
     <link rel="stylesheet" href="/src/css/projects.css?v=9" />
     <link rel="stylesheet" href="/src/css/project.css?v=3" />
@@ -40,7 +40,7 @@
     <link rel="stylesheet" href="/src/css/support.css?v=2" />
     <script src="/pwa.js" defer></script>
     <link rel="stylesheet" href="/skribly/skribly-gate.css?v=5" />
-    <link rel="stylesheet" href="/src/css/system.css?v=13" />
+    <link rel="stylesheet" href="/src/css/system.css?v=14" />
     <script src="/skribly/skribly-gate.js?v=3" defer></script>
     <script src="/src/js/navSupport.js" defer></script>
     <script src="/support/support-button.js" defer></script>
@@ -93,6 +93,7 @@
             <li aria-current="page">Programming course sites</li>
           </ol>
         </nav>
+        <div class="project__intro">
         <p class="project__kind">Notes and lab tasks from seven university courses</p>
         <h1 class="project__title">Programming course sites</h1>
         <p class="project__dates"><time datetime="2023-04">Apr 2023</time> – <time datetime="2024-05">May 2024</time></p>
@@ -106,10 +107,13 @@
           <a class="project__button project__button--ghost" href="https://techint.dawidolko.pl/" target="_blank" rel="noopener noreferrer">Internet technologies<span class="visually-hidden"> (opens in a new tab)</span></a>
           <a class="project__button project__button--ghost" href="https://webapps.dawidolko.pl/" target="_blank" rel="noopener noreferrer">Web applications<span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
+        </div>
+        <figure class="project__shot"><img src="/src/assets/img/work/programming-course-sites/desktop-1.webp" alt="Programming course sites, desktop view 1" width="1280" height="820" fetchpriority="high" /></figure>
       </div>
     </header>
 
     <main id="main-content" class="project__inner" tabindex="-1">
+      <div class="project__pair">
       <section class="project__section" aria-labelledby="about-heading">
         <h2 class="project__heading" id="about-heading">About the project</h2>
         <p class="project__text">Seven static sites with the notes and laboratory tasks from my computer science courses: programming in C, C++, C#, Java and Python, internet technologies and web applications. Each course has its own address, with the material grouped by class and the code shown on the page. Solved tasks and exam sheets can be read without cloning a repository.</p>
@@ -122,6 +126,7 @@
           <li>Readable without cloning a repository</li>
         </ul>
       </section>
+      </div>
       <section class="project__section" aria-labelledby="stack-heading">
         <h2 class="project__heading" id="stack-heading">Stack</h2>
         <ul class="project__stack">
