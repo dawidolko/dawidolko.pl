@@ -2,6 +2,11 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
+## 3.6.3 (2026-12-31)
+
+- New pictures, a phone view and a short recording for Voltfare, Rollcall, Citymatch, Ratepulse, Skyboard, Skribly Lex, Venue, Archive, SOM, Feedback, agent-skills and the Skribly sites; new pictures of Skribly Tracker 0.10.
+- Skribly Tracker is described with its calendar and the page where the agents of all projects are run.
+
 ## 3.6.2 (2026-12-31)
 
 - The page of a project shows its picture beside the name, and what it demonstrates beside the description. On a wide screen the right half used to be empty.

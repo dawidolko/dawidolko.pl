@@ -742,9 +742,10 @@
     "dateSource": "github",
     "kind": "Issue tracker for people and agents",
     "tagline": "Tasks that people and coding agents share",
-    "summary": "Skribly Tracker keeps the projects and issues that people and agents work on. It has boards, a list with filters and saved queries, a Gantt chart, relations between issues, versions, custom fields, time logs, and a REST API with personal tokens and MCP tools made for coding agents. The first edition was built on Laravel; the edition online today was rewritten on Node.js, TypeScript and PostgreSQL. It belongs to Skribly, a private, non-commercial project of five co-authors.",
+    "summary": "Skribly Tracker keeps the projects and issues that people and agents work on. It has boards, a list with filters and saved queries, a Gantt chart, a calendar beside your own Google or Outlook events, relations between issues, versions, custom fields, time logs, and a REST API with personal tokens and MCP tools made for coding agents. One page shows what every agent session does and which one waits for an answer. The first edition was built on Laravel; the edition online today was rewritten on Node.js, TypeScript and PostgreSQL. It belongs to Skribly, a private, non-commercial project of five co-authors.",
     "shows": [
-      "Boards, lists and a Gantt chart",
+      "Boards, lists, a calendar and a Gantt chart",
+      "One page for every agent session",
       "REST API with personal tokens",
       "MCP tools that ask before they write",
       "Time logs and reports",

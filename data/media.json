@@ -71,16 +71,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
       },
       {
         "file": "desktop-2.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "mobile.webp",
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/voltfare/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/voltfare/poster.webp",
     "videoPoster": ""
   },
   "rigready": {
@@ -105,16 +115,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
       },
       {
         "file": "desktop-2.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "mobile.webp",
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/ratepulse/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/ratepulse/poster.webp",
     "videoPoster": ""
   },
   "airwise": {
@@ -139,16 +159,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
       },
       {
         "file": "desktop-2.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "mobile.webp",
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/citymatch/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/citymatch/poster.webp",
     "videoPoster": ""
   },
   "rollcall": {
@@ -156,16 +186,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
       },
       {
         "file": "desktop-2.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "mobile.webp",
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/rollcall/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/rollcall/poster.webp",
     "videoPoster": ""
   },
   "verifirm": {
@@ -190,16 +230,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
       },
       {
         "file": "desktop-2.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "mobile.webp",
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/skyboard/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/skyboard/poster.webp",
     "videoPoster": ""
   },
   "fivefold": {
@@ -492,16 +542,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
       },
       {
         "file": "mobile.webp",
-        "width": 780,
-        "height": 1688
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/agent-skills/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/agent-skills/poster.webp",
     "videoPoster": ""
   },
   "skribly-tracker": {
@@ -509,7 +569,7 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 756
+        "height": 800
       },
       {
         "file": "desktop-2.webp",
@@ -519,7 +579,7 @@
       {
         "file": "desktop-3.webp",
         "width": 1280,
-        "height": 820
+        "height": 800
       }
     ],
     "demo": false,
@@ -578,21 +638,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
       },
       {
         "file": "desktop-2.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
       },
       {
         "file": "mobile.webp",
-        "width": 780,
-        "height": 1688
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/skribly-ui/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/skribly-ui/poster.webp",
     "videoPoster": ""
   },
   "skribly-docs": {
@@ -600,16 +665,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
       },
       {
         "file": "mobile.webp",
-        "width": 780,
-        "height": 1688
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/skribly-docs/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/skribly-docs/poster.webp",
     "videoPoster": ""
   },
   "skribly-website": {
@@ -617,21 +692,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
       },
       {
         "file": "desktop-2.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
       },
       {
         "file": "mobile.webp",
-        "width": 780,
-        "height": 1688
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/skribly-website/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/skribly-website/poster.webp",
     "videoPoster": ""
   },
   "skribly-newsletter": {
@@ -639,16 +719,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
       },
       {
         "file": "mobile.webp",
-        "width": 780,
-        "height": 1688
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/skribly-newsletter/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/skribly-newsletter/poster.webp",
     "videoPoster": ""
   },
   "skribly-feedback": {
@@ -656,11 +746,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "mobile.webp",
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/skribly-feedback/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/skribly-feedback/poster.webp",
     "videoPoster": ""
   },
   "skribly-bot": {
@@ -702,16 +807,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
       },
       {
         "file": "mobile.webp",
-        "width": 780,
-        "height": 1688
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/lex/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/lex/poster.webp",
     "videoPoster": ""
   },
   "venue": {
@@ -719,16 +834,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
       },
       {
         "file": "mobile.webp",
-        "width": 780,
-        "height": 1688
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/venue/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/venue/poster.webp",
     "videoPoster": ""
   },
   "som": {
@@ -736,16 +861,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
       },
       {
         "file": "mobile.webp",
-        "width": 780,
-        "height": 1688
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/som/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/som/poster.webp",
     "videoPoster": ""
   },
   "archive": {
@@ -753,16 +888,26 @@
       {
         "file": "desktop-1.webp",
         "width": 1280,
-        "height": 820
+        "height": 720
+      },
+      {
+        "file": "desktop-2.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "file": "desktop-3.webp",
+        "width": 1280,
+        "height": 720
       },
       {
         "file": "mobile.webp",
-        "width": 780,
-        "height": 1688
+        "width": 620,
+        "height": 1342
       }
     ],
-    "demo": false,
-    "still": "/src/assets/img/work/archive/desktop-1.webp",
+    "demo": true,
+    "still": "/src/assets/img/work/archive/poster.webp",
     "videoPoster": ""
   },
   "cv": {
